@@ -1,23 +1,24 @@
-# رفع حزمة التطبيق وتشغيل بناء APK
+# خطوة واحدة لرفع مصدر لِساني وإنتاج APK
 
-المستودع عام: https://github.com/yousefkoj41-lab/lisani-android
+المستودع العام:
+https://github.com/yousefkoj41-lab/lisani-android
 
-## خطوة رفع واحدة
-1. افتح المستودع.
-2. اضغط Add file ثم Upload files.
-3. اختر الملف `Lisani_2_9_Database_Repository.zip` من جهازك.
-4. اكتب رسالة Commit مثل `Add Lisani Android Studio source package`.
-5. اضغط Commit changes.
+## المطلوب مرة واحدة فقط
+1. نزّل ملف `Lisani_2_9_Database_Repository.zip` الذي أرسله لك ChatGPT.
+2. افتح صفحة المستودع أعلاه.
+3. اضغط **Add file → Upload files**.
+4. اسحب ملف ZIP إلى الصفحة.
+5. اضغط **Commit changes**.
 
-## بناء APK على GitHub
-بعد رفع الملف:
-1. افتح تبويب Actions في المستودع.
-2. اختر Build Lisani APK.
-3. اضغط Run workflow ثم Run workflow.
-4. انتظر نتيجة التشغيل. لا تعتبر APK جاهزًا قبل ظهور علامة نجاح خضراء.
-5. افتح تشغيل workflow الناجح، ثم نزّل Artifact باسم `lisani-2.9-build`.
+## ماذا يحدث بعد ذلك؟
+سيبدأ GitHub Actions تلقائيًا:
+- يفك حزمة Android Studio.
+- يثبت JDK وAndroid SDK.
+- يشغّل `assembleDebug`.
+- إذا نجح البناء، ينشر Release عامًا يحتوي على APK وحزمة مصدر Android Studio.
 
-يحتوي الـArtifact على APK debug وحزمة المصدر ZIP.
+صفحة التحميل بعد نجاح أول Build:
+https://github.com/yousefkoj41-lab/lisani-android/releases/latest
 
-## تنبيه
-هذا الإجراء لا ينشئ APK موقّعًا للنشر على Google Play. ملف debug APK مخصص للاختبار والعرض والتثبيت التجريبي.
+## ملاحظة
+لا يوجد APK منشور قبل نجاح البناء. إذا فشل GitHub Actions، افتح تبويب **Actions** وراجع رسالة الخطأ؛ لا تعتبر الملف جاهزًا قبل نجاح البناء وتجربته على هاتف.
