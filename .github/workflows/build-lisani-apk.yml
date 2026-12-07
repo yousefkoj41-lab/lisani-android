@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -50,7 +50,18 @@ jobs:
         working-directory: source/Lisani_2_9_Project
         run: ./gradlew --no-daemon --stacktrace assembleDebug
 
-      - name: Upload APK and source archive
+      - name: Publish APK and source archive as a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v2.9.0-build-${GITHUB_RUN_NUMBER}"
+          gh release create "$tag" \
+            "source/Lisani_2_9_Project/app/build/outputs/apk/debug/app-debug.apk#Lisani-2.9-debug.apk" \
+            "Lisani_2_9_Database_Repository.zip#Lisani-2.9-Android-Studio-Source.zip" \
+            --title "Lisani 2.9 – Build ${GITHUB_RUN_NUMBER}" \
+            --notes "Lisani Android build. Includes debug APK and Android Studio source archive. Debug APK is for testing and demonstration."
+
+      - name: Upload APK and source archive as workflow artifact
         uses: actions/upload-artifact@v4
         with:
           name: lisani-2.9-build
