@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - "Lisani_2_9_Database_Repository.zip"
-      - ".github/workflows/build-lisani-apk.yml"
   workflow_dispatch:
 
 permissions:
