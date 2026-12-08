@@ -1,72 +1,47 @@
-name: Build Lisani APK
+name: Publish Lisani Submission Files
 
 on:
   push:
     paths:
-      - "Lisani_2_9_Database_Repository.zip"
+      - "Lisani_App_And_Android_Studio_Files.zip"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Confirm source archive exists
+      - name: Verify submission package
         run: |
-          test -f Lisani_2_9_Database_Repository.zip || {
-            echo "Upload Lisani_2_9_Database_Repository.zip to the repository root first."
-            exit 1
-          }
+          test -f Lisani_App_And_Android_Studio_Files.zip
+          unzip -l Lisani_App_And_Android_Studio_Files.zip
 
-      - name: Extract Android Studio project
+      - name: Extract APK, Android Studio project, and code viewer
         run: |
-          mkdir -p source
-          unzip -q Lisani_2_9_Database_Repository.zip -d source
-          test -f source/Lisani_2_9_Project/settings.gradle.kts
-          chmod +x source/Lisani_2_9_Project/gradlew
+          mkdir -p publish
+          unzip -q Lisani_App_And_Android_Studio_Files.zip -d publish
+          test -s "publish/01_ملف_التطبيق/Lisani_App_Debug.apk"
+          test -s "publish/02_مشروع_Android_Studio/Lisani_Android_Studio_Project.zip"
+          test -s "publish/03_عارض_الأكواد/عارض_أكواد_لِساني.html"
+          cp "publish/01_ملف_التطبيق/Lisani_App_Debug.apk" "publish/Lisani-APK-debug.apk"
+          cp "publish/02_مشروع_Android_Studio/Lisani_Android_Studio_Project.zip" "publish/Lisani-Android-Studio-Project.zip"
+          cp "publish/03_عارض_الأكواد/عارض_أكواد_لِساني.html" "publish/Lisani-Code-Viewer.html"
+          sha256sum publish/Lisani-APK-debug.apk publish/Lisani-Android-Studio-Project.zip publish/Lisani-Code-Viewer.html > publish/SHA256SUMS.txt
 
-      - name: Set up JDK 17
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "17"
-          cache: gradle
-          cache-dependency-path: source/Lisani_2_9_Project/**/*.gradle*
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android API 35
-        run: |
-          yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager --install "platform-tools" "platforms;android-35" "build-tools;35.0.0"
-
-      - name: Build debug APK
-        working-directory: source/Lisani_2_9_Project
-        run: ./gradlew --no-daemon --stacktrace assembleDebug
-
-      - name: Publish APK and source archive as a GitHub Release
+      - name: Publish public GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          tag="v2.9.0-build-${GITHUB_RUN_NUMBER}"
+          tag="lisani-submission-${GITHUB_RUN_NUMBER}"
           gh release create "$tag" \
-            "source/Lisani_2_9_Project/app/build/outputs/apk/debug/app-debug.apk#Lisani-2.9-debug.apk" \
-            "Lisani_2_9_Database_Repository.zip#Lisani-2.9-Android-Studio-Source.zip" \
-            --title "Lisani 2.9 – Build ${GITHUB_RUN_NUMBER}" \
-            --notes "Lisani Android build. Includes debug APK and Android Studio source archive. Debug APK is for testing and demonstration."
-
-      - name: Upload APK and source archive as workflow artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: lisani-2.9-build
-          path: |
-            source/Lisani_2_9_Project/app/build/outputs/apk/debug/app-debug.apk
-            Lisani_2_9_Database_Repository.zip
-          if-no-files-found: error
-          retention-days: 30
+            "publish/Lisani-APK-debug.apk#Lisani Android APK (debug)" \
+            "publish/Lisani-Android-Studio-Project.zip#Android Studio Source Project" \
+            "publish/Lisani-Code-Viewer.html#Offline Code Viewer" \
+            "publish/SHA256SUMS.txt#SHA256 checksums" \
+            --title "Lisani Submission Files – ${GITHUB_RUN_NUMBER}" \
+            --notes "Public submission files supplied by the project owner: debug APK, Android Studio source ZIP, and offline code viewer. The APK is uploaded as provided and has not been rebuilt by this workflow. Test installation on an Android phone before contest submission."
