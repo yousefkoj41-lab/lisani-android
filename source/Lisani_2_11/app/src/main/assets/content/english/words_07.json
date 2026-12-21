@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "مكتبة الكلمات الإنجليزية - الدفعة السابعة",
+  "batch": 7,
+  "word_count": 200,
+  "note_ar": "دفعة مستقلة من 200 مفردة إنجليزية، موزعة على عشرة موضوعات. النطق العربي تقريبي، ويُستخدم محرك النطق الصوتي في التطبيق لسماع اللفظ الأصلي.",
+  "categories": [
+    {
+      "id": "business_strategy",
+      "title": "إدارة الأعمال والاستراتيجية",
+      "emoji": "📈",
+      "words": [
+        {
+          "word": "Strategy",
+          "meaning": "استراتيجية",
+          "pronunciation": "ستراتيجي"
+        },
+        {
+          "word": "Objective",
+          "meaning": "هدف",
+          "pronunciation": "أبجكتف"
+        },
+        {
+          "word": "Milestone",
+          "meaning": "مرحلة رئيسية",
+          "pronunciation": "مايلستون"
+        },
+        {
+          "word": "Benchmark",
+          "meaning": "معيار للمقارنة",
+          "pronunciation": "بنشمارك"
+        },
+        {
+          "word": "Stakeholder",
+          "meaning": "صاحب مصلحة",
+          "pronunciation": "ستيكهولدر"
+        },
+        {
+          "word": "Revenue stream",
+          "meaning": "مصدر إيرادات",
+          "pronunciation": "ريفينيو ستريم"
+        },
+        {
+          "word": "Profit margin",
+          "meaning": "هامش الربح",
+          "pronunciation": "بروفت مارجن"
+        },
+        {
+          "word": "Market share",
+          "meaning": "حصة سوقية",
+          "pronunciation": "ماركت شير"
+        },
+        {
+          "word": "Franchise",
+          "meaning": "امتياز تجاري",
+          "pronunciation": "فرانشايز"
+        },
+        {
+          "word": "Merger",
+          "meaning": "اندماج شركات",
+          "pronunciation": "ميرجر"
+        },
+        {
+          "word": "Acquisition",
+          "meaning": "استحواذ",
+          "pronunciation": "أكويزيشن"
+        },
+        {
+          "word": "Subsidiary",
+          "meaning": "شركة تابعة",
+          "pronunciation": "سابسيديري"
+        },
+        {
+          "word": "Headquarters",
+          "meaning": "مقر رئيسي",
+          "pronunciation": "هيدكوارترز"
+        },
+        {
+          "word": "Branch office",
+          "meaning": "مكتب فرعي",
+          "pronunciation": "برانش أوفِس"
+        },
+        {
+          "word": "Business model",
+          "meaning": "نموذج عمل",
+          "pronunciation": "بزنس مودل"
+        },
+        {
+          "word": "Feasibility study",
+          "meaning": "دراسة جدوى",
+          "pronunciation": "فيزيبيليتي ستَدي"
+        },
+        {
+          "word": "Product launch",
+          "meaning": "إطلاق منتج",
+          "pronunciation": "برودكت لونش"
+        },
+        {
+          "word": "Entrepreneurship",
+          "meaning": "ريادة الأعمال",
+          "pronunciation": "أونترپرونورشِب"
+        },
+        {
+          "word": "Productivity",
+          "meaning": "الإنتاجية",
+          "pronunciation": "برودكتيفتي"
+        },
+        {
+          "word": "Scalability",
+          "meaning": "قابلية التوسع",
+          "pronunciation": "سكيلابيليتي"
+        }
+      ]
+    },
+    {
+      "id": "marketing_advertising",
+      "title": "التسويق والإعلان",
+      "emoji": "📣",
+      "words": [
+        {
+          "word": "Advertisement",
+          "meaning": "إعلان",
+          "pronunciation": "أدفرتايزمنت"
+        },
+        {
+          "word": "Slogan",
+          "meaning": "شعار إعلاني",
+          "pronunciation": "سلوجن"
+        },
+        {
+          "word": "Tagline",
+          "meaning": "عبارة تسويقية قصيرة",
+          "pronunciation": "تاج لاين"
+        },
+        {
+          "word": "Brand identity",
+          "meaning": "هوية العلامة التجارية",
+          "pronunciation": "براند آيدينتيتي"
+        },
+        {
+          "word": "Logo design",
+          "meaning": "تصميم الشعار",
+          "pronunciation": "لوجو ديزاين"
+        },
+        {
+          "word": "Brochure",
+          "meaning": "كتيب تعريفي",
+          "pronunciation": "بروشور"
+        },
+        {
+          "word": "Flyer",
+          "meaning": "منشور إعلاني",
+          "pronunciation": "فلاير"
+        },
+        {
+          "word": "Billboard",
+          "meaning": "لوحة إعلانية كبيرة",
+          "pronunciation": "بيلبورد"
+        },
+        {
+          "word": "Commercial",
+          "meaning": "إعلان تجاري",
+          "pronunciation": "كوميرشال"
+        },
+        {
+          "word": "Sponsorship",
+          "meaning": "رعاية إعلانية",
+          "pronunciation": "سبونسرشِب"
+        },
+        {
+          "word": "Endorsement",
+          "meaning": "تأييد أو تزكية",
+          "pronunciation": "إندورسمنت"
+        },
+        {
+          "word": "Influencer",
+          "meaning": "مؤثر على الإنترنت",
+          "pronunciation": "إنفلوينسر"
+        },
+        {
+          "word": "Engagement rate",
+          "meaning": "معدل التفاعل",
+          "pronunciation": "إنجيجمنت ريت"
+        },
+        {
+          "word": "Click-through rate",
+          "meaning": "معدل النقر",
+          "pronunciation": "كليك ثرو ريت"
+        },
+        {
+          "word": "Conversion rate",
+          "meaning": "معدل التحويل",
+          "pronunciation": "كونڤيرجن ريت"
+        },
+        {
+          "word": "Search engine optimization",
+          "meaning": "تحسين محركات البحث",
+          "pronunciation": "سيرتش إنجن أوبتمايزيشن"
+        },
+        {
+          "word": "Keyword",
+          "meaning": "كلمة مفتاحية",
+          "pronunciation": "كي وورد"
+        },
+        {
+          "word": "Search term",
+          "meaning": "عبارة بحث",
+          "pronunciation": "سيرتش تيرم"
+        },
+        {
+          "word": "Landing page",
+          "meaning": "صفحة هبوط",
+          "pronunciation": "لاندينج بيج"
+        },
+        {
+          "word": "Newsletter",
+          "meaning": "نشرة إخبارية",
+          "pronunciation": "نيوز ليتر"
+        }
+      ]
+    },
+    {
+      "id": "medical_care_procedures",
+      "title": "الفحوصات والإجراءات الطبية",
+      "emoji": "🩺",
+      "words": [
+        {
+          "word": "Diagnosis",
+          "meaning": "تشخيص",
+          "pronunciation": "دايَجنوسِس"
+        },
+        {
+          "word": "Vaccination",
+          "meaning": "تطعيم",
+          "pronunciation": "ڤاكسينيشن"
+        },
+        {
+          "word": "Injection",
+          "meaning": "حقنة",
+          "pronunciation": "إنجكشن"
+        },
+        {
+          "word": "Anesthesia",
+          "meaning": "تخدير",
+          "pronunciation": "أنِسثيزيا"
+        },
+        {
+          "word": "Dosage",
+          "meaning": "جرعة دواء",
+          "pronunciation": "دوسِج"
+        },
+        {
+          "word": "Capsule",
+          "meaning": "كبسولة",
+          "pronunciation": "كابسول"
+        },
+        {
+          "word": "Tablet",
+          "meaning": "قرص دواء",
+          "pronunciation": "تابلت"
+        },
+        {
+          "word": "Ointment",
+          "meaning": "مرهم",
+          "pronunciation": "أوينتمنت"
+        },
+        {
+          "word": "Antiseptic",
+          "meaning": "مطهر",
+          "pronunciation": "أنتيسبتك"
+        },
+        {
+          "word": "Thermometer",
+          "meaning": "مقياس حرارة",
+          "pronunciation": "ثيرمومتر"
+        },
+        {
+          "word": "Blood pressure",
+          "meaning": "ضغط الدم",
+          "pronunciation": "بلَد بريشر"
+        },
+        {
+          "word": "Pulse rate",
+          "meaning": "معدل النبض",
+          "pronunciation": "بَلس ريت"
+        },
+        {
+          "word": "Fracture",
+          "meaning": "كسر في العظام",
+          "pronunciation": "فراكتشر"
+        },
+        {
+          "word": "Sprain",
+          "meaning": "التواء",
+          "pronunciation": "سبرين"
+        },
+        {
+          "word": "Allergy",
+          "meaning": "حساسية",
+          "pronunciation": "ألرجي"
+        },
+        {
+          "word": "Infection",
+          "meaning": "عدوى",
+          "pronunciation": "إنفكشن"
+        },
+        {
+          "word": "Inflammation",
+          "meaning": "التهاب",
+          "pronunciation": "إنفلاميشن"
+        },
+        {
+          "word": "Cholesterol",
+          "meaning": "كوليسترول",
+          "pronunciation": "كوليسترول"
+        },
+        {
+          "word": "Glucose",
+          "meaning": "جلوكوز",
+          "pronunciation": "جلُوكوس"
+        },
+        {
+          "word": "Rehabilitation",
+          "meaning": "إعادة تأهيل",
+          "pronunciation": "ريهابيليتيشن"
+        }
+      ]
+    },
+    {
+      "id": "biology_genetics",
+      "title": "علم الأحياء والوراثة",
+      "emoji": "🧬",
+      "words": [
+        {
+          "word": "Chromosome",
+          "meaning": "كروموسوم",
+          "pronunciation": "كروموسوم"
+        },
+        {
+          "word": "DNA",
+          "meaning": "الحمض النووي",
+          "pronunciation": "دي إن إيه"
+        },
+        {
+          "word": "Gene",
+          "meaning": "جين",
+          "pronunciation": "جين"
+        },
+        {
+          "word": "Genome",
+          "meaning": "الجينوم",
+          "pronunciation": "جينوم"
+        },
+        {
+          "word": "Enzyme",
+          "meaning": "إنزيم",
+          "pronunciation": "إنزايم"
+        },
+        {
+          "word": "Protein",
+          "meaning": "بروتين",
+          "pronunciation": "بروتين"
+        },
+        {
+          "word": "Epithelium",
+          "meaning": "نسيج طلائي",
+          "pronunciation": "إبيثيليَم"
+        },
+        {
+          "word": "Bacteria",
+          "meaning": "بكتيريا",
+          "pronunciation": "باكتيريا"
+        },
+        {
+          "word": "Virus",
+          "meaning": "فيروس",
+          "pronunciation": "فايرَس"
+        },
+        {
+          "word": "Fungus",
+          "meaning": "فطر",
+          "pronunciation": "فانجَس"
+        },
+        {
+          "word": "Species",
+          "meaning": "نوع حيوي",
+          "pronunciation": "سبيشيز"
+        },
+        {
+          "word": "Ecosystem",
+          "meaning": "نظام بيئي",
+          "pronunciation": "إيكوسيستم"
+        },
+        {
+          "word": "Food chain",
+          "meaning": "سلسلة غذائية",
+          "pronunciation": "فود تشين"
+        },
+        {
+          "word": "Predator",
+          "meaning": "حيوان مفترس",
+          "pronunciation": "بريداتَر"
+        },
+        {
+          "word": "Prey",
+          "meaning": "فريسة",
+          "pronunciation": "بري"
+        },
+        {
+          "word": "Adaptation",
+          "meaning": "تكيف",
+          "pronunciation": "أدابتيشن"
+        },
+        {
+          "word": "Mutation",
+          "meaning": "طفرة وراثية",
+          "pronunciation": "ميوتيشن"
+        },
+        {
+          "word": "Pollination",
+          "meaning": "تلقيح النباتات",
+          "pronunciation": "بولينيشن"
+        },
+        {
+          "word": "Photosynthesis",
+          "meaning": "البناء الضوئي",
+          "pronunciation": "فوتوسينثِسِس"
+        },
+        {
+          "word": "Biodiversity",
+          "meaning": "التنوع البيولوجي",
+          "pronunciation": "بايو دايفيرسيتي"
+        }
+      ]
+    },
+    {
+      "id": "aviation_air_travel",
+      "title": "الطيران والسفر الجوي",
+      "emoji": "✈️",
+      "words": [
+        {
+          "word": "Boarding pass",
+          "meaning": "بطاقة صعود الطائرة",
+          "pronunciation": "بوردينج باس"
+        },
+        {
+          "word": "Baggage claim",
+          "meaning": "استلام الأمتعة",
+          "pronunciation": "باجِج كليم"
+        },
+        {
+          "word": "Aisle seat",
+          "meaning": "مقعد بجوار الممر",
+          "pronunciation": "آيل سيت"
+        },
+        {
+          "word": "Window seat",
+          "meaning": "مقعد بجوار النافذة",
+          "pronunciation": "ويندو سيت"
+        },
+        {
+          "word": "Layover",
+          "meaning": "توقف مؤقت بين الرحلات",
+          "pronunciation": "لاي أوڤر"
+        },
+        {
+          "word": "Transit passenger",
+          "meaning": "مسافر عابر",
+          "pronunciation": "ترانزيت باسنجر"
+        },
+        {
+          "word": "Itinerary",
+          "meaning": "خطة الرحلة",
+          "pronunciation": "آيتينراري"
+        },
+        {
+          "word": "Excursion",
+          "meaning": "رحلة قصيرة",
+          "pronunciation": "إكسكيرجن"
+        },
+        {
+          "word": "Sightseeing",
+          "meaning": "مشاهدة المعالم السياحية",
+          "pronunciation": "سايت سيينج"
+        },
+        {
+          "word": "Landmark",
+          "meaning": "مَعلم بارز",
+          "pronunciation": "لاند مارك"
+        },
+        {
+          "word": "Guidebook",
+          "meaning": "دليل سياحي",
+          "pronunciation": "جايد بوك"
+        },
+        {
+          "word": "Travel adapter",
+          "meaning": "محوّل كهربائي للسفر",
+          "pronunciation": "ترافل أدابتر"
+        },
+        {
+          "word": "Runway",
+          "meaning": "مدرج الطائرات",
+          "pronunciation": "رانواي"
+        },
+        {
+          "word": "Taxiway",
+          "meaning": "ممر الطائرات بالمطار",
+          "pronunciation": "تاكسي واي"
+        },
+        {
+          "word": "Hangar",
+          "meaning": "حظيرة طائرات",
+          "pronunciation": "هانجر"
+        },
+        {
+          "word": "Cockpit",
+          "meaning": "قمرة القيادة",
+          "pronunciation": "كوكبيت"
+        },
+        {
+          "word": "Cabin crew",
+          "meaning": "طاقم ضيافة الطائرة",
+          "pronunciation": "كابن كرو"
+        },
+        {
+          "word": "Flight attendant",
+          "meaning": "مضيف أو مضيفة طيران",
+          "pronunciation": "فلايت أتندنت"
+        },
+        {
+          "word": "Turbulence",
+          "meaning": "اضطراب جوي",
+          "pronunciation": "تيربيولنس"
+        },
+        {
+          "word": "Altitude",
+          "meaning": "ارتفاع عن سطح البحر",
+          "pronunciation": "ألتتيود"
+        }
+      ]
+    },
+    {
+      "id": "architecture_features",
+      "title": "تفاصيل المباني والعمارة",
+      "emoji": "🏛️",
+      "words": [
+        {
+          "word": "Archway",
+          "meaning": "ممر مقوس",
+          "pronunciation": "آرتش واي"
+        },
+        {
+          "word": "Attic",
+          "meaning": "علية",
+          "pronunciation": "آتيك"
+        },
+        {
+          "word": "Basement",
+          "meaning": "قبو",
+          "pronunciation": "بيسمِنت"
+        },
+        {
+          "word": "Chimney",
+          "meaning": "مدخنة",
+          "pronunciation": "تشِمني"
+        },
+        {
+          "word": "Gutter",
+          "meaning": "مزرب مياه الأمطار",
+          "pronunciation": "جاتر"
+        },
+        {
+          "word": "Downspout",
+          "meaning": "أنبوب تصريف مياه المطر",
+          "pronunciation": "داون سباوت"
+        },
+        {
+          "word": "Drainpipe",
+          "meaning": "أنبوب صرف",
+          "pronunciation": "درين بايب"
+        },
+        {
+          "word": "Insulation",
+          "meaning": "عزل حراري",
+          "pronunciation": "إنسوليشن"
+        },
+        {
+          "word": "Plaster",
+          "meaning": "جص",
+          "pronunciation": "بلاستر"
+        },
+        {
+          "word": "Drywall",
+          "meaning": "ألواح جبس جافة",
+          "pronunciation": "دراي وول"
+        },
+        {
+          "word": "Joist",
+          "meaning": "عارضة أفقية",
+          "pronunciation": "جوِيست"
+        },
+        {
+          "word": "Rafter",
+          "meaning": "رافدة السقف",
+          "pronunciation": "رافتَر"
+        },
+        {
+          "word": "Lintel",
+          "meaning": "عتبة فوق الباب أو النافذة",
+          "pronunciation": "لينتل"
+        },
+        {
+          "word": "Handrail",
+          "meaning": "درابزين يدوي",
+          "pronunciation": "هاند ريل"
+        },
+        {
+          "word": "Balustrade",
+          "meaning": "حاجز الدرابزين",
+          "pronunciation": "بالَستريد"
+        },
+        {
+          "word": "Threshold",
+          "meaning": "عتبة الباب",
+          "pronunciation": "ثريش هولد"
+        },
+        {
+          "word": "Veranda",
+          "meaning": "شرفة أرضية مسقوفة",
+          "pronunciation": "ڤراندَا"
+        },
+        {
+          "word": "Pergola",
+          "meaning": "عريشة",
+          "pronunciation": "برجولا"
+        },
+        {
+          "word": "Trellis",
+          "meaning": "تعريشة نباتات",
+          "pronunciation": "ترِلس"
+        },
+        {
+          "word": "Conservatory",
+          "meaning": "غرفة زجاجية ملحقة بالمنزل",
+          "pronunciation": "كونسيرڤاتوري"
+        }
+      ]
+    },
+    {
+      "id": "finance_insurance",
+      "title": "التأمين والتخطيط المالي",
+      "emoji": "🛡️",
+      "words": [
+        {
+          "word": "Insurance premium",
+          "meaning": "قسط التأمين",
+          "pronunciation": "إنشورنس بريميَم"
+        },
+        {
+          "word": "Insurance policy",
+          "meaning": "وثيقة تأمين",
+          "pronunciation": "إنشورنس بوليسي"
+        },
+        {
+          "word": "Deductible",
+          "meaning": "مبلغ التحمل في التأمين",
+          "pronunciation": "ديدَكتبل"
+        },
+        {
+          "word": "Coverage",
+          "meaning": "التغطية التأمينية",
+          "pronunciation": "كڤرِج"
+        },
+        {
+          "word": "Claim",
+          "meaning": "مطالبة تأمينية",
+          "pronunciation": "كليم"
+        },
+        {
+          "word": "Beneficiary",
+          "meaning": "مستفيد",
+          "pronunciation": "بينيفيشيري"
+        },
+        {
+          "word": "Insurer",
+          "meaning": "شركة التأمين",
+          "pronunciation": "إنشورَر"
+        },
+        {
+          "word": "Policyholder",
+          "meaning": "حامل وثيقة التأمين",
+          "pronunciation": "بوليسي هولدر"
+        },
+        {
+          "word": "Liability",
+          "meaning": "مسؤولية مالية أو قانونية",
+          "pronunciation": "لايابيليتي"
+        },
+        {
+          "word": "Reimbursement",
+          "meaning": "استرداد النفقات",
+          "pronunciation": "ريإمبيرسمنت"
+        },
+        {
+          "word": "Pension",
+          "meaning": "معاش تقاعدي",
+          "pronunciation": "پينشن"
+        },
+        {
+          "word": "Annuity",
+          "meaning": "دخل سنوي منتظم",
+          "pronunciation": "أنيوتي"
+        },
+        {
+          "word": "Portfolio",
+          "meaning": "محفظة استثمارية",
+          "pronunciation": "بورتفوليو"
+        },
+        {
+          "word": "Dividend",
+          "meaning": "أرباح موزعة",
+          "pronunciation": "ديفيدند"
+        },
+        {
+          "word": "Shareholder",
+          "meaning": "مساهم",
+          "pronunciation": "شير هولدر"
+        },
+        {
+          "word": "Stockbroker",
+          "meaning": "سمسار أسهم",
+          "pronunciation": "ستوك بروكر"
+        },
+        {
+          "word": "Capital gain",
+          "meaning": "ربح رأسمالي",
+          "pronunciation": "كابيتل جين"
+        },
+        {
+          "word": "Asset allocation",
+          "meaning": "توزيع الأصول",
+          "pronunciation": "آسِت ألوكيشن"
+        },
+        {
+          "word": "Collateral",
+          "meaning": "ضمان القرض",
+          "pronunciation": "كولاترَل"
+        },
+        {
+          "word": "Insolvency",
+          "meaning": "الإعسار المالي",
+          "pronunciation": "إنسولڤنسي"
+        }
+      ]
+    },
+    {
+      "id": "advanced_verbs",
+      "title": "أفعال متقدمة ومفيدة",
+      "emoji": "⚡",
+      "words": [
+        {
+          "word": "Accomplish",
+          "meaning": "ينجز",
+          "pronunciation": "أكومبلش"
+        },
+        {
+          "word": "Adapt",
+          "meaning": "يتكيف",
+          "pronunciation": "أدابت"
+        },
+        {
+          "word": "Admire",
+          "meaning": "يعجب بـ",
+          "pronunciation": "أدماير"
+        },
+        {
+          "word": "Announce",
+          "meaning": "يعلن",
+          "pronunciation": "أناونس"
+        },
+        {
+          "word": "Appreciate",
+          "meaning": "يقدّر",
+          "pronunciation": "أبريشييت"
+        },
+        {
+          "word": "Arrange",
+          "meaning": "يرتب",
+          "pronunciation": "أرينج"
+        },
+        {
+          "word": "Assess",
+          "meaning": "يقيّم",
+          "pronunciation": "أسِس"
+        },
+        {
+          "word": "Assume",
+          "meaning": "يفترض",
+          "pronunciation": "أسوم"
+        },
+        {
+          "word": "Attempt",
+          "meaning": "يحاول",
+          "pronunciation": "أتِمبت"
+        },
+        {
+          "word": "Calculate",
+          "meaning": "يحسب",
+          "pronunciation": "كالكيوليت"
+        },
+        {
+          "word": "Compare",
+          "meaning": "يقارن",
+          "pronunciation": "كمبير"
+        },
+        {
+          "word": "Concentrate",
+          "meaning": "يركز",
+          "pronunciation": "كونسنتريت"
+        },
+        {
+          "word": "Consider",
+          "meaning": "يفكر في",
+          "pronunciation": "كونسيدر"
+        },
+        {
+          "word": "Contribute",
+          "meaning": "يساهم",
+          "pronunciation": "كونتريبيوت"
+        },
+        {
+          "word": "Cooperate",
+          "meaning": "يتعاون",
+          "pronunciation": "كو أوبريت"
+        },
+        {
+          "word": "Convince",
+          "meaning": "يقنع",
+          "pronunciation": "كونڤينس"
+        },
+        {
+          "word": "Debate",
+          "meaning": "يناقش",
+          "pronunciation": "ديبيت"
+        },
+        {
+          "word": "Demonstrate",
+          "meaning": "يوضح أو يعرض",
+          "pronunciation": "ديمونستريت"
+        },
+        {
+          "word": "Deserve",
+          "meaning": "يستحق",
+          "pronunciation": "ديزيرڤ"
+        },
+        {
+          "word": "Determine",
+          "meaning": "يحدد أو يقرر",
+          "pronunciation": "ديتيرمين"
+        }
+      ]
+    },
+    {
+      "id": "descriptive_adjectives",
+      "title": "صفات ووصف متقدم",
+      "emoji": "✨",
+      "words": [
+        {
+          "word": "Accurate",
+          "meaning": "دقيق",
+          "pronunciation": "أكيورَت"
+        },
+        {
+          "word": "Adequate",
+          "meaning": "كافٍ",
+          "pronunciation": "أديكويت"
+        },
+        {
+          "word": "Alternative",
+          "meaning": "بديل",
+          "pronunciation": "أولترنَتِڤ"
+        },
+        {
+          "word": "Annual",
+          "meaning": "سنوي",
+          "pronunciation": "آنيوال"
+        },
+        {
+          "word": "Apparent",
+          "meaning": "واضح أو ظاهر",
+          "pronunciation": "أبارَنت"
+        },
+        {
+          "word": "Appropriate",
+          "meaning": "مناسب",
+          "pronunciation": "أبروپريَت"
+        },
+        {
+          "word": "Aware",
+          "meaning": "مدرك",
+          "pronunciation": "أوير"
+        },
+        {
+          "word": "Beneficial",
+          "meaning": "مفيد",
+          "pronunciation": "بينيفيشَل"
+        },
+        {
+          "word": "Capable",
+          "meaning": "قادر",
+          "pronunciation": "كيبَبل"
+        },
+        {
+          "word": "Certain",
+          "meaning": "مؤكد",
+          "pronunciation": "سيرتن"
+        },
+        {
+          "word": "Complex",
+          "meaning": "معقد",
+          "pronunciation": "كومبلكس"
+        },
+        {
+          "word": "Convenient",
+          "meaning": "ملائم أو مريح",
+          "pronunciation": "كونڤينينت"
+        },
+        {
+          "word": "Crucial",
+          "meaning": "حاسم أو بالغ الأهمية",
+          "pronunciation": "كروشَل"
+        },
+        {
+          "word": "Efficient",
+          "meaning": "فعّال",
+          "pronunciation": "إفيشَنت"
+        },
+        {
+          "word": "Enormous",
+          "meaning": "ضخم جدًا",
+          "pronunciation": "إنورمَس"
+        },
+        {
+          "word": "Essential",
+          "meaning": "أساسي",
+          "pronunciation": "إسينشَل"
+        },
+        {
+          "word": "Familiar",
+          "meaning": "مألوف",
+          "pronunciation": "فاميليَر"
+        },
+        {
+          "word": "Frequent",
+          "meaning": "متكرر",
+          "pronunciation": "فريكوينت"
+        },
+        {
+          "word": "Independent",
+          "meaning": "مستقل",
+          "pronunciation": "إنديبندنت"
+        },
+        {
+          "word": "Necessary",
+          "meaning": "ضروري",
+          "pronunciation": "نيسِسيري"
+        }
+      ]
+    },
+    {
+      "id": "academic_research",
+      "title": "البحث العلمي والكتابة الأكاديمية",
+      "emoji": "🔬",
+      "words": [
+        {
+          "word": "Hypothesis",
+          "meaning": "فرضية",
+          "pronunciation": "هايبوثِسِس"
+        },
+        {
+          "word": "Methodology",
+          "meaning": "منهجية البحث",
+          "pronunciation": "ميثودولوجي"
+        },
+        {
+          "word": "Citation",
+          "meaning": "اقتباس أو إحالة مرجعية",
+          "pronunciation": "سايتيشن"
+        },
+        {
+          "word": "Bibliography",
+          "meaning": "قائمة المراجع",
+          "pronunciation": "بيبليوجرافي"
+        },
+        {
+          "word": "Abstract",
+          "meaning": "ملخص بحث",
+          "pronunciation": "أبستراكت"
+        },
+        {
+          "word": "Thesis",
+          "meaning": "أطروحة علمية",
+          "pronunciation": "ثيسِس"
+        },
+        {
+          "word": "Literature review",
+          "meaning": "مراجعة الأدبيات والدراسات السابقة",
+          "pronunciation": "ليتريتشر ريفيو"
+        },
+        {
+          "word": "Peer review",
+          "meaning": "مراجعة علمية من الأقران",
+          "pronunciation": "بير ريفيو"
+        },
+        {
+          "word": "Journal article",
+          "meaning": "مقالة علمية",
+          "pronunciation": "جيرنَل آرتيكل"
+        },
+        {
+          "word": "Fieldwork",
+          "meaning": "عمل ميداني",
+          "pronunciation": "فيلد وورك"
+        },
+        {
+          "word": "Survey",
+          "meaning": "استطلاع أو مسح",
+          "pronunciation": "سيرڤاي"
+        },
+        {
+          "word": "Questionnaire",
+          "meaning": "استبيان",
+          "pronunciation": "كويستشنير"
+        },
+        {
+          "word": "Sample size",
+          "meaning": "حجم العينة",
+          "pronunciation": "سامبل سايز"
+        },
+        {
+          "word": "Data set",
+          "meaning": "مجموعة بيانات",
+          "pronunciation": "داتا سيت"
+        },
+        {
+          "word": "Control group",
+          "meaning": "مجموعة ضابطة",
+          "pronunciation": "كنترول جروب"
+        },
+        {
+          "word": "Correlation",
+          "meaning": "ارتباط إحصائي",
+          "pronunciation": "كورليشن"
+        },
+        {
+          "word": "Conclusion",
+          "meaning": "خاتمة أو استنتاج",
+          "pronunciation": "كونكلوجن"
+        },
+        {
+          "word": "Footnote",
+          "meaning": "حاشية سفلية",
+          "pronunciation": "فوت نوت"
+        },
+        {
+          "word": "Appendix",
+          "meaning": "ملحق",
+          "pronunciation": "أبيندكس"
+        },
+        {
+          "word": "Research proposal",
+          "meaning": "مقترح بحثي",
+          "pronunciation": "ريسيرتش بروبوزل"
+        }
+      ]
+    }
+  ]
+}

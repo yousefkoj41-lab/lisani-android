@@ -1,0 +1,136 @@
+
+{
+  "language": "fr",
+  "title": "الأيام والشهور والتواريخ الفرنسية",
+  "style": "French from France",
+
+  "weekdays": [
+    {"id": 1, "word": "Lundi", "meaning": "الاثنين", "pronunciation": "لاندي"},
+    {"id": 2, "word": "Mardi", "meaning": "الثلاثاء", "pronunciation": "ماردي"},
+    {"id": 3, "word": "Mercredi", "meaning": "الأربعاء", "pronunciation": "ميركغودي"},
+    {"id": 4, "word": "Jeudi", "meaning": "الخميس", "pronunciation": "جودي"},
+    {"id": 5, "word": "Vendredi", "meaning": "الجمعة", "pronunciation": "فاندرودي"},
+    {"id": 6, "word": "Samedi", "meaning": "السبت", "pronunciation": "سامدي"},
+    {"id": 7, "word": "Dimanche", "meaning": "الأحد", "pronunciation": "ديمانش"}
+  ],
+
+  "months": [
+    {"id": 1, "word": "Janvier", "meaning": "يناير", "pronunciation": "جانفييه"},
+    {"id": 2, "word": "Février", "meaning": "فبراير", "pronunciation": "فيفرييه"},
+    {"id": 3, "word": "Mars", "meaning": "مارس", "pronunciation": "مارس"},
+    {"id": 4, "word": "Avril", "meaning": "أبريل", "pronunciation": "أفريل"},
+    {"id": 5, "word": "Mai", "meaning": "مايو", "pronunciation": "مي"},
+    {"id": 6, "word": "Juin", "meaning": "يونيو", "pronunciation": "جوان"},
+    {"id": 7, "word": "Juillet", "meaning": "يوليو", "pronunciation": "جوييه"},
+    {"id": 8, "word": "Août", "meaning": "أغسطس", "pronunciation": "أوت"},
+    {"id": 9, "word": "Septembre", "meaning": "سبتمبر", "pronunciation": "سبتمبر"},
+    {"id": 10, "word": "Octobre", "meaning": "أكتوبر", "pronunciation": "أوكتوبر"},
+    {"id": 11, "word": "Novembre", "meaning": "نوفمبر", "pronunciation": "نوفامبر"},
+    {"id": 12, "word": "Décembre", "meaning": "ديسمبر", "pronunciation": "ديسامبر"}
+  ],
+
+  "seasons": [
+    {"word": "Le printemps", "meaning": "الربيع", "pronunciation": "لو برانتان"},
+    {"word": "L'été", "meaning": "الصيف", "pronunciation": "ليتي"},
+    {"word": "L'automne", "meaning": "الخريف", "pronunciation": "لوتون"},
+    {"word": "L'hiver", "meaning": "الشتاء", "pronunciation": "ليفير"}
+  ],
+
+  "parts_of_day": [
+    {"word": "Le matin", "meaning": "الصباح", "pronunciation": "لو ماتان"},
+    {"word": "L'après-midi", "meaning": "بعد الظهر", "pronunciation": "لابري ميدي"},
+    {"word": "Le soir", "meaning": "المساء", "pronunciation": "لو سوار"},
+    {"word": "La nuit", "meaning": "الليل", "pronunciation": "لا نوي"},
+    {"word": "Midi", "meaning": "الظهيرة", "pronunciation": "ميدي"},
+    {"word": "Minuit", "meaning": "منتصف الليل", "pronunciation": "مينوي"}
+  ],
+
+  "date_vocabulary": [
+    {"word": "Aujourd'hui", "meaning": "اليوم", "pronunciation": "أوجوردوي"},
+    {"word": "Demain", "meaning": "غدًا", "pronunciation": "دومان"},
+    {"word": "Hier", "meaning": "أمس", "pronunciation": "يير"},
+    {"word": "Jour", "meaning": "يوم", "pronunciation": "جور"},
+    {"word": "Semaine", "meaning": "أسبوع", "pronunciation": "سمين"},
+    {"word": "Mois", "meaning": "شهر", "pronunciation": "موا"},
+    {"word": "Année", "meaning": "سنة", "pronunciation": "آني"},
+    {"word": "Date", "meaning": "تاريخ", "pronunciation": "دات"},
+    {"word": "Calendrier", "meaning": "تقويم", "pronunciation": "كالاندرييه"},
+    {"word": "Anniversaire", "meaning": "عيد ميلاد", "pronunciation": "أنيفِرسير"},
+    {"word": "Vacances", "meaning": "إجازة", "pronunciation": "فاكونس"}
+  ],
+
+  "ordinal_dates": [
+    {"number": 1, "word": "Premier", "meaning": "الأول"},
+    {"number": 2, "word": "Deuxième", "meaning": "الثاني"},
+    {"number": 3, "word": "Troisième", "meaning": "الثالث"},
+    {"number": 4, "word": "Quatrième", "meaning": "الرابع"},
+    {"number": 5, "word": "Cinquième", "meaning": "الخامس"},
+    {"number": 6, "word": "Sixième", "meaning": "السادس"},
+    {"number": 7, "word": "Septième", "meaning": "السابع"},
+    {"number": 8, "word": "Huitième", "meaning": "الثامن"},
+    {"number": 9, "word": "Neuvième", "meaning": "التاسع"},
+    {"number": 10, "word": "Dixième", "meaning": "العاشر"},
+    {"number": 11, "word": "Onzième", "meaning": "الحادي عشر"},
+    {"number": 12, "word": "Douzième", "meaning": "الثاني عشر"},
+    {"number": 13, "word": "Treizième", "meaning": "الثالث عشر"},
+    {"number": 20, "word": "Vingtième", "meaning": "العشرون"},
+    {"number": 21, "word": "Vingt et unième", "meaning": "الحادي والعشرون"},
+    {"number": 30, "word": "Trentième", "meaning": "الثلاثون"},
+    {"number": 31, "word": "Trente et unième", "meaning": "الحادي والثلاثون"}
+  ],
+
+  "date_format": {
+    "region": "France",
+    "order": "DD/MM/YYYY",
+    "description_ar": "في فرنسا نكتب اليوم ثم الشهر ثم السنة.",
+    "example_numeric": "27/11/2026",
+    "example_written": "27 novembre 2026",
+    "first_day_example": "1er janvier 2026"
+  },
+
+  "time_vocabulary": [
+    {"word": "Heure", "meaning": "ساعة", "pronunciation": "أور"},
+    {"word": "Minute", "meaning": "دقيقة", "pronunciation": "مينوت"},
+    {"word": "Seconde", "meaning": "ثانية", "pronunciation": "سوغوند"},
+    {"word": "Horloge", "meaning": "ساعة حائط", "pronunciation": "أورلوج"},
+    {"word": "Montre", "meaning": "ساعة يد", "pronunciation": "مونتر"},
+    {"word": "Et quart", "meaning": "والربع", "pronunciation": "إيه كار"},
+    {"word": "Et demie", "meaning": "والنصف", "pronunciation": "إيه دومي"},
+    {"word": "Moins le quart", "meaning": "إلا ربع", "pronunciation": "موان لو كار"}
+  ],
+
+  "examples": [
+    {
+      "french": "Aujourd'hui, c'est lundi.",
+      "meaning": "اليوم هو الاثنين."
+    },
+    {
+      "french": "Mon anniversaire est en mai.",
+      "meaning": "عيد ميلادي في مايو."
+    },
+    {
+      "french": "Demain, c'est vendredi.",
+      "meaning": "غدًا يوم الجمعة."
+    },
+    {
+      "french": "Nous sommes le 27 novembre 2026.",
+      "meaning": "نحن في 27 نوفمبر 2026."
+    },
+    {
+      "french": "Il est trois heures.",
+      "meaning": "الساعة الثالثة."
+    },
+    {
+      "french": "Il est cinq heures et demie.",
+      "meaning": "الساعة الخامسة والنصف."
+    },
+    {
+      "french": "Il est quatre heures et quart.",
+      "meaning": "الساعة الرابعة والربع."
+    },
+    {
+      "french": "Il est six heures moins le quart.",
+      "meaning": "الساعة السادسة إلا ربعًا."
+    }
+  ]
+}

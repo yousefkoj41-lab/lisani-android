@@ -1,0 +1,51 @@
+{
+  "language": "de",
+  "dialogs": [
+    {
+      "id": "1",
+      "title": "Im Café",
+      "meaning": "في المقهى",
+      "lines": [
+        {
+          "speaker": "Gast",
+          "text": "Guten Tag. Ich möchte einen Kaffee."
+        },
+        {
+          "speaker": "Kellner",
+          "text": "Gern. Noch etwas?"
+        },
+        {
+          "speaker": "Gast",
+          "text": "Ein Glas Wasser, bitte."
+        },
+        {
+          "speaker": "Kellner",
+          "text": "Bitte schön."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Einen Freund treffen",
+      "meaning": "لقاء صديق",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hallo! Wie geht es dir?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sehr gut, danke. Und dir?"
+        },
+        {
+          "speaker": "A",
+          "text": "Mir geht es gut. Schön, dich zu sehen."
+        },
+        {
+          "speaker": "B",
+          "text": "Freut mich auch."
+        }
+      ]
+    }
+  ]
+}

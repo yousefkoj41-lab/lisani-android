@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "English Vocabulary - Additional Words Batch 05",
+  "batch": 5,
+  "word_count": 200,
+  "note_ar": "النطق المكتوب بالعربية تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الإنجليزي داخل التطبيق لسماع النطق الأصلي. هذه الدفعة تحتوي على مفردات جديدة موزعة على عشرة موضوعات.",
+  "categories": [
+    {
+      "id": "emotions_advanced",
+      "title": "المشاعر والحالات النفسية",
+      "emoji": "🧠",
+      "words": [
+        {
+          "word": "Anxious",
+          "meaning": "قلق",
+          "pronunciation": "آنكشَس"
+        },
+        {
+          "word": "Astonished",
+          "meaning": "مندهش",
+          "pronunciation": "أستونِشت"
+        },
+        {
+          "word": "Irritated",
+          "meaning": "منزعج",
+          "pronunciation": "إيريتَيْتِد"
+        },
+        {
+          "word": "Frustrated",
+          "meaning": "محبط",
+          "pronunciation": "فراستريتِد"
+        },
+        {
+          "word": "Embarrassed",
+          "meaning": "محرَج",
+          "pronunciation": "إمبارَسْت"
+        },
+        {
+          "word": "Ashamed",
+          "meaning": "يشعر بالخجل",
+          "pronunciation": "أشيمْد"
+        },
+        {
+          "word": "Jealous",
+          "meaning": "غيور",
+          "pronunciation": "جيلَس"
+        },
+        {
+          "word": "Guilty",
+          "meaning": "يشعر بالذنب",
+          "pronunciation": "جيلتي"
+        },
+        {
+          "word": "Relieved",
+          "meaning": "مرتاح بعد قلق",
+          "pronunciation": "ريليفْد"
+        },
+        {
+          "word": "Overwhelmed",
+          "meaning": "مثقل نفسيًا",
+          "pronunciation": "أوفَروِلمْد"
+        },
+        {
+          "word": "Optimistic",
+          "meaning": "متفائل",
+          "pronunciation": "أوبتيمِستِك"
+        },
+        {
+          "word": "Pessimistic",
+          "meaning": "متشائم",
+          "pronunciation": "بيسيمِستِك"
+        },
+        {
+          "word": "Determined",
+          "meaning": "مصمم",
+          "pronunciation": "ديتيرمِند"
+        },
+        {
+          "word": "Exhausted",
+          "meaning": "منهك",
+          "pronunciation": "إجزوستِد"
+        },
+        {
+          "word": "Motivated",
+          "meaning": "متحفز",
+          "pronunciation": "موتيفيتِد"
+        },
+        {
+          "word": "Hesitant",
+          "meaning": "متردد",
+          "pronunciation": "هيزيتَنت"
+        },
+        {
+          "word": "Miserable",
+          "meaning": "بائس",
+          "pronunciation": "ميزَرَبُل"
+        },
+        {
+          "word": "Delighted",
+          "meaning": "مسرور جدًا",
+          "pronunciation": "ديلايتِد"
+        },
+        {
+          "word": "Compassionate",
+          "meaning": "عطوف",
+          "pronunciation": "كَمباشِنَت"
+        },
+        {
+          "word": "Empathetic",
+          "meaning": "متفهم لمشاعر الآخرين",
+          "pronunciation": "إمباثِتِك"
+        }
+      ]
+    },
+    {
+      "id": "baking_desserts",
+      "title": "الخبز والحلويات",
+      "emoji": "🧁",
+      "words": [
+        {
+          "word": "Vanilla",
+          "meaning": "فانيليا",
+          "pronunciation": "فَنِلَ"
+        },
+        {
+          "word": "Cinnamon",
+          "meaning": "قرفة",
+          "pronunciation": "سِينَمَن"
+        },
+        {
+          "word": "Cocoa",
+          "meaning": "كاكاو",
+          "pronunciation": "كوكو"
+        },
+        {
+          "word": "Yeast",
+          "meaning": "خميرة",
+          "pronunciation": "ييست"
+        },
+        {
+          "word": "Baking powder",
+          "meaning": "مسحوق الخَبز",
+          "pronunciation": "بيكِنغ باودر"
+        },
+        {
+          "word": "Baking soda",
+          "meaning": "بيكربونات الصوديوم",
+          "pronunciation": "بيكِنغ سودا"
+        },
+        {
+          "word": "Syrup",
+          "meaning": "شراب مُحلى",
+          "pronunciation": "سيرَب"
+        },
+        {
+          "word": "Icing",
+          "meaning": "طبقة سكر للتزيين",
+          "pronunciation": "آيسِنغ"
+        },
+        {
+          "word": "Frosting",
+          "meaning": "كريمة تزيين الكعك",
+          "pronunciation": "فروستِنغ"
+        },
+        {
+          "word": "Dough",
+          "meaning": "عجين",
+          "pronunciation": "دو"
+        },
+        {
+          "word": "Batter",
+          "meaning": "خليط سائل للعجين",
+          "pronunciation": "باتَر"
+        },
+        {
+          "word": "Pastry",
+          "meaning": "معجنات",
+          "pronunciation": "بيستري"
+        },
+        {
+          "word": "Pudding",
+          "meaning": "بودينغ",
+          "pronunciation": "بودِنغ"
+        },
+        {
+          "word": "Custard",
+          "meaning": "كاسترد",
+          "pronunciation": "كَستَرد"
+        },
+        {
+          "word": "Muffin",
+          "meaning": "كعكة صغيرة",
+          "pronunciation": "مَفِن"
+        },
+        {
+          "word": "Brownie",
+          "meaning": "براوني",
+          "pronunciation": "براوني"
+        },
+        {
+          "word": "Cheesecake",
+          "meaning": "كعكة الجبن",
+          "pronunciation": "تشيزكيك"
+        },
+        {
+          "word": "Pancake",
+          "meaning": "فطيرة",
+          "pronunciation": "بانكيك"
+        },
+        {
+          "word": "Waffle",
+          "meaning": "وافل",
+          "pronunciation": "وافِل"
+        },
+        {
+          "word": "Tart",
+          "meaning": "فطيرة محشوة",
+          "pronunciation": "تارت"
+        }
+      ]
+    },
+    {
+      "id": "fabrics_tailoring",
+      "title": "الأقمشة والخياطة",
+      "emoji": "🧵",
+      "words": [
+        {
+          "word": "Linen",
+          "meaning": "كتان",
+          "pronunciation": "لِنِن"
+        },
+        {
+          "word": "Silk",
+          "meaning": "حرير",
+          "pronunciation": "سِلك"
+        },
+        {
+          "word": "Wool",
+          "meaning": "صوف",
+          "pronunciation": "وول"
+        },
+        {
+          "word": "Denim",
+          "meaning": "قماش الجينز",
+          "pronunciation": "دينِم"
+        },
+        {
+          "word": "Velvet",
+          "meaning": "مخمل",
+          "pronunciation": "فِلفِت"
+        },
+        {
+          "word": "Satin",
+          "meaning": "ساتان",
+          "pronunciation": "ساتِن"
+        },
+        {
+          "word": "Leather",
+          "meaning": "جلد",
+          "pronunciation": "ليذَر"
+        },
+        {
+          "word": "Polyester",
+          "meaning": "بوليستر",
+          "pronunciation": "بولييستَر"
+        },
+        {
+          "word": "Nylon",
+          "meaning": "نايلون",
+          "pronunciation": "نايلون"
+        },
+        {
+          "word": "Lace",
+          "meaning": "دانتيل",
+          "pronunciation": "ليس"
+        },
+        {
+          "word": "Thread",
+          "meaning": "خيط",
+          "pronunciation": "ثريد"
+        },
+        {
+          "word": "Needle",
+          "meaning": "إبرة",
+          "pronunciation": "نيدِل"
+        },
+        {
+          "word": "Seam",
+          "meaning": "درزة",
+          "pronunciation": "سيم"
+        },
+        {
+          "word": "Hem",
+          "meaning": "ثنية طرف القماش",
+          "pronunciation": "هِم"
+        },
+        {
+          "word": "Stitch",
+          "meaning": "غرزة",
+          "pronunciation": "ستِتش"
+        },
+        {
+          "word": "Zipper",
+          "meaning": "سحّاب",
+          "pronunciation": "زِبَر"
+        },
+        {
+          "word": "Button",
+          "meaning": "زر",
+          "pronunciation": "بَتَن"
+        },
+        {
+          "word": "Pattern",
+          "meaning": "نقشة أو قالب",
+          "pronunciation": "باتَرن"
+        },
+        {
+          "word": "Tailor",
+          "meaning": "خيّاط",
+          "pronunciation": "تيلَر"
+        },
+        {
+          "word": "Sewing machine",
+          "meaning": "ماكينة خياطة",
+          "pronunciation": "سوينغ ماشين"
+        }
+      ]
+    },
+    {
+      "id": "home_appliances",
+      "title": "الأجهزة المنزلية ومستلزماتها",
+      "emoji": "🏡",
+      "words": [
+        {
+          "word": "Refrigerator",
+          "meaning": "ثلاجة",
+          "pronunciation": "ريفريجَريتَر"
+        },
+        {
+          "word": "Freezer",
+          "meaning": "مجمّد",
+          "pronunciation": "فريزَر"
+        },
+        {
+          "word": "Microwave",
+          "meaning": "ميكروويف",
+          "pronunciation": "مايكروويف"
+        },
+        {
+          "word": "Toaster",
+          "meaning": "محمصة خبز",
+          "pronunciation": "توستَر"
+        },
+        {
+          "word": "Blender",
+          "meaning": "خلاط",
+          "pronunciation": "بلِندَر"
+        },
+        {
+          "word": "Coffee maker",
+          "meaning": "آلة تحضير القهوة",
+          "pronunciation": "كوفي ميكَر"
+        },
+        {
+          "word": "Extractor fan",
+          "meaning": "شفاط هواء",
+          "pronunciation": "إكستراكتَر فان"
+        },
+        {
+          "word": "Ceiling fan",
+          "meaning": "مروحة سقف",
+          "pronunciation": "سيلِنغ فان"
+        },
+        {
+          "word": "Heater",
+          "meaning": "مدفأة",
+          "pronunciation": "هيتَر"
+        },
+        {
+          "word": "Thermostat",
+          "meaning": "منظّم حرارة",
+          "pronunciation": "ثيرموستات"
+        },
+        {
+          "word": "Socket",
+          "meaning": "مقبس كهربائي",
+          "pronunciation": "سوكِت"
+        },
+        {
+          "word": "Plug",
+          "meaning": "قابس كهربائي",
+          "pronunciation": "بلَغ"
+        },
+        {
+          "word": "Extension cord",
+          "meaning": "سلك تمديد كهربائي",
+          "pronunciation": "إكستِنشَن كورد"
+        },
+        {
+          "word": "Light switch",
+          "meaning": "مفتاح إضاءة",
+          "pronunciation": "لايت سويتش"
+        },
+        {
+          "word": "Curtain",
+          "meaning": "ستارة",
+          "pronunciation": "كِرتِن"
+        },
+        {
+          "word": "Carpet",
+          "meaning": "سجادة كبيرة",
+          "pronunciation": "كارْبِت"
+        },
+        {
+          "word": "Rug",
+          "meaning": "بساط",
+          "pronunciation": "رَغ"
+        },
+        {
+          "word": "Mattress",
+          "meaning": "مرتبة",
+          "pronunciation": "ماترِس"
+        },
+        {
+          "word": "Pillow",
+          "meaning": "وسادة",
+          "pronunciation": "بِلو"
+        },
+        {
+          "word": "Blanket",
+          "meaning": "بطانية",
+          "pronunciation": "بلانكِت"
+        }
+      ]
+    },
+    {
+      "id": "anatomy_advanced",
+      "title": "أجزاء الجسم المتقدمة",
+      "emoji": "🫀",
+      "words": [
+        {
+          "word": "Ankle",
+          "meaning": "كاحل",
+          "pronunciation": "آنكُل"
+        },
+        {
+          "word": "Elbow",
+          "meaning": "مِرفق",
+          "pronunciation": "إلبو"
+        },
+        {
+          "word": "Wrist",
+          "meaning": "مِعصم",
+          "pronunciation": "رِست"
+        },
+        {
+          "word": "Shoulder",
+          "meaning": "كتف",
+          "pronunciation": "شولدَر"
+        },
+        {
+          "word": "Knee",
+          "meaning": "ركبة",
+          "pronunciation": "ني"
+        },
+        {
+          "word": "Spine",
+          "meaning": "عمود فقري",
+          "pronunciation": "سباين"
+        },
+        {
+          "word": "Rib",
+          "meaning": "ضلع",
+          "pronunciation": "رِب"
+        },
+        {
+          "word": "Skull",
+          "meaning": "جمجمة",
+          "pronunciation": "سكَل"
+        },
+        {
+          "word": "Muscle",
+          "meaning": "عضلة",
+          "pronunciation": "مَسُل"
+        },
+        {
+          "word": "Tendon",
+          "meaning": "وتر",
+          "pronunciation": "تِندَن"
+        },
+        {
+          "word": "Ligament",
+          "meaning": "رِباط",
+          "pronunciation": "لِغَمَنت"
+        },
+        {
+          "word": "Artery",
+          "meaning": "شريان",
+          "pronunciation": "آرتَري"
+        },
+        {
+          "word": "Vein",
+          "meaning": "وريد",
+          "pronunciation": "ڤين"
+        },
+        {
+          "word": "Lung",
+          "meaning": "رئة",
+          "pronunciation": "لَنگ"
+        },
+        {
+          "word": "Liver",
+          "meaning": "كبد",
+          "pronunciation": "لِڤَر"
+        },
+        {
+          "word": "Kidney",
+          "meaning": "كلية",
+          "pronunciation": "كِدني"
+        },
+        {
+          "word": "Intestine",
+          "meaning": "أمعاء",
+          "pronunciation": "إنتِستِن"
+        },
+        {
+          "word": "Pancreas",
+          "meaning": "بنكرياس",
+          "pronunciation": "بانكريَس"
+        },
+        {
+          "word": "Throat",
+          "meaning": "حلق",
+          "pronunciation": "ثروت"
+        },
+        {
+          "word": "Cheek",
+          "meaning": "خد",
+          "pronunciation": "تشيك"
+        }
+      ]
+    },
+    {
+      "id": "vegetables_legumes",
+      "title": "الخضروات والبقوليات",
+      "emoji": "🥕",
+      "words": [
+        {
+          "word": "Cucumber",
+          "meaning": "خيار",
+          "pronunciation": "كيوكَمبَر"
+        },
+        {
+          "word": "Tomato",
+          "meaning": "طماطم",
+          "pronunciation": "تَمايتو"
+        },
+        {
+          "word": "Carrot",
+          "meaning": "جزر",
+          "pronunciation": "كارَت"
+        },
+        {
+          "word": "Potato",
+          "meaning": "بطاطس",
+          "pronunciation": "بَتيتو"
+        },
+        {
+          "word": "Onion",
+          "meaning": "بصل",
+          "pronunciation": "أنيَن"
+        },
+        {
+          "word": "Garlic",
+          "meaning": "ثوم",
+          "pronunciation": "جارلِك"
+        },
+        {
+          "word": "Cabbage",
+          "meaning": "كرنب",
+          "pronunciation": "كابِج"
+        },
+        {
+          "word": "Broccoli",
+          "meaning": "بروكلي",
+          "pronunciation": "بروكلي"
+        },
+        {
+          "word": "Spinach",
+          "meaning": "سبانخ",
+          "pronunciation": "سبينِتش"
+        },
+        {
+          "word": "Lettuce",
+          "meaning": "خس",
+          "pronunciation": "لِتِس"
+        },
+        {
+          "word": "Pumpkin",
+          "meaning": "يقطين",
+          "pronunciation": "بَ مپكِن"
+        },
+        {
+          "word": "Zucchini",
+          "meaning": "كوسة",
+          "pronunciation": "زوكيني"
+        },
+        {
+          "word": "Aubergine",
+          "meaning": "باذنجان",
+          "pronunciation": "أوبَرجين"
+        },
+        {
+          "word": "Beetroot",
+          "meaning": "شمندر",
+          "pronunciation": "بيتروت"
+        },
+        {
+          "word": "Radish",
+          "meaning": "فجل",
+          "pronunciation": "رادِش"
+        },
+        {
+          "word": "Celery",
+          "meaning": "كرفس",
+          "pronunciation": "سِلَري"
+        },
+        {
+          "word": "Cauliflower",
+          "meaning": "قرنبيط",
+          "pronunciation": "كوليفلاوَر"
+        },
+        {
+          "word": "Mushroom",
+          "meaning": "فطر",
+          "pronunciation": "مَشروم"
+        },
+        {
+          "word": "Lentil",
+          "meaning": "عدس",
+          "pronunciation": "لِنتِل"
+        },
+        {
+          "word": "Chickpea",
+          "meaning": "حمص",
+          "pronunciation": "تشيكبي"
+        }
+      ]
+    },
+    {
+      "id": "workplace_professions",
+      "title": "المهن وأدوار العمل",
+      "emoji": "💼",
+      "words": [
+        {
+          "word": "Accountant",
+          "meaning": "محاسب",
+          "pronunciation": "أكاونتَنت"
+        },
+        {
+          "word": "Architect",
+          "meaning": "مهندس معماري",
+          "pronunciation": "آركِتِكت"
+        },
+        {
+          "word": "Electrician",
+          "meaning": "كهربائي",
+          "pronunciation": "إلكتريشَن"
+        },
+        {
+          "word": "Plumber",
+          "meaning": "سبّاك",
+          "pronunciation": "بلَمر"
+        },
+        {
+          "word": "Mechanic",
+          "meaning": "ميكانيكي",
+          "pronunciation": "مِكانيك"
+        },
+        {
+          "word": "Carpenter",
+          "meaning": "نجّار",
+          "pronunciation": "كاربِنتَر"
+        },
+        {
+          "word": "Receptionist",
+          "meaning": "موظف استقبال",
+          "pronunciation": "رِسِبشَنِست"
+        },
+        {
+          "word": "Secretary",
+          "meaning": "سكرتير",
+          "pronunciation": "سِكرِتَري"
+        },
+        {
+          "word": "Consultant",
+          "meaning": "استشاري",
+          "pronunciation": "كَن سَلتَنت"
+        },
+        {
+          "word": "Supervisor",
+          "meaning": "مشرف",
+          "pronunciation": "سوبرڤايزَر"
+        },
+        {
+          "word": "Intern",
+          "meaning": "متدرب",
+          "pronunciation": "إنتِرن"
+        },
+        {
+          "word": "Freelancer",
+          "meaning": "عامل مستقل",
+          "pronunciation": "فريلانسر"
+        },
+        {
+          "word": "Entrepreneur",
+          "meaning": "رائد أعمال",
+          "pronunciation": "أونترَبرِنور"
+        },
+        {
+          "word": "Retailer",
+          "meaning": "بائع تجزئة",
+          "pronunciation": "ريتيلَر"
+        },
+        {
+          "word": "Wholesaler",
+          "meaning": "تاجر جملة",
+          "pronunciation": "هولسيلَر"
+        },
+        {
+          "word": "Supplier",
+          "meaning": "مورد",
+          "pronunciation": "سَبلايَر"
+        },
+        {
+          "word": "Consumer",
+          "meaning": "مستهلك",
+          "pronunciation": "كَنسيومَر"
+        },
+        {
+          "word": "Cashier",
+          "meaning": "أمين صندوق",
+          "pronunciation": "كاشير"
+        },
+        {
+          "word": "Courier",
+          "meaning": "مندوب توصيل",
+          "pronunciation": "كوريَر"
+        },
+        {
+          "word": "Designer",
+          "meaning": "مصمم",
+          "pronunciation": "ديزاينَر"
+        }
+      ]
+    },
+    {
+      "id": "language_linguistics",
+      "title": "اللغة وعلم اللغة",
+      "emoji": "🔤",
+      "words": [
+        {
+          "word": "Accent",
+          "meaning": "لكنة",
+          "pronunciation": "أكسِنت"
+        },
+        {
+          "word": "Dialect",
+          "meaning": "لهجة",
+          "pronunciation": "دايَلِكت"
+        },
+        {
+          "word": "Vocabulary",
+          "meaning": "مفردات",
+          "pronunciation": "ڤوكابيولَري"
+        },
+        {
+          "word": "Fluency",
+          "meaning": "طلاقة",
+          "pronunciation": "فلوينسي"
+        },
+        {
+          "word": "Translation",
+          "meaning": "ترجمة",
+          "pronunciation": "ترانزليشن"
+        },
+        {
+          "word": "Interpretation",
+          "meaning": "ترجمة شفوية أو تفسير",
+          "pronunciation": "إنتِربريتَيْشن"
+        },
+        {
+          "word": "Pronunciation",
+          "meaning": "نطق",
+          "pronunciation": "برَنانسييشن"
+        },
+        {
+          "word": "Syllable",
+          "meaning": "مقطع صوتي",
+          "pronunciation": "سِلَبُل"
+        },
+        {
+          "word": "Vowel",
+          "meaning": "حرف متحرك",
+          "pronunciation": "ڤاوَل"
+        },
+        {
+          "word": "Consonant",
+          "meaning": "حرف ساكن",
+          "pronunciation": "كونسَنَنت"
+        },
+        {
+          "word": "Synonym",
+          "meaning": "مرادف",
+          "pronunciation": "سينَنِم"
+        },
+        {
+          "word": "Antonym",
+          "meaning": "مضاد",
+          "pronunciation": "أنتَنِم"
+        },
+        {
+          "word": "Homonym",
+          "meaning": "كلمة تتشابه لفظًا أو كتابةً مع أخرى",
+          "pronunciation": "هومَنِم"
+        },
+        {
+          "word": "Idiom",
+          "meaning": "تعبير اصطلاحي",
+          "pronunciation": "إيديَم"
+        },
+        {
+          "word": "Proverb",
+          "meaning": "مثل شائع",
+          "pronunciation": "بروڤِرب"
+        },
+        {
+          "word": "Slang",
+          "meaning": "لغة عامية غير رسمية",
+          "pronunciation": "سلانغ"
+        },
+        {
+          "word": "Phrase",
+          "meaning": "عبارة",
+          "pronunciation": "فريز"
+        },
+        {
+          "word": "Expression",
+          "meaning": "تعبير",
+          "pronunciation": "إكسبريشَن"
+        },
+        {
+          "word": "Punctuation",
+          "meaning": "علامات الترقيم",
+          "pronunciation": "بانكتشوايشن"
+        },
+        {
+          "word": "Spelling",
+          "meaning": "تهجئة",
+          "pronunciation": "سبيلِنغ"
+        }
+      ]
+    },
+    {
+      "id": "outdoor_recreation",
+      "title": "الأنشطة الخارجية والرياضات",
+      "emoji": "🏕️",
+      "words": [
+        {
+          "word": "Hiking",
+          "meaning": "المشي في الطبيعة",
+          "pronunciation": "هايكِنغ"
+        },
+        {
+          "word": "Camping",
+          "meaning": "التخييم",
+          "pronunciation": "كامبِنغ"
+        },
+        {
+          "word": "Fishing",
+          "meaning": "صيد السمك",
+          "pronunciation": "فِشِنغ"
+        },
+        {
+          "word": "Skiing",
+          "meaning": "التزلج على الثلج",
+          "pronunciation": "سكيينغ"
+        },
+        {
+          "word": "Surfing",
+          "meaning": "ركوب الأمواج",
+          "pronunciation": "سيرفِنغ"
+        },
+        {
+          "word": "Climbing",
+          "meaning": "التسلق",
+          "pronunciation": "كلايمِنغ"
+        },
+        {
+          "word": "Badminton",
+          "meaning": "تنس الريشة",
+          "pronunciation": "بادمِنتَن"
+        },
+        {
+          "word": "Volleyball",
+          "meaning": "كرة الطائرة",
+          "pronunciation": "ڤولي بول"
+        },
+        {
+          "word": "Handball",
+          "meaning": "كرة اليد",
+          "pronunciation": "هاند بول"
+        },
+        {
+          "word": "Rugby",
+          "meaning": "الرجبي",
+          "pronunciation": "رَغبي"
+        },
+        {
+          "word": "Cricket",
+          "meaning": "الكريكيت",
+          "pronunciation": "كريكِت"
+        },
+        {
+          "word": "Golf",
+          "meaning": "الجولف",
+          "pronunciation": "جولف"
+        },
+        {
+          "word": "Baseball",
+          "meaning": "البيسبول",
+          "pronunciation": "بيسبول"
+        },
+        {
+          "word": "Skating",
+          "meaning": "التزلج بالعجلات أو الجليد",
+          "pronunciation": "سكيتِنغ"
+        },
+        {
+          "word": "Skateboarding",
+          "meaning": "التزلج بلوح بعجلات",
+          "pronunciation": "سكيت بوردِنغ"
+        },
+        {
+          "word": "Rowing",
+          "meaning": "التجديف",
+          "pronunciation": "روينغ"
+        },
+        {
+          "word": "Kayaking",
+          "meaning": "التجديف بقارب كاياك",
+          "pronunciation": "كايَكِنغ"
+        },
+        {
+          "word": "Canoeing",
+          "meaning": "التجديف بالكانو",
+          "pronunciation": "كَنوينغ"
+        },
+        {
+          "word": "Diving",
+          "meaning": "الغوص",
+          "pronunciation": "دايڤِنغ"
+        },
+        {
+          "word": "Judo",
+          "meaning": "الجودو",
+          "pronunciation": "جودو"
+        }
+      ]
+    },
+    {
+      "id": "emergency_safety",
+      "title": "الطوارئ والسلامة العامة",
+      "emoji": "🧯",
+      "words": [
+        {
+          "word": "Tsunami",
+          "meaning": "تسونامي",
+          "pronunciation": "تسونامي"
+        },
+        {
+          "word": "Tornado",
+          "meaning": "إعصار قمعي",
+          "pronunciation": "تورنايدو"
+        },
+        {
+          "word": "Avalanche",
+          "meaning": "انهيار ثلجي",
+          "pronunciation": "أڤَلانش"
+        },
+        {
+          "word": "Landslide",
+          "meaning": "انهيار أرضي",
+          "pronunciation": "لاندسلايد"
+        },
+        {
+          "word": "Wildfire",
+          "meaning": "حريق غابات",
+          "pronunciation": "وايلد فاير"
+        },
+        {
+          "word": "Cyclone",
+          "meaning": "إعصار حلزوني",
+          "pronunciation": "سايكلون"
+        },
+        {
+          "word": "Aftershock",
+          "meaning": "هزة ارتدادية",
+          "pronunciation": "آفترشوك"
+        },
+        {
+          "word": "Tremor",
+          "meaning": "هزة أرضية",
+          "pronunciation": "تريمَر"
+        },
+        {
+          "word": "Debris",
+          "meaning": "حطام أو أنقاض",
+          "pronunciation": "دَبري"
+        },
+        {
+          "word": "Evacuation",
+          "meaning": "إخلاء",
+          "pronunciation": "إڤاكيويشن"
+        },
+        {
+          "word": "Shelter",
+          "meaning": "مأوى",
+          "pronunciation": "شِلتَر"
+        },
+        {
+          "word": "Rescue",
+          "meaning": "إنقاذ",
+          "pronunciation": "رِسكيو"
+        },
+        {
+          "word": "Relief worker",
+          "meaning": "عامل إغاثة",
+          "pronunciation": "ريليف ووركَر"
+        },
+        {
+          "word": "First aid",
+          "meaning": "إسعافات أولية",
+          "pronunciation": "فيرست إيد"
+        },
+        {
+          "word": "Extinguisher",
+          "meaning": "طفاية حريق",
+          "pronunciation": "إكستينجويشَر"
+        },
+        {
+          "word": "Smoke detector",
+          "meaning": "كاشف دخان",
+          "pronunciation": "سموك ديتِكتَر"
+        },
+        {
+          "word": "Fire alarm",
+          "meaning": "إنذار حريق",
+          "pronunciation": "فاير ألارم"
+        },
+        {
+          "word": "Emergency exit",
+          "meaning": "مخرج طوارئ",
+          "pronunciation": "إميرجِنسي إكزِت"
+        },
+        {
+          "word": "Flashlight",
+          "meaning": "مصباح يدوي",
+          "pronunciation": "فلاش لايت"
+        },
+        {
+          "word": "Siren",
+          "meaning": "صفارة إنذار",
+          "pronunciation": "سايرَن"
+        }
+      ]
+    }
+  ]
+}

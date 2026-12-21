@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.Lisani" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif-rounded</item>
+        <item name="android:colorAccent">#0D8F84</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6F9F7</item>
+        <item name="android:navigationBarColor">#102A35</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">#F6F9F7</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

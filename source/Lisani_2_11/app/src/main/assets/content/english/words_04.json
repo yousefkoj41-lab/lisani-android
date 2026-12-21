@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "English Vocabulary - Additional Words Batch 04",
+  "batch": 4,
+  "word_count": 200,
+  "note_ar": "النطق المكتوب بالعربية تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الإنجليزي داخل التطبيق لسماع النطق الأصلي. هذه الدفعة تحتوي على مفردات جديدة موزعة على عشرة موضوعات.",
+  "categories": [
+    {
+      "id": "kitchen_tools",
+      "title": "أدوات المطبخ",
+      "emoji": "🍳",
+      "words": [
+        {
+          "word": "Saucepan",
+          "meaning": "قدر للطهي",
+          "pronunciation": "سوس بان"
+        },
+        {
+          "word": "Frying pan",
+          "meaning": "مقلاة",
+          "pronunciation": "فرايينج بان"
+        },
+        {
+          "word": "Kettle",
+          "meaning": "غلاية ماء",
+          "pronunciation": "كِتل"
+        },
+        {
+          "word": "Colander",
+          "meaning": "مصفاة للمكرونة",
+          "pronunciation": "كالندر"
+        },
+        {
+          "word": "Grater",
+          "meaning": "مبشرة",
+          "pronunciation": "جريتر"
+        },
+        {
+          "word": "Whisk",
+          "meaning": "مضرب يدوي",
+          "pronunciation": "ويسك"
+        },
+        {
+          "word": "Spatula",
+          "meaning": "ملعقة تقليب مسطحة",
+          "pronunciation": "سباتيولا"
+        },
+        {
+          "word": "Ladle",
+          "meaning": "مغرفة",
+          "pronunciation": "ليدل"
+        },
+        {
+          "word": "Tongs",
+          "meaning": "ملقط طعام",
+          "pronunciation": "تونجز"
+        },
+        {
+          "word": "Peeler",
+          "meaning": "مقشرة",
+          "pronunciation": "بيلر"
+        },
+        {
+          "word": "Chopping board",
+          "meaning": "لوح تقطيع",
+          "pronunciation": "تشوبينج بورد"
+        },
+        {
+          "word": "Rolling pin",
+          "meaning": "نشابة",
+          "pronunciation": "رولينج بن"
+        },
+        {
+          "word": "Measuring cup",
+          "meaning": "كوب قياس",
+          "pronunciation": "ميجرينج كب"
+        },
+        {
+          "word": "Baking tray",
+          "meaning": "صينية خبز",
+          "pronunciation": "بيكينج تري"
+        },
+        {
+          "word": "Oven mitt",
+          "meaning": "قفاز فرن",
+          "pronunciation": "أفن مِت"
+        },
+        {
+          "word": "Can opener",
+          "meaning": "فتاحة علب",
+          "pronunciation": "كان أوبنر"
+        },
+        {
+          "word": "Corkscrew",
+          "meaning": "فتاحة زجاجات بسدادة",
+          "pronunciation": "كورك سكرو"
+        },
+        {
+          "word": "Sieve",
+          "meaning": "منخل / مصفاة دقيقة",
+          "pronunciation": "سيف"
+        },
+        {
+          "word": "Mortar and pestle",
+          "meaning": "هاون ومدقة",
+          "pronunciation": "مورتر أند بستل"
+        },
+        {
+          "word": "Mixing bowl",
+          "meaning": "وعاء خلط",
+          "pronunciation": "ميكسينج بول"
+        }
+      ]
+    },
+    {
+      "id": "cooking_methods",
+      "title": "طرق الطهي والتحضير",
+      "emoji": "🥘",
+      "words": [
+        {
+          "word": "Poach",
+          "meaning": "يسلق بهدوء في سائل ساخن",
+          "pronunciation": "بوتش"
+        },
+        {
+          "word": "Simmer",
+          "meaning": "يترك على نار هادئة",
+          "pronunciation": "سيمر"
+        },
+        {
+          "word": "Steam",
+          "meaning": "يطهو بالبخار",
+          "pronunciation": "ستيم"
+        },
+        {
+          "word": "Grill",
+          "meaning": "يشوي على الشواية",
+          "pronunciation": "جريل"
+        },
+        {
+          "word": "Roast",
+          "meaning": "يشوي في الفرن",
+          "pronunciation": "روست"
+        },
+        {
+          "word": "Broil",
+          "meaning": "يشوي بحرارة مباشرة من أعلى",
+          "pronunciation": "برويل"
+        },
+        {
+          "word": "Sauté",
+          "meaning": "يقلي سريعًا بقليل من الزيت",
+          "pronunciation": "سوتيه"
+        },
+        {
+          "word": "Stir-fry",
+          "meaning": "يقلب ويقلي بسرعة",
+          "pronunciation": "ستير فراي"
+        },
+        {
+          "word": "Chop",
+          "meaning": "يفرم / يقطع",
+          "pronunciation": "تشوب"
+        },
+        {
+          "word": "Slice",
+          "meaning": "يقطع إلى شرائح",
+          "pronunciation": "سلايس"
+        },
+        {
+          "word": "Dice",
+          "meaning": "يقطع إلى مكعبات",
+          "pronunciation": "دايس"
+        },
+        {
+          "word": "Knead",
+          "meaning": "يعجن",
+          "pronunciation": "نيد"
+        },
+        {
+          "word": "Blend",
+          "meaning": "يمزج بالخلاط",
+          "pronunciation": "بليند"
+        },
+        {
+          "word": "Season",
+          "meaning": "يتبل",
+          "pronunciation": "سيزن"
+        },
+        {
+          "word": "Sprinkle",
+          "meaning": "يرش",
+          "pronunciation": "سبرينكل"
+        },
+        {
+          "word": "Marinate",
+          "meaning": "ينقع في التتبيلة",
+          "pronunciation": "مارينيت"
+        },
+        {
+          "word": "Garnish",
+          "meaning": "يزين الطعام",
+          "pronunciation": "جارنيش"
+        },
+        {
+          "word": "Drain",
+          "meaning": "يصفّي السوائل",
+          "pronunciation": "درين"
+        },
+        {
+          "word": "Whip",
+          "meaning": "يخفق",
+          "pronunciation": "ويب"
+        },
+        {
+          "word": "Grate",
+          "meaning": "يبشر",
+          "pronunciation": "جريت"
+        }
+      ]
+    },
+    {
+      "id": "musical_instruments",
+      "title": "الآلات الموسيقية",
+      "emoji": "🎻",
+      "words": [
+        {
+          "word": "Mandolin",
+          "meaning": "مندولين",
+          "pronunciation": "ماندولين"
+        },
+        {
+          "word": "French horn",
+          "meaning": "بوق فرنسي",
+          "pronunciation": "فرينش هورن"
+        },
+        {
+          "word": "Cello",
+          "meaning": "تشيلو",
+          "pronunciation": "تشيلو"
+        },
+        {
+          "word": "Trumpet",
+          "meaning": "بوق",
+          "pronunciation": "ترامبت"
+        },
+        {
+          "word": "Trombone",
+          "meaning": "ترومبون",
+          "pronunciation": "ترومبون"
+        },
+        {
+          "word": "Clarinet",
+          "meaning": "كلارينيت",
+          "pronunciation": "كلارينِت"
+        },
+        {
+          "word": "Flute",
+          "meaning": "ناي / فلوت",
+          "pronunciation": "فلوت"
+        },
+        {
+          "word": "Saxophone",
+          "meaning": "ساكسفون",
+          "pronunciation": "ساكسفون"
+        },
+        {
+          "word": "Harp",
+          "meaning": "قيثارة",
+          "pronunciation": "هارب"
+        },
+        {
+          "word": "Drum kit",
+          "meaning": "مجموعة طبول",
+          "pronunciation": "درام كِت"
+        },
+        {
+          "word": "Cymbal",
+          "meaning": "صنج",
+          "pronunciation": "سيمبل"
+        },
+        {
+          "word": "Tambourine",
+          "meaning": "دف",
+          "pronunciation": "تامبورين"
+        },
+        {
+          "word": "Accordion",
+          "meaning": "أكورديون",
+          "pronunciation": "أكورديون"
+        },
+        {
+          "word": "Banjo",
+          "meaning": "بانجو",
+          "pronunciation": "بانجو"
+        },
+        {
+          "word": "Ukulele",
+          "meaning": "يوكوليلي",
+          "pronunciation": "يوكوليلي"
+        },
+        {
+          "word": "Harmonica",
+          "meaning": "هارمونيكا",
+          "pronunciation": "هارمونيكا"
+        },
+        {
+          "word": "Bassoon",
+          "meaning": "باسون",
+          "pronunciation": "باسون"
+        },
+        {
+          "word": "Oboe",
+          "meaning": "أوبوا",
+          "pronunciation": "أوبو"
+        },
+        {
+          "word": "Xylophone",
+          "meaning": "إكسيليفون",
+          "pronunciation": "زايلوفون"
+        },
+        {
+          "word": "Maracas",
+          "meaning": "ماراكاس",
+          "pronunciation": "ماراكاس"
+        }
+      ]
+    },
+    {
+      "id": "music_terms",
+      "title": "مصطلحات الموسيقى",
+      "emoji": "🎼",
+      "words": [
+        {
+          "word": "Refrain",
+          "meaning": "لازمة متكررة في أغنية",
+          "pronunciation": "ريفراين"
+        },
+        {
+          "word": "Counterpoint",
+          "meaning": "تعدد لحني متداخل",
+          "pronunciation": "كاونتر بوينت"
+        },
+        {
+          "word": "Harmony",
+          "meaning": "تناغم صوتي",
+          "pronunciation": "هارموني"
+        },
+        {
+          "word": "Tempo",
+          "meaning": "سرعة الإيقاع",
+          "pronunciation": "تيمبو"
+        },
+        {
+          "word": "Pitch",
+          "meaning": "حدة الصوت",
+          "pronunciation": "بيتش"
+        },
+        {
+          "word": "Chorus",
+          "meaning": "لازمة الأغنية",
+          "pronunciation": "كورَس"
+        },
+        {
+          "word": "Verse",
+          "meaning": "مقطع من الأغنية",
+          "pronunciation": "فيرس"
+        },
+        {
+          "word": "Lyrics",
+          "meaning": "كلمات الأغنية",
+          "pronunciation": "ليريكس"
+        },
+        {
+          "word": "Composer",
+          "meaning": "ملحن",
+          "pronunciation": "كمبوزر"
+        },
+        {
+          "word": "Conductor",
+          "meaning": "قائد أوركسترا",
+          "pronunciation": "كوندَكتر"
+        },
+        {
+          "word": "Symphony",
+          "meaning": "سيمفونية",
+          "pronunciation": "سيمفوني"
+        },
+        {
+          "word": "Ensemble",
+          "meaning": "فرقة موسيقية",
+          "pronunciation": "أونسمبل"
+        },
+        {
+          "word": "Rehearsal",
+          "meaning": "بروفة",
+          "pronunciation": "ريهيرسل"
+        },
+        {
+          "word": "Acoustics",
+          "meaning": "علم الصوتيات",
+          "pronunciation": "أكوستكس"
+        },
+        {
+          "word": "Auditorium",
+          "meaning": "قاعة عروض",
+          "pronunciation": "أوديتوريوم"
+        },
+        {
+          "word": "Microphone",
+          "meaning": "ميكروفون",
+          "pronunciation": "مايكروفون"
+        },
+        {
+          "word": "Amplifier",
+          "meaning": "مكبر صوت",
+          "pronunciation": "أمبليفاير"
+        },
+        {
+          "word": "Recording",
+          "meaning": "تسجيل",
+          "pronunciation": "ريكوردينج"
+        },
+        {
+          "word": "Playlist",
+          "meaning": "قائمة تشغيل",
+          "pronunciation": "بلاي ليست"
+        },
+        {
+          "word": "Genre",
+          "meaning": "نوع فني",
+          "pronunciation": "جانر"
+        }
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "الأدب والكتب",
+      "emoji": "📖",
+      "words": [
+        {
+          "word": "Novel",
+          "meaning": "رواية",
+          "pronunciation": "نوفل"
+        },
+        {
+          "word": "Novella",
+          "meaning": "رواية قصيرة",
+          "pronunciation": "نوفيلا"
+        },
+        {
+          "word": "Short story",
+          "meaning": "قصة قصيرة",
+          "pronunciation": "شورت ستوري"
+        },
+        {
+          "word": "Poetry",
+          "meaning": "الشعر",
+          "pronunciation": "بوإتري"
+        },
+        {
+          "word": "Biography",
+          "meaning": "سيرة ذاتية لشخص",
+          "pronunciation": "بايوجرافي"
+        },
+        {
+          "word": "Autobiography",
+          "meaning": "سيرة يكتبها الشخص عن نفسه",
+          "pronunciation": "أوتوبايوجرافي"
+        },
+        {
+          "word": "Memoir",
+          "meaning": "مذكرات شخصية",
+          "pronunciation": "ميموار"
+        },
+        {
+          "word": "Fable",
+          "meaning": "حكاية رمزية",
+          "pronunciation": "فيبل"
+        },
+        {
+          "word": "Myth",
+          "meaning": "أسطورة",
+          "pronunciation": "ميث"
+        },
+        {
+          "word": "Fairy tale",
+          "meaning": "حكاية خرافية",
+          "pronunciation": "فيري تيل"
+        },
+        {
+          "word": "Plot",
+          "meaning": "حبكة القصة",
+          "pronunciation": "بلوت"
+        },
+        {
+          "word": "Narrator",
+          "meaning": "راوي",
+          "pronunciation": "ناريتر"
+        },
+        {
+          "word": "Chapter",
+          "meaning": "فصل من كتاب",
+          "pronunciation": "تشابتر"
+        },
+        {
+          "word": "Paragraph",
+          "meaning": "فقرة",
+          "pronunciation": "باراجراف"
+        },
+        {
+          "word": "Metaphor",
+          "meaning": "استعارة",
+          "pronunciation": "ميتافور"
+        },
+        {
+          "word": "Simile",
+          "meaning": "تشبيه",
+          "pronunciation": "سيميلي"
+        },
+        {
+          "word": "Protagonist",
+          "meaning": "الشخصية الرئيسية",
+          "pronunciation": "بروتاجونيست"
+        },
+        {
+          "word": "Antagonist",
+          "meaning": "الشخصية المضادة",
+          "pronunciation": "أنتاجونيست"
+        },
+        {
+          "word": "Manuscript",
+          "meaning": "مخطوطة",
+          "pronunciation": "مانيوسكريبت"
+        },
+        {
+          "word": "Publisher",
+          "meaning": "ناشر",
+          "pronunciation": "بابليشر"
+        }
+      ]
+    },
+    {
+      "id": "cinema_tv",
+      "title": "السينما والتلفزيون",
+      "emoji": "🎬",
+      "words": [
+        {
+          "word": "Screenplay",
+          "meaning": "سيناريو",
+          "pronunciation": "سكرين بلاي"
+        },
+        {
+          "word": "Cameraman",
+          "meaning": "مصور سينمائي",
+          "pronunciation": "كاميرامان"
+        },
+        {
+          "word": "Producer",
+          "meaning": "منتج فني",
+          "pronunciation": "بروديوسر"
+        },
+        {
+          "word": "Stunt performer",
+          "meaning": "مؤدي مشاهد خطرة",
+          "pronunciation": "ستانت بيرفورمر"
+        },
+        {
+          "word": "Voice actor",
+          "meaning": "ممثل أداء صوتي",
+          "pronunciation": "فويس آكتور"
+        },
+        {
+          "word": "Cinematography",
+          "meaning": "التصوير السينمائي",
+          "pronunciation": "سينماتوجرافي"
+        },
+        {
+          "word": "Soundtrack",
+          "meaning": "الموسيقى التصويرية",
+          "pronunciation": "ساوند تراك"
+        },
+        {
+          "word": "Subtitle",
+          "meaning": "ترجمة مكتوبة",
+          "pronunciation": "ساب تايتل"
+        },
+        {
+          "word": "Dubbing",
+          "meaning": "دبلجة",
+          "pronunciation": "دابينج"
+        },
+        {
+          "word": "Premiere",
+          "meaning": "العرض الأول",
+          "pronunciation": "بريمير"
+        },
+        {
+          "word": "Sequel",
+          "meaning": "جزء لاحق",
+          "pronunciation": "سيكول"
+        },
+        {
+          "word": "Prequel",
+          "meaning": "جزء سابق للأحداث",
+          "pronunciation": "بريكول"
+        },
+        {
+          "word": "Documentary",
+          "meaning": "فيلم وثائقي",
+          "pronunciation": "دوكيومنتري"
+        },
+        {
+          "word": "Animation",
+          "meaning": "رسوم متحركة",
+          "pronunciation": "أنيمايشن"
+        },
+        {
+          "word": "Scene",
+          "meaning": "مشهد",
+          "pronunciation": "سين"
+        },
+        {
+          "word": "Episode",
+          "meaning": "حلقة",
+          "pronunciation": "إبيسود"
+        },
+        {
+          "word": "Series",
+          "meaning": "مسلسل / سلسلة",
+          "pronunciation": "سيريز"
+        },
+        {
+          "word": "Cast",
+          "meaning": "طاقم التمثيل",
+          "pronunciation": "كاست"
+        },
+        {
+          "word": "Crew",
+          "meaning": "طاقم العمل",
+          "pronunciation": "كرو"
+        },
+        {
+          "word": "Special effect",
+          "meaning": "مؤثر خاص",
+          "pronunciation": "سبيشال إفكت"
+        }
+      ]
+    },
+    {
+      "id": "mathematics",
+      "title": "الرياضيات والقياس",
+      "emoji": "➗",
+      "words": [
+        {
+          "word": "Addition",
+          "meaning": "الجمع",
+          "pronunciation": "أديشن"
+        },
+        {
+          "word": "Subtraction",
+          "meaning": "الطرح",
+          "pronunciation": "سبتراكشن"
+        },
+        {
+          "word": "Multiplication",
+          "meaning": "الضرب",
+          "pronunciation": "مالتبيليكايشن"
+        },
+        {
+          "word": "Division",
+          "meaning": "القسمة",
+          "pronunciation": "ديفيجن"
+        },
+        {
+          "word": "Fraction",
+          "meaning": "كسر",
+          "pronunciation": "فراكشن"
+        },
+        {
+          "word": "Decimal",
+          "meaning": "عدد عشري",
+          "pronunciation": "ديسيمال"
+        },
+        {
+          "word": "Percentage",
+          "meaning": "نسبة مئوية",
+          "pronunciation": "برسنتيج"
+        },
+        {
+          "word": "Equation",
+          "meaning": "معادلة",
+          "pronunciation": "إكويجن"
+        },
+        {
+          "word": "Variable",
+          "meaning": "متغير",
+          "pronunciation": "فيريابل"
+        },
+        {
+          "word": "Formula",
+          "meaning": "صيغة / قانون رياضي",
+          "pronunciation": "فورميولا"
+        },
+        {
+          "word": "Numerator",
+          "meaning": "بسط الكسر",
+          "pronunciation": "نيوميريتور"
+        },
+        {
+          "word": "Denominator",
+          "meaning": "مقام الكسر",
+          "pronunciation": "دينومينيتور"
+        },
+        {
+          "word": "Integer",
+          "meaning": "عدد صحيح",
+          "pronunciation": "إنتيجر"
+        },
+        {
+          "word": "Prime number",
+          "meaning": "عدد أولي",
+          "pronunciation": "برايم نامبر"
+        },
+        {
+          "word": "Average",
+          "meaning": "متوسط حسابي",
+          "pronunciation": "أفريج"
+        },
+        {
+          "word": "Radius",
+          "meaning": "نصف القطر",
+          "pronunciation": "ريديوس"
+        },
+        {
+          "word": "Diameter",
+          "meaning": "قطر الدائرة",
+          "pronunciation": "داياميتر"
+        },
+        {
+          "word": "Circumference",
+          "meaning": "محيط الدائرة",
+          "pronunciation": "سيركمفرنس"
+        },
+        {
+          "word": "Perimeter",
+          "meaning": "محيط الشكل",
+          "pronunciation": "بريميتر"
+        },
+        {
+          "word": "Volume",
+          "meaning": "حجم",
+          "pronunciation": "فوليوم"
+        }
+      ]
+    },
+    {
+      "id": "astronomy_space",
+      "title": "الفلك والفضاء",
+      "emoji": "🚀",
+      "words": [
+        {
+          "word": "Astrophysics",
+          "meaning": "الفيزياء الفلكية",
+          "pronunciation": "أستروفيزيكس"
+        },
+        {
+          "word": "Exoplanet",
+          "meaning": "كوكب خارج المجموعة الشمسية",
+          "pronunciation": "إكزوبلانت"
+        },
+        {
+          "word": "Dwarf planet",
+          "meaning": "كوكب قزم",
+          "pronunciation": "دورف بلانِت"
+        },
+        {
+          "word": "Solar system",
+          "meaning": "النظام الشمسي",
+          "pronunciation": "سولار سيستم"
+        },
+        {
+          "word": "Lunar rover",
+          "meaning": "مركبة جوالة على القمر",
+          "pronunciation": "لونار روفر"
+        },
+        {
+          "word": "Launch vehicle",
+          "meaning": "مركبة إطلاق فضائية",
+          "pronunciation": "لونش فيهيكل"
+        },
+        {
+          "word": "Orbit",
+          "meaning": "مدار",
+          "pronunciation": "أوربت"
+        },
+        {
+          "word": "Comet",
+          "meaning": "مذنب",
+          "pronunciation": "كوميت"
+        },
+        {
+          "word": "Asteroid",
+          "meaning": "كويكب",
+          "pronunciation": "أستيرويد"
+        },
+        {
+          "word": "Meteor",
+          "meaning": "شهاب",
+          "pronunciation": "ميتيور"
+        },
+        {
+          "word": "Space station",
+          "meaning": "محطة فضاء",
+          "pronunciation": "سبيس ستيشن"
+        },
+        {
+          "word": "Astronaut",
+          "meaning": "رائد فضاء",
+          "pronunciation": "أسترونوت"
+        },
+        {
+          "word": "Spacecraft",
+          "meaning": "مركبة فضائية",
+          "pronunciation": "سبيس كرافت"
+        },
+        {
+          "word": "Spacesuit",
+          "meaning": "بدلة فضاء",
+          "pronunciation": "سبيس سوت"
+        },
+        {
+          "word": "Asteroid belt",
+          "meaning": "حزام الكويكبات",
+          "pronunciation": "أستيرويد بيلت"
+        },
+        {
+          "word": "Nebula",
+          "meaning": "سديم",
+          "pronunciation": "نيبيولا"
+        },
+        {
+          "word": "Eclipse",
+          "meaning": "كسوف / خسوف",
+          "pronunciation": "إكليبس"
+        },
+        {
+          "word": "Constellation",
+          "meaning": "كوكبة نجوم",
+          "pronunciation": "كونستيليشن"
+        },
+        {
+          "word": "Milky Way",
+          "meaning": "درب التبانة",
+          "pronunciation": "ميلكي واي"
+        },
+        {
+          "word": "Black hole",
+          "meaning": "ثقب أسود",
+          "pronunciation": "بلاك هول"
+        }
+      ]
+    },
+    {
+      "id": "geology_minerals",
+      "title": "الجيولوجيا والمعادن",
+      "emoji": "🪨",
+      "words": [
+        {
+          "word": "Geology",
+          "meaning": "علم الأرض",
+          "pronunciation": "جيولوجي"
+        },
+        {
+          "word": "Mineral",
+          "meaning": "معدن",
+          "pronunciation": "مينيرال"
+        },
+        {
+          "word": "Crystal",
+          "meaning": "بلورة",
+          "pronunciation": "كريستال"
+        },
+        {
+          "word": "Quartz",
+          "meaning": "كوارتز",
+          "pronunciation": "كورتس"
+        },
+        {
+          "word": "Basalt",
+          "meaning": "بازلت",
+          "pronunciation": "باسولت"
+        },
+        {
+          "word": "Obsidian",
+          "meaning": "سبج",
+          "pronunciation": "أوبسيديان"
+        },
+        {
+          "word": "Limestone",
+          "meaning": "حجر جيري",
+          "pronunciation": "لايم ستون"
+        },
+        {
+          "word": "Fossil",
+          "meaning": "أحفورة",
+          "pronunciation": "فوسل"
+        },
+        {
+          "word": "Pumice",
+          "meaning": "حجر الخفاف",
+          "pronunciation": "باميس"
+        },
+        {
+          "word": "Crater",
+          "meaning": "فوهة",
+          "pronunciation": "كريتر"
+        },
+        {
+          "word": "Magma",
+          "meaning": "صهارة",
+          "pronunciation": "ماجما"
+        },
+        {
+          "word": "Lava",
+          "meaning": "حمم بركانية",
+          "pronunciation": "لافا"
+        },
+        {
+          "word": "Earthquake",
+          "meaning": "زلزال",
+          "pronunciation": "إيرث كويك"
+        },
+        {
+          "word": "Fault line",
+          "meaning": "صدع جيولوجي",
+          "pronunciation": "فولت لاين"
+        },
+        {
+          "word": "Mica",
+          "meaning": "ميكا",
+          "pronunciation": "مايكا"
+        },
+        {
+          "word": "Ore",
+          "meaning": "خام معدني",
+          "pronunciation": "أور"
+        },
+        {
+          "word": "Quarry",
+          "meaning": "محجر",
+          "pronunciation": "كواري"
+        },
+        {
+          "word": "Stalactite",
+          "meaning": "هوابط الكهوف",
+          "pronunciation": "ستالاكتايت"
+        },
+        {
+          "word": "Erosion",
+          "meaning": "تعرية",
+          "pronunciation": "إيروجن"
+        },
+        {
+          "word": "Sediment",
+          "meaning": "رواسب",
+          "pronunciation": "سيديمينت"
+        }
+      ]
+    },
+    {
+      "id": "vehicle_mechanics",
+      "title": "السيارات وأجزاؤها",
+      "emoji": "🚘",
+      "words": [
+        {
+          "word": "Engine",
+          "meaning": "محرك",
+          "pronunciation": "إنجن"
+        },
+        {
+          "word": "Gearbox",
+          "meaning": "ناقل الحركة",
+          "pronunciation": "جيربوكس"
+        },
+        {
+          "word": "Clutch",
+          "meaning": "قابض",
+          "pronunciation": "كلتش"
+        },
+        {
+          "word": "Brake pedal",
+          "meaning": "دواسة الفرامل",
+          "pronunciation": "بريك بيدل"
+        },
+        {
+          "word": "Accelerator",
+          "meaning": "دواسة الوقود",
+          "pronunciation": "أكسيليريتور"
+        },
+        {
+          "word": "Steering wheel",
+          "meaning": "عجلة القيادة",
+          "pronunciation": "ستيرينج ويل"
+        },
+        {
+          "word": "Tyre",
+          "meaning": "إطار سيارة",
+          "pronunciation": "تاير"
+        },
+        {
+          "word": "Wheel rim",
+          "meaning": "جنط العجلة",
+          "pronunciation": "ويل ريم"
+        },
+        {
+          "word": "Windscreen",
+          "meaning": "الزجاج الأمامي",
+          "pronunciation": "ويندسكرين"
+        },
+        {
+          "word": "Wiper",
+          "meaning": "ماسحة الزجاج",
+          "pronunciation": "وايبر"
+        },
+        {
+          "word": "Headlight",
+          "meaning": "مصباح أمامي",
+          "pronunciation": "هيدلايت"
+        },
+        {
+          "word": "Taillight",
+          "meaning": "مصباح خلفي",
+          "pronunciation": "تيل لايت"
+        },
+        {
+          "word": "Seat belt",
+          "meaning": "حزام الأمان",
+          "pronunciation": "سيت بيلت"
+        },
+        {
+          "word": "Dashboard",
+          "meaning": "لوحة القيادة",
+          "pronunciation": "داش بورد"
+        },
+        {
+          "word": "Fuel tank",
+          "meaning": "خزان الوقود",
+          "pronunciation": "فيول تانك"
+        },
+        {
+          "word": "Exhaust pipe",
+          "meaning": "أنبوب العادم",
+          "pronunciation": "إجزوست بايب"
+        },
+        {
+          "word": "Radiator",
+          "meaning": "مبرد المحرك",
+          "pronunciation": "رادياتر"
+        },
+        {
+          "word": "Spark plug",
+          "meaning": "شمعة الإشعال",
+          "pronunciation": "سبارك بلج"
+        },
+        {
+          "word": "Battery",
+          "meaning": "بطارية",
+          "pronunciation": "باتري"
+        },
+        {
+          "word": "Bonnet",
+          "meaning": "غطاء المحرك",
+          "pronunciation": "بونِت"
+        }
+      ]
+    }
+  ]
+}

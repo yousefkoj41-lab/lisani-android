@@ -1,0 +1,69 @@
+{
+  "language": "en",
+  "title": "مكتبة الكلمات الإنجليزية - الدفعة العاشرة والأخيرة",
+  "batch": 10,
+  "word_count": 32,
+  "note_ar": "دفعة ختامية من 32 مفردة إنجليزية في أربعة موضوعات متخصصة. النطق العربي تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الصوتي في التطبيق لسماع اللفظ الأصلي.",
+  "categories": [
+    {
+      "id": "marine_ecology",
+      "title": "البيئة البحرية",
+      "emoji": "🌊",
+      "words": [
+        {"word": "Estuary", "meaning": "مصبّ النهر حيث يلتقي بمياه البحر", "pronunciation": "إستشُوَري"},
+        {"word": "Seagrass", "meaning": "أعشاب بحرية", "pronunciation": "سي جراس"},
+        {"word": "Phytoplankton", "meaning": "العوالق النباتية", "pronunciation": "فايتو بلانكتُن"},
+        {"word": "Zooplankton", "meaning": "العوالق الحيوانية", "pronunciation": "زو بلانكتُن"},
+        {"word": "Brackish", "meaning": "قليل الملوحة؛ مزيج من الماء العذب والمالح", "pronunciation": "براكِش"},
+        {"word": "Salinity", "meaning": "ملوحة المياه", "pronunciation": "سالينِتي"},
+        {"word": "Bycatch", "meaning": "كائنات تُصاد عرضًا أثناء صيد كائنات أخرى", "pronunciation": "باي كاتش"},
+        {"word": "Spawning", "meaning": "وضع البيض أو إطلاق البيوض في الماء", "pronunciation": "سبونينج"}
+      ]
+    },
+    {
+      "id": "energy_storage",
+      "title": "تقنيات الطاقة والتخزين",
+      "emoji": "🔋",
+      "words": [
+        {"word": "Electrolyzer", "meaning": "جهاز التحليل الكهربائي", "pronunciation": "إلكترولايزر"},
+        {"word": "Electrolysis", "meaning": "التحليل الكهربائي", "pronunciation": "إلكترولِسِس"},
+        {"word": "Supercapacitor", "meaning": "مكثّف فائق لتخزين الطاقة", "pronunciation": "سوبر كاباسيتَر"},
+        {"word": "Anode", "meaning": "المصعد الكهربائي", "pronunciation": "آنود"},
+        {"word": "Cathode", "meaning": "المهبط الكهربائي", "pronunciation": "كاثود"},
+        {"word": "Microgrid", "meaning": "شبكة كهرباء محلية صغيرة", "pronunciation": "مايكرو جريد"},
+        {"word": "Anaerobic digestion", "meaning": "الهضم اللاهوائي لإنتاج الغاز الحيوي", "pronunciation": "آن إيروبِك دايجِستشَن"},
+        {"word": "Carbon sequestration", "meaning": "احتجاز الكربون وتخزينه", "pronunciation": "كاربَن سيكويستريشن"}
+      ]
+    },
+    {
+      "id": "microbiology",
+      "title": "علم الأحياء الدقيقة",
+      "emoji": "🧫",
+      "words": [
+        {"word": "Pathogen", "meaning": "مُسبّب المرض", "pronunciation": "باثَجِن"},
+        {"word": "Antibody", "meaning": "جسم مضاد", "pronunciation": "آنتي بودي"},
+        {"word": "Antigen", "meaning": "مستضد؛ مادة يتعرف عليها الجهاز المناعي", "pronunciation": "آنتيجِن"},
+        {"word": "Microorganism", "meaning": "كائن حي دقيق", "pronunciation": "مايكرو أورجانيزِم"},
+        {"word": "Incubation", "meaning": "الحضانة أو فترة التفريخ/نمو الميكروبات", "pronunciation": "إنكيوبَيشن"},
+        {"word": "Inoculation", "meaning": "التلقيح أو إدخال عينة إلى وسط نمو", "pronunciation": "إنوكْيولَيشن"},
+        {"word": "Culture broth", "meaning": "وسط زرع سائل لتنمية الكائنات الدقيقة", "pronunciation": "كالتشر بروث"},
+        {"word": "Agar plate", "meaning": "طبق آجار لزراعة الميكروبات", "pronunciation": "إيجار بليت"}
+      ]
+    },
+    {
+      "id": "personal_finance",
+      "title": "مصطلحات مالية متخصصة",
+      "emoji": "💳",
+      "words": [
+        {"word": "Amortization", "meaning": "سداد الدين على أقساط موزعة زمنيًا", "pronunciation": "أمورتيزَيشن"},
+        {"word": "Escrow", "meaning": "حساب ضمان يحتفظ فيه طرف محايد بالأموال مؤقتًا", "pronunciation": "إسكرو"},
+        {"word": "Principal", "meaning": "أصل المبلغ أو رأس المال قبل الفوائد", "pronunciation": "برينسِبَل"},
+        {"word": "Solvency", "meaning": "القدرة على الوفاء بالالتزامات المالية", "pronunciation": "سولفِنسي"},
+        {"word": "Underwriting", "meaning": "تقييم المخاطر قبل الموافقة على التأمين أو التمويل", "pronunciation": "أندَر رايتينج"},
+        {"word": "Premium", "meaning": "قسط التأمين", "pronunciation": "بريميَم"},
+        {"word": "Compound interest", "meaning": "الفائدة المركبة", "pronunciation": "كومباوند إنترِست"},
+        {"word": "Liquidity", "meaning": "السيولة؛ سهولة تحويل الأصل إلى نقد", "pronunciation": "ليكْويدِتي"}
+      ]
+    }
+  ]
+}

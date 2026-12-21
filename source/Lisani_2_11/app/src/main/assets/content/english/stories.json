@@ -1,0 +1,111 @@
+{
+  "language": "en",
+  "stories": [
+    {
+      "id": "morning-cafe",
+      "title": "A Morning at the Café",
+      "summary": "Maya orders a drink and talks politely to the café worker.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Maya walks into a small café.",
+          "translation": "تدخل مايا مقهى صغيرًا.",
+          "question": "إلى أين دخلت مايا؟",
+          "options": [
+            "A café",
+            "A station",
+            "A library"
+          ],
+          "answer": 0,
+          "explanation": "A café تعني مقهى.",
+          "translation_en": "Maya enters a small café.",
+          "question_en": "Where does Maya go?",
+          "explanation_en": "A café is a small place where people buy drinks and food."
+        },
+        {
+          "text": "She says, “A tea, please.”",
+          "translation": "تقول: شاي من فضلك.",
+          "question": "ماذا طلبت مايا؟",
+          "options": [
+            "A tea",
+            "A sandwich",
+            "A taxi"
+          ],
+          "answer": 0,
+          "explanation": "A tea تعني كوب شاي.",
+          "translation_en": "She says: “A tea, please.”",
+          "question_en": "What does Maya order?",
+          "explanation_en": "A tea means a cup of tea."
+        },
+        {
+          "text": "The tea is hot, and Maya says, “Thank you!”",
+          "translation": "الشاي ساخن، وتقول مايا: شكرًا لك!",
+          "question": "كيف كان الشاي؟",
+          "options": [
+            "Hot",
+            "Cold",
+            "Empty"
+          ],
+          "answer": 0,
+          "explanation": "Hot تعني ساخن.",
+          "translation_en": "The tea is hot, and Maya says thank you.",
+          "question_en": "How is the tea?",
+          "explanation_en": "Hot means having a high temperature."
+        }
+      ]
+    },
+    {
+      "id": "train-station",
+      "title": "At the Train Station",
+      "summary": "Omar checks a timetable and buys a ticket.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Omar is at the train station.",
+          "translation": "عمر في محطة القطار.",
+          "question": "أين عمر؟",
+          "options": [
+            "At the station",
+            "At the beach",
+            "At the hospital"
+          ],
+          "answer": 0,
+          "explanation": "Train station تعني محطة القطار.",
+          "translation_en": "Omar is at the train station.",
+          "question_en": "Where is Omar?",
+          "explanation_en": "A train station is a place where trains arrive and leave."
+        },
+        {
+          "text": "He asks, “What time does the train leave?”",
+          "translation": "يسأل: في أي ساعة يغادر القطار؟",
+          "question": "عن ماذا يسأل عمر؟",
+          "options": [
+            "The train time",
+            "The weather",
+            "The food"
+          ],
+          "answer": 0,
+          "explanation": "What time تعني في أي ساعة.",
+          "translation_en": "He asks what time the train leaves.",
+          "question_en": "What does Omar ask about?",
+          "explanation_en": "What time asks about the hour."
+        },
+        {
+          "text": "He buys a ticket to Oxford.",
+          "translation": "يشتري تذكرة إلى أكسفورد.",
+          "question": "إلى أين يذهب عمر؟",
+          "options": [
+            "Oxford",
+            "London",
+            "Bristol"
+          ],
+          "answer": 0,
+          "explanation": "A ticket to Oxford تعني تذكرة إلى أكسفورد.",
+          "translation_en": "He buys a ticket to Oxford.",
+          "question_en": "Where is Omar going?",
+          "explanation_en": "A ticket to Oxford means he will travel to Oxford."
+        }
+      ]
+    }
+  ]
+}

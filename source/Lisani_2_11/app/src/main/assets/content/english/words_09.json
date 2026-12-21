@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "مكتبة الكلمات الإنجليزية - الدفعة التاسعة",
+  "batch": 9,
+  "word_count": 200,
+  "note_ar": "دفعة من 200 مفردة إنجليزية موزعة على عشرة موضوعات جديدة. النطق العربي تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الصوتي في التطبيق لسماع اللفظ الأصلي.",
+  "categories": [
+    {
+      "id": "archaeology_ancient_history",
+      "title": "علم الآثار والتاريخ القديم",
+      "emoji": "🏺",
+      "words": [
+        {
+          "word": "archaeologist",
+          "meaning": "عالم آثار",
+          "pronunciation": "آركيولوجيست"
+        },
+        {
+          "word": "excavation",
+          "meaning": "تنقيب أثري",
+          "pronunciation": "إكسكافيشن"
+        },
+        {
+          "word": "artifact",
+          "meaning": "قطعة أثرية",
+          "pronunciation": "آرتيفاكت"
+        },
+        {
+          "word": "hieroglyph",
+          "meaning": "رمز هيروغليفي",
+          "pronunciation": "هايروجليف"
+        },
+        {
+          "word": "sarcophagus",
+          "meaning": "تابوت حجري",
+          "pronunciation": "ساركوفاجَس"
+        },
+        {
+          "word": "mummy",
+          "meaning": "مومياء",
+          "pronunciation": "مَمي"
+        },
+        {
+          "word": "papyrus",
+          "meaning": "بردي",
+          "pronunciation": "بابايرَس"
+        },
+        {
+          "word": "cartouche",
+          "meaning": "خرطوشة ملكية",
+          "pronunciation": "كارْتوش"
+        },
+        {
+          "word": "obelisk",
+          "meaning": "مسلة",
+          "pronunciation": "أوبليسك"
+        },
+        {
+          "word": "inscription",
+          "meaning": "نقش كتابي",
+          "pronunciation": "إنسكريپشن"
+        },
+        {
+          "word": "pottery shard",
+          "meaning": "كسرة فخار",
+          "pronunciation": "بوتري شارد"
+        },
+        {
+          "word": "burial chamber",
+          "meaning": "حجرة دفن",
+          "pronunciation": "بيريال تشيمبر"
+        },
+        {
+          "word": "royal tomb",
+          "meaning": "مقبرة ملكية",
+          "pronunciation": "رويال توم"
+        },
+        {
+          "word": "ancient kingdom",
+          "meaning": "مملكة قديمة",
+          "pronunciation": "إينشَنت كينجدَم"
+        },
+        {
+          "word": "pharaoh",
+          "meaning": "فرعون",
+          "pronunciation": "فيرو"
+        },
+        {
+          "word": "dynasty",
+          "meaning": "أسرة حاكمة",
+          "pronunciation": "داينَستي"
+        },
+        {
+          "word": "ritual object",
+          "meaning": "قطعة طقسية",
+          "pronunciation": "ريتشيول أوبجكت"
+        },
+        {
+          "word": "funerary mask",
+          "meaning": "قناع جنائزي",
+          "pronunciation": "فيوونِري ماسك"
+        },
+        {
+          "word": "archaeological site",
+          "meaning": "موقع أثري",
+          "pronunciation": "آركيولوجيكال سايت"
+        },
+        {
+          "word": "carbon dating",
+          "meaning": "التأريخ بالكربون",
+          "pronunciation": "كاربن ديتينج"
+        }
+      ]
+    },
+    {
+      "id": "museum_heritage",
+      "title": "المتاحف وحفظ التراث",
+      "emoji": "🏛️",
+      "words": [
+        {
+          "word": "curator",
+          "meaning": "أمين متحف",
+          "pronunciation": "كيوريتَر"
+        },
+        {
+          "word": "conservator",
+          "meaning": "مختص ترميم وحفظ",
+          "pronunciation": "كونسيرڤيتَر"
+        },
+        {
+          "word": "provenance",
+          "meaning": "مصدر القطعة وتاريخ ملكيتها",
+          "pronunciation": "بروفينَنس"
+        },
+        {
+          "word": "accession number",
+          "meaning": "رقم قيد القطعة",
+          "pronunciation": "أكسِشن نامبَر"
+        },
+        {
+          "word": "display case",
+          "meaning": "صندوق عرض زجاجي",
+          "pronunciation": "ديسبلاي كيس"
+        },
+        {
+          "word": "museum guide",
+          "meaning": "مرشد متحف",
+          "pronunciation": "ميوزيَم جايد"
+        },
+        {
+          "word": "audio guide",
+          "meaning": "دليل صوتي",
+          "pronunciation": "أوديو جايد"
+        },
+        {
+          "word": "gallery label",
+          "meaning": "بطاقة تعريف المعروض",
+          "pronunciation": "جالَري ليبَل"
+        },
+        {
+          "word": "loan agreement",
+          "meaning": "اتفاقية إعارة",
+          "pronunciation": "لون أجريمَنت"
+        },
+        {
+          "word": "conservation lab",
+          "meaning": "مختبر الحفظ والترميم",
+          "pronunciation": "كونسيرڤيشن لاب"
+        },
+        {
+          "word": "restoration work",
+          "meaning": "أعمال الترميم",
+          "pronunciation": "ريستورَيشن وورك"
+        },
+        {
+          "word": "preservation plan",
+          "meaning": "خطة الحفاظ",
+          "pronunciation": "بريزيرڤيشن بلان"
+        },
+        {
+          "word": "heritage site",
+          "meaning": "موقع تراثي",
+          "pronunciation": "هيريتِج سايت"
+        },
+        {
+          "word": "cultural property",
+          "meaning": "ممتلك ثقافي",
+          "pronunciation": "كالشرال بروبرتي"
+        },
+        {
+          "word": "replica",
+          "meaning": "نسخة طبق الأصل",
+          "pronunciation": "ريپليكا"
+        },
+        {
+          "word": "donation record",
+          "meaning": "سجل التبرعات",
+          "pronunciation": "دونيشن ريكورد"
+        },
+        {
+          "word": "collection storage",
+          "meaning": "مخزن المقتنيات",
+          "pronunciation": "كولكشن ستورِج"
+        },
+        {
+          "word": "visitor route",
+          "meaning": "مسار الزوار",
+          "pronunciation": "فيزِتر روت"
+        },
+        {
+          "word": "ticket office",
+          "meaning": "شباك التذاكر",
+          "pronunciation": "تيكِت أوفِس"
+        },
+        {
+          "word": "interactive exhibit",
+          "meaning": "معروض تفاعلي",
+          "pronunciation": "إنتراكتِف إكزيبِت"
+        }
+      ]
+    },
+    {
+      "id": "childcare_parenting",
+      "title": "رعاية الأطفال والتربية",
+      "emoji": "🧸",
+      "words": [
+        {
+          "word": "newborn",
+          "meaning": "مولود جديد",
+          "pronunciation": "نيو بورن"
+        },
+        {
+          "word": "infant",
+          "meaning": "رضيع",
+          "pronunciation": "إنفَنت"
+        },
+        {
+          "word": "toddler",
+          "meaning": "طفل في سن المشي",
+          "pronunciation": "تودلَر"
+        },
+        {
+          "word": "pacifier",
+          "meaning": "لهاية",
+          "pronunciation": "باسيفاير"
+        },
+        {
+          "word": "stroller",
+          "meaning": "عربة أطفال",
+          "pronunciation": "سترولَر"
+        },
+        {
+          "word": "diaper",
+          "meaning": "حفاضة",
+          "pronunciation": "دايپَر"
+        },
+        {
+          "word": "changing mat",
+          "meaning": "مفرش تغيير الحفاض",
+          "pronunciation": "تشينجينج مات"
+        },
+        {
+          "word": "crib",
+          "meaning": "سرير رضيع",
+          "pronunciation": "كريب"
+        },
+        {
+          "word": "high chair",
+          "meaning": "كرسي طعام للأطفال",
+          "pronunciation": "هاي تشير"
+        },
+        {
+          "word": "bib",
+          "meaning": "مريلة طعام",
+          "pronunciation": "بِب"
+        },
+        {
+          "word": "teething ring",
+          "meaning": "عضاضة",
+          "pronunciation": "تيذينج رينج"
+        },
+        {
+          "word": "rattle",
+          "meaning": "خشخيشة",
+          "pronunciation": "راتِل"
+        },
+        {
+          "word": "swaddle",
+          "meaning": "لفافة تقميط",
+          "pronunciation": "سوادِل"
+        },
+        {
+          "word": "playpen",
+          "meaning": "حاجز لعب للأطفال",
+          "pronunciation": "بلاي پِن"
+        },
+        {
+          "word": "potty training",
+          "meaning": "التدريب على استخدام النونية",
+          "pronunciation": "پوتي ترينينج"
+        },
+        {
+          "word": "bedtime story",
+          "meaning": "قصة قبل النوم",
+          "pronunciation": "بِدتايم ستوري"
+        },
+        {
+          "word": "naptime",
+          "meaning": "وقت القيلولة",
+          "pronunciation": "نابتايم"
+        },
+        {
+          "word": "childproof lock",
+          "meaning": "قفل أمان للأطفال",
+          "pronunciation": "تشايلد پروف لوك"
+        },
+        {
+          "word": "parental control",
+          "meaning": "رقابة الوالدين",
+          "pronunciation": "پرينتَل كنترول"
+        },
+        {
+          "word": "separation anxiety",
+          "meaning": "قلق الانفصال",
+          "pronunciation": "سيپَريشن أنزايتي"
+        }
+      ]
+    },
+    {
+      "id": "pet_care_veterinary",
+      "title": "رعاية الحيوانات الأليفة والطب البيطري",
+      "emoji": "🐾",
+      "words": [
+        {
+          "word": "veterinarian",
+          "meaning": "طبيب بيطري",
+          "pronunciation": "ڤِترينيريان"
+        },
+        {
+          "word": "kennel",
+          "meaning": "بيت أو مأوى الكلاب",
+          "pronunciation": "كِنِل"
+        },
+        {
+          "word": "leash",
+          "meaning": "مقود",
+          "pronunciation": "ليش"
+        },
+        {
+          "word": "collar",
+          "meaning": "طوق",
+          "pronunciation": "كولَر"
+        },
+        {
+          "word": "harness",
+          "meaning": "حزام تثبيت للحيوان",
+          "pronunciation": "هارنس"
+        },
+        {
+          "word": "muzzle",
+          "meaning": "كمامة للحيوان",
+          "pronunciation": "مَزِل"
+        },
+        {
+          "word": "paw pad",
+          "meaning": "وسادة مخلب",
+          "pronunciation": "پو باد"
+        },
+        {
+          "word": "whiskers",
+          "meaning": "شوارب الحيوان",
+          "pronunciation": "ويسكَرْز"
+        },
+        {
+          "word": "kibble",
+          "meaning": "طعام حيوانات جاف",
+          "pronunciation": "كيبِل"
+        },
+        {
+          "word": "chew toy",
+          "meaning": "لعبة للمضغ",
+          "pronunciation": "تشو توي"
+        },
+        {
+          "word": "scratching post",
+          "meaning": "عمود خدش للقطط",
+          "pronunciation": "سكراتشينج پوست"
+        },
+        {
+          "word": "litter box",
+          "meaning": "صندوق فضلات القطط",
+          "pronunciation": "ليتَر بوكس"
+        },
+        {
+          "word": "pet carrier",
+          "meaning": "حقيبة نقل الحيوانات",
+          "pronunciation": "پِت كارير"
+        },
+        {
+          "word": "grooming brush",
+          "meaning": "فرشاة تمشيط الحيوانات",
+          "pronunciation": "جرومينج براش"
+        },
+        {
+          "word": "flea collar",
+          "meaning": "طوق مضاد للبراغيث",
+          "pronunciation": "فلي كولَر"
+        },
+        {
+          "word": "tick",
+          "meaning": "قرادة",
+          "pronunciation": "تيك"
+        },
+        {
+          "word": "paw print",
+          "meaning": "أثر مخلب",
+          "pronunciation": "پو پرينت"
+        },
+        {
+          "word": "vet clinic",
+          "meaning": "عيادة بيطرية",
+          "pronunciation": "ڤِت كلينيك"
+        },
+        {
+          "word": "pet adoption",
+          "meaning": "تبنّي حيوان أليف",
+          "pronunciation": "پِت أدوپشن"
+        },
+        {
+          "word": "scratching mat",
+          "meaning": "حصيرة خدش",
+          "pronunciation": "سكراتشينج مات"
+        }
+      ]
+    },
+    {
+      "id": "driving_road_safety",
+      "title": "القيادة والسلامة على الطريق",
+      "emoji": "🚦",
+      "words": [
+        {
+          "word": "driving licence",
+          "meaning": "رخصة قيادة",
+          "pronunciation": "درايفينج لايسَنس"
+        },
+        {
+          "word": "learner permit",
+          "meaning": "تصريح متعلم القيادة",
+          "pronunciation": "ليرنَر پيرمِت"
+        },
+        {
+          "word": "speed limit",
+          "meaning": "حد السرعة",
+          "pronunciation": "سپيد ليمِت"
+        },
+        {
+          "word": "overtaking",
+          "meaning": "تجاوز مركبة",
+          "pronunciation": "أوڤرتيكينج"
+        },
+        {
+          "word": "lane marking",
+          "meaning": "علامة تحديد الحارة",
+          "pronunciation": "لين ماركينج"
+        },
+        {
+          "word": "junction",
+          "meaning": "تقاطع طرق",
+          "pronunciation": "جانكشن"
+        },
+        {
+          "word": "dual carriageway",
+          "meaning": "طريق مزدوج",
+          "pronunciation": "ديوال كارِجواي"
+        },
+        {
+          "word": "hard shoulder",
+          "meaning": "كتف الطريق",
+          "pronunciation": "هارد شولدَر"
+        },
+        {
+          "word": "toll booth",
+          "meaning": "كشك تحصيل رسوم",
+          "pronunciation": "تول بوث"
+        },
+        {
+          "word": "toll road",
+          "meaning": "طريق برسوم",
+          "pronunciation": "تول رود"
+        },
+        {
+          "word": "roadworks",
+          "meaning": "أعمال طرق",
+          "pronunciation": "رود ووركس"
+        },
+        {
+          "word": "detour sign",
+          "meaning": "لافتة تحويلة",
+          "pronunciation": "ديتور ساين"
+        },
+        {
+          "word": "blind spot",
+          "meaning": "منطقة غير مرئية للسائق",
+          "pronunciation": "بلايند سپوت"
+        },
+        {
+          "word": "head-on collision",
+          "meaning": "تصادم وجهاً لوجه",
+          "pronunciation": "هِد أون كوليجِن"
+        },
+        {
+          "word": "skid",
+          "meaning": "انزلاق المركبة",
+          "pronunciation": "سكيد"
+        },
+        {
+          "word": "hydroplaning",
+          "meaning": "انزلاق الإطارات فوق الماء",
+          "pronunciation": "هايدروپلانينج"
+        },
+        {
+          "word": "handbrake",
+          "meaning": "فرامل اليد",
+          "pronunciation": "هاند بريك"
+        },
+        {
+          "word": "rear-view mirror",
+          "meaning": "مرآة الرؤية الخلفية",
+          "pronunciation": "رير ڤيو ميرَر"
+        },
+        {
+          "word": "indicator",
+          "meaning": "إشارة الانعطاف",
+          "pronunciation": "إنديكيتَر"
+        },
+        {
+          "word": "driving test",
+          "meaning": "اختبار القيادة",
+          "pronunciation": "درايفينج تيست"
+        }
+      ]
+    },
+    {
+      "id": "dentistry_vision",
+      "title": "الأسنان وصحة العيون",
+      "emoji": "🦷",
+      "words": [
+        {
+          "word": "orthodontist",
+          "meaning": "طبيب تقويم الأسنان",
+          "pronunciation": "أورثودونتِست"
+        },
+        {
+          "word": "optometrist",
+          "meaning": "أخصائي قياس النظر",
+          "pronunciation": "أپتومِترِست"
+        },
+        {
+          "word": "ophthalmologist",
+          "meaning": "طبيب عيون",
+          "pronunciation": "أفثالْمولَجِست"
+        },
+        {
+          "word": "tooth enamel",
+          "meaning": "مينا الأسنان",
+          "pronunciation": "توث إينامِل"
+        },
+        {
+          "word": "dental plaque",
+          "meaning": "لويحة الأسنان",
+          "pronunciation": "دِنتَل پلاك"
+        },
+        {
+          "word": "tartar",
+          "meaning": "جير الأسنان",
+          "pronunciation": "تارتَر"
+        },
+        {
+          "word": "cavity",
+          "meaning": "تسوّس أو تجويف بالسن",
+          "pronunciation": "كافِتي"
+        },
+        {
+          "word": "denture",
+          "meaning": "طقم أسنان",
+          "pronunciation": "دِنشَر"
+        },
+        {
+          "word": "dental crown",
+          "meaning": "تاج السن",
+          "pronunciation": "دِنتَل كراون"
+        },
+        {
+          "word": "tooth filling",
+          "meaning": "حشو الأسنان",
+          "pronunciation": "توث فيلينج"
+        },
+        {
+          "word": "braces",
+          "meaning": "تقويم الأسنان",
+          "pronunciation": "بريسِز"
+        },
+        {
+          "word": "retainer",
+          "meaning": "مثبّت الأسنان",
+          "pronunciation": "ريتِينَر"
+        },
+        {
+          "word": "wisdom tooth",
+          "meaning": "ضرس العقل",
+          "pronunciation": "ويزدَم توث"
+        },
+        {
+          "word": "gum disease",
+          "meaning": "مرض اللثة",
+          "pronunciation": "جام ديزيز"
+        },
+        {
+          "word": "contact lens",
+          "meaning": "عدسة لاصقة",
+          "pronunciation": "كونتاكت لينز"
+        },
+        {
+          "word": "bifocal lens",
+          "meaning": "عدسة ثنائية البؤرة",
+          "pronunciation": "بايفوكَل لينز"
+        },
+        {
+          "word": "astigmatism",
+          "meaning": "اللابؤرية",
+          "pronunciation": "أستيجماتيزَم"
+        },
+        {
+          "word": "nearsightedness",
+          "meaning": "قصر النظر",
+          "pronunciation": "نيرسايتِدنِس"
+        },
+        {
+          "word": "farsightedness",
+          "meaning": "طول النظر",
+          "pronunciation": "فارسايتِدنِس"
+        },
+        {
+          "word": "eye examination",
+          "meaning": "فحص العين",
+          "pronunciation": "آي إجزامينيشن"
+        }
+      ]
+    },
+    {
+      "id": "restaurant_dining",
+      "title": "المطاعم وآداب تناول الطعام",
+      "emoji": "🍽️",
+      "words": [
+        {
+          "word": "appetizer",
+          "meaning": "مقبلات",
+          "pronunciation": "أپِتايزَر"
+        },
+        {
+          "word": "main course",
+          "meaning": "الطبق الرئيسي",
+          "pronunciation": "مين كورس"
+        },
+        {
+          "word": "side dish",
+          "meaning": "طبق جانبي",
+          "pronunciation": "سايد ديش"
+        },
+        {
+          "word": "dessert menu",
+          "meaning": "قائمة الحلويات",
+          "pronunciation": "ديزيرت مينيو"
+        },
+        {
+          "word": "beverage list",
+          "meaning": "قائمة المشروبات",
+          "pronunciation": "بيڤرِج ليست"
+        },
+        {
+          "word": "waiter",
+          "meaning": "نادل",
+          "pronunciation": "ويتَر"
+        },
+        {
+          "word": "waitress",
+          "meaning": "نادلة",
+          "pronunciation": "ويتريس"
+        },
+        {
+          "word": "server",
+          "meaning": "مقدم الطعام",
+          "pronunciation": "سيرڤَر"
+        },
+        {
+          "word": "maître d'",
+          "meaning": "رئيس صالة المطعم",
+          "pronunciation": "ميتر دي"
+        },
+        {
+          "word": "sommelier",
+          "meaning": "خبير المشروبات والنبيذ",
+          "pronunciation": "سومِلييه"
+        },
+        {
+          "word": "gratuity",
+          "meaning": "إكرامية",
+          "pronunciation": "جراتيوتي"
+        },
+        {
+          "word": "split the bill",
+          "meaning": "تقسيم الحساب",
+          "pronunciation": "سپليت ذا بيل"
+        },
+        {
+          "word": "takeaway",
+          "meaning": "طعام سفري",
+          "pronunciation": "تيك أواي"
+        },
+        {
+          "word": "dine-in",
+          "meaning": "تناول الطعام داخل المطعم",
+          "pronunciation": "داين إن"
+        },
+        {
+          "word": "tablecloth",
+          "meaning": "مفرش طاولة",
+          "pronunciation": "تيبَل كلوس"
+        },
+        {
+          "word": "cutlery",
+          "meaning": "أدوات المائدة",
+          "pronunciation": "كَتلَري"
+        },
+        {
+          "word": "crockery",
+          "meaning": "أواني المائدة",
+          "pronunciation": "كروكِري"
+        },
+        {
+          "word": "napkin ring",
+          "meaning": "حلقة منديل",
+          "pronunciation": "نابكِن رينج"
+        },
+        {
+          "word": "placemat",
+          "meaning": "مفرش فردي للطاولة",
+          "pronunciation": "پليس مات"
+        },
+        {
+          "word": "food allergy notice",
+          "meaning": "تنبيه حساسية الطعام",
+          "pronunciation": "فود ألِرجي نوتِس"
+        }
+      ]
+    },
+    {
+      "id": "sleep_wellness",
+      "title": "النوم والعافية اليومية",
+      "emoji": "🌙",
+      "words": [
+        {
+          "word": "insomnia",
+          "meaning": "أرق",
+          "pronunciation": "إنسومنيا"
+        },
+        {
+          "word": "sleepwalking",
+          "meaning": "المشي أثناء النوم",
+          "pronunciation": "سليب ووكينج"
+        },
+        {
+          "word": "nightmare",
+          "meaning": "كابوس",
+          "pronunciation": "نايت مير"
+        },
+        {
+          "word": "daydream",
+          "meaning": "أحلام اليقظة",
+          "pronunciation": "داي دريم"
+        },
+        {
+          "word": "sleep cycle",
+          "meaning": "دورة النوم",
+          "pronunciation": "سليب سايكل"
+        },
+        {
+          "word": "bedtime routine",
+          "meaning": "روتين ما قبل النوم",
+          "pronunciation": "بِدتايم روتين"
+        },
+        {
+          "word": "mattress topper",
+          "meaning": "طبقة إضافية للمرتبة",
+          "pronunciation": "ماترِس توپر"
+        },
+        {
+          "word": "pillowcase",
+          "meaning": "غطاء وسادة",
+          "pronunciation": "پيلو كيس"
+        },
+        {
+          "word": "duvet",
+          "meaning": "لحاف",
+          "pronunciation": "دوڤيه"
+        },
+        {
+          "word": "alarm clock",
+          "meaning": "منبه",
+          "pronunciation": "ألارم كلوك"
+        },
+        {
+          "word": "earplugs",
+          "meaning": "سدادات أذن",
+          "pronunciation": "إير پلاجز"
+        },
+        {
+          "word": "sleep mask",
+          "meaning": "قناع نوم",
+          "pronunciation": "سليب ماسك"
+        },
+        {
+          "word": "white noise",
+          "meaning": "ضوضاء بيضاء",
+          "pronunciation": "وايت نويز"
+        },
+        {
+          "word": "relaxation technique",
+          "meaning": "تقنية استرخاء",
+          "pronunciation": "ريلاكسيشن تكنيك"
+        },
+        {
+          "word": "breathing exercise",
+          "meaning": "تمرين تنفس",
+          "pronunciation": "بريذينج إكسرسايز"
+        },
+        {
+          "word": "meditation cushion",
+          "meaning": "وسادة تأمل",
+          "pronunciation": "ميديتَيشن كوشَن"
+        },
+        {
+          "word": "stretching routine",
+          "meaning": "روتين تمارين الإطالة",
+          "pronunciation": "ستريتشينج روتين"
+        },
+        {
+          "word": "hydration reminder",
+          "meaning": "تذكير بشرب الماء",
+          "pronunciation": "هايدريشن ريمَيندَر"
+        },
+        {
+          "word": "rest day",
+          "meaning": "يوم راحة",
+          "pronunciation": "رِست داي"
+        },
+        {
+          "word": "circadian rhythm",
+          "meaning": "الإيقاع اليومي للجسم",
+          "pronunciation": "سيركيديَن رذِم"
+        }
+      ]
+    },
+    {
+      "id": "board_games_puzzles",
+      "title": "الألعاب اللوحية والألغاز",
+      "emoji": "♟️",
+      "words": [
+        {
+          "word": "chessboard",
+          "meaning": "رقعة شطرنج",
+          "pronunciation": "تشيس بورد"
+        },
+        {
+          "word": "chess piece",
+          "meaning": "قطعة شطرنج",
+          "pronunciation": "تشيس پيس"
+        },
+        {
+          "word": "checkmate",
+          "meaning": "كش مات",
+          "pronunciation": "تشيك ميت"
+        },
+        {
+          "word": "checkers",
+          "meaning": "لعبة الداما",
+          "pronunciation": "تشيكرز"
+        },
+        {
+          "word": "domino tile",
+          "meaning": "قطعة دومينو",
+          "pronunciation": "دومينو تايل"
+        },
+        {
+          "word": "jigsaw puzzle",
+          "meaning": "أحجية الصور المقطعة",
+          "pronunciation": "جيجسو پَزِل"
+        },
+        {
+          "word": "crossword",
+          "meaning": "كلمات متقاطعة",
+          "pronunciation": "كروس وورد"
+        },
+        {
+          "word": "word search",
+          "meaning": "لغز البحث عن الكلمات",
+          "pronunciation": "وورد سيرتش"
+        },
+        {
+          "word": "playing card",
+          "meaning": "ورقة لعب",
+          "pronunciation": "پلايينج كارد"
+        },
+        {
+          "word": "deck of cards",
+          "meaning": "رزمة أوراق لعب",
+          "pronunciation": "ديك أَف كاردز"
+        },
+        {
+          "word": "game token",
+          "meaning": "قطعة لعب",
+          "pronunciation": "جيم توكِن"
+        },
+        {
+          "word": "score sheet",
+          "meaning": "ورقة تسجيل النقاط",
+          "pronunciation": "سكور شيت"
+        },
+        {
+          "word": "dice roll",
+          "meaning": "رمية نرد",
+          "pronunciation": "دايس رول"
+        },
+        {
+          "word": "game board",
+          "meaning": "لوحة لعبة",
+          "pronunciation": "جيم بورد"
+        },
+        {
+          "word": "rulebook",
+          "meaning": "كتيب القواعد",
+          "pronunciation": "رول بوك"
+        },
+        {
+          "word": "strategy game",
+          "meaning": "لعبة استراتيجية",
+          "pronunciation": "ستراتيجي جيم"
+        },
+        {
+          "word": "memory game",
+          "meaning": "لعبة الذاكرة",
+          "pronunciation": "ميموري جيم"
+        },
+        {
+          "word": "riddle",
+          "meaning": "لغز",
+          "pronunciation": "ريدِل"
+        },
+        {
+          "word": "brain teaser",
+          "meaning": "لغز ذهني",
+          "pronunciation": "برين تيزَر"
+        },
+        {
+          "word": "team game",
+          "meaning": "لعبة جماعية",
+          "pronunciation": "تيم جيم"
+        }
+      ]
+    },
+    {
+      "id": "events_celebrations",
+      "title": "الفعاليات والاحتفالات",
+      "emoji": "🎉",
+      "words": [
+        {
+          "word": "ceremony",
+          "meaning": "مراسم",
+          "pronunciation": "سيريموني"
+        },
+        {
+          "word": "reception",
+          "meaning": "حفل استقبال",
+          "pronunciation": "ريسيپشن"
+        },
+        {
+          "word": "invitation card",
+          "meaning": "بطاقة دعوة",
+          "pronunciation": "إنڤيتيشن كارد"
+        },
+        {
+          "word": "guest list",
+          "meaning": "قائمة المدعوين",
+          "pronunciation": "جِست ليست"
+        },
+        {
+          "word": "venue",
+          "meaning": "مكان إقامة الفعالية",
+          "pronunciation": "ڤينيو"
+        },
+        {
+          "word": "event planner",
+          "meaning": "منظم فعاليات",
+          "pronunciation": "إيڤنت پلانَر"
+        },
+        {
+          "word": "decoration",
+          "meaning": "زينة",
+          "pronunciation": "ديكورَيشن"
+        },
+        {
+          "word": "balloon arch",
+          "meaning": "قوس بالونات",
+          "pronunciation": "بالون آرتش"
+        },
+        {
+          "word": "confetti",
+          "meaning": "قصاصات احتفال ملونة",
+          "pronunciation": "كونفيتي"
+        },
+        {
+          "word": "fireworks display",
+          "meaning": "عرض ألعاب نارية",
+          "pronunciation": "فايرووركس ديسپلاي"
+        },
+        {
+          "word": "anniversary",
+          "meaning": "ذكرى سنوية",
+          "pronunciation": "أنيڤيرسَري"
+        },
+        {
+          "word": "graduation party",
+          "meaning": "حفل تخرج",
+          "pronunciation": "جرادجويشن پارتي"
+        },
+        {
+          "word": "wedding reception",
+          "meaning": "حفل استقبال زفاف",
+          "pronunciation": "ويدينج ريسيپشن"
+        },
+        {
+          "word": "farewell party",
+          "meaning": "حفل وداع",
+          "pronunciation": "فيرويل پارتي"
+        },
+        {
+          "word": "costume party",
+          "meaning": "حفلة تنكرية",
+          "pronunciation": "كوستيوم پارتي"
+        },
+        {
+          "word": "dress rehearsal",
+          "meaning": "بروفة نهائية",
+          "pronunciation": "دريس ريهرسَل"
+        },
+        {
+          "word": "stage entrance",
+          "meaning": "مدخل المنصة",
+          "pronunciation": "ستيج إنتْرَنس"
+        },
+        {
+          "word": "award presentation",
+          "meaning": "حفل تقديم الجوائز",
+          "pronunciation": "أوورد بريزنتيشن"
+        },
+        {
+          "word": "standing ovation",
+          "meaning": "تصفيق وقوفاً",
+          "pronunciation": "ستاندينج أوڤيشن"
+        },
+        {
+          "word": "souvenir program",
+          "meaning": "كتيب تذكاري للفعالية",
+          "pronunciation": "سوڤِنير پروگرام"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "title": "Lisani content catalogue",
+  "counting_rule": "Counts unique non-empty vocabulary and sentence records, not alphabet, number, date or conversation records.",
+  "total_learning_records": 5000,
+  "total_words": 2072,
+  "total_sentences": 2928,
+  "languages": {
+    "en": {
+      "folder": "english",
+      "vocabulary_records": 1832,
+      "sentence_records": 715,
+      "sentence_categories": 11
+    },
+    "fr": {
+      "folder": "french",
+      "vocabulary_records": 80,
+      "sentence_records": 785,
+      "sentence_categories": 16
+    },
+    "de": {
+      "folder": "german",
+      "vocabulary_records": 80,
+      "sentence_records": 714,
+      "sentence_categories": 11
+    },
+    "it": {
+      "folder": "italian",
+      "vocabulary_records": 80,
+      "sentence_records": 714,
+      "sentence_categories": 11
+    }
+  },
+  "pre_expansion_sentence_records": 190,
+  "newly_added_sentence_records": 2738,
+  "generation_note": "The 2,738 added sentences were produced from patterned practice templates and require human language review; total is words plus sentences across all four languages.",
+  "grammar_lessons_per_language": 8,
+  "total_grammar_lessons": 32,
+  "grammar_note": "Grammar lesson counts are reported separately and are not included in the 5,000 word and sentence records.",
+  "story_catalog": {
+    "story_count_per_language": 2,
+    "scenes_per_story": 3,
+    "languages": {
+      "en": {
+        "folder": "english",
+        "stories": 2,
+        "scenes": 6
+      },
+      "fr": {
+        "folder": "french",
+        "stories": 2,
+        "scenes": 6
+      },
+      "de": {
+        "folder": "german",
+        "stories": 2,
+        "scenes": 6
+      },
+      "it": {
+        "folder": "italian",
+        "stories": 2,
+        "scenes": 6
+      }
+    },
+    "counting_note": "Interactive stories are additional learning material and are not included in the 5,000 vocabulary and sentence records."
+  }
+}

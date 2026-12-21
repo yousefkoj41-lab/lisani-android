@@ -1,0 +1,478 @@
+{
+  "language": "it",
+  "title": "مفردات أساسية للمبتدئين",
+  "batch": 1,
+  "word_count": 80,
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "التحيات",
+      "emoji": "👋",
+      "words": [
+        {
+          "word": "ciao",
+          "meaning": "مرحبًا / وداعًا",
+          "pronunciation": "تشاو"
+        },
+        {
+          "word": "buongiorno",
+          "meaning": "صباح الخير",
+          "pronunciation": "بونجورنو"
+        },
+        {
+          "word": "buonasera",
+          "meaning": "مساء الخير",
+          "pronunciation": "بوناسيرا"
+        },
+        {
+          "word": "arrivederci",
+          "meaning": "إلى اللقاء",
+          "pronunciation": "أريفيديرتشي"
+        },
+        {
+          "word": "grazie",
+          "meaning": "شكرًا",
+          "pronunciation": "جراتسيه"
+        },
+        {
+          "word": "per favore",
+          "meaning": "من فضلك",
+          "pronunciation": "بير فافوري"
+        },
+        {
+          "word": "sì",
+          "meaning": "نعم",
+          "pronunciation": "سي"
+        },
+        {
+          "word": "no",
+          "meaning": "لا",
+          "pronunciation": "نو"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "العائلة",
+      "emoji": "👨‍👩‍👧",
+      "words": [
+        {
+          "word": "la famiglia",
+          "meaning": "العائلة",
+          "pronunciation": "لا فاميليا"
+        },
+        {
+          "word": "il padre",
+          "meaning": "الأب",
+          "pronunciation": "إيل بادري"
+        },
+        {
+          "word": "la madre",
+          "meaning": "الأم",
+          "pronunciation": "لا مادري"
+        },
+        {
+          "word": "il fratello",
+          "meaning": "الأخ",
+          "pronunciation": "إيل فراتيللو"
+        },
+        {
+          "word": "la sorella",
+          "meaning": "الأخت",
+          "pronunciation": "لا سوريلا"
+        },
+        {
+          "word": "il figlio",
+          "meaning": "الابن",
+          "pronunciation": "إيل فيليو"
+        },
+        {
+          "word": "la figlia",
+          "meaning": "الابنة",
+          "pronunciation": "لا فيليا"
+        },
+        {
+          "word": "i genitori",
+          "meaning": "الوالدان",
+          "pronunciation": "إي جينيتوري"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "الطعام",
+      "emoji": "🍎",
+      "words": [
+        {
+          "word": "il pane",
+          "meaning": "الخبز",
+          "pronunciation": "إيل باني"
+        },
+        {
+          "word": "l’acqua",
+          "meaning": "الماء",
+          "pronunciation": "لاكوا"
+        },
+        {
+          "word": "il latte",
+          "meaning": "الحليب",
+          "pronunciation": "إيل لاتي"
+        },
+        {
+          "word": "il formaggio",
+          "meaning": "الجبن",
+          "pronunciation": "إيل فورمادجو"
+        },
+        {
+          "word": "la mela",
+          "meaning": "التفاحة",
+          "pronunciation": "لا ميلا"
+        },
+        {
+          "word": "la banana",
+          "meaning": "الموزة",
+          "pronunciation": "لا بانانا"
+        },
+        {
+          "word": "il riso",
+          "meaning": "الأرز",
+          "pronunciation": "إيل ريزو"
+        },
+        {
+          "word": "il pollo",
+          "meaning": "الدجاج",
+          "pronunciation": "إيل بوللو"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "المنزل",
+      "emoji": "🏠",
+      "words": [
+        {
+          "word": "la casa",
+          "meaning": "المنزل",
+          "pronunciation": "لا كازا"
+        },
+        {
+          "word": "la porta",
+          "meaning": "الباب",
+          "pronunciation": "لا بورتا"
+        },
+        {
+          "word": "la finestra",
+          "meaning": "النافذة",
+          "pronunciation": "لا فينيسترا"
+        },
+        {
+          "word": "la stanza",
+          "meaning": "الغرفة",
+          "pronunciation": "لا ستانتسا"
+        },
+        {
+          "word": "la cucina",
+          "meaning": "المطبخ",
+          "pronunciation": "لا كوتشينا"
+        },
+        {
+          "word": "il tavolo",
+          "meaning": "الطاولة",
+          "pronunciation": "إيل تافولو"
+        },
+        {
+          "word": "la sedia",
+          "meaning": "الكرسي",
+          "pronunciation": "لا سيديا"
+        },
+        {
+          "word": "il letto",
+          "meaning": "السرير",
+          "pronunciation": "إيل ليتو"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "title": "المدرسة",
+      "emoji": "🎓",
+      "words": [
+        {
+          "word": "la scuola",
+          "meaning": "مدرسة",
+          "pronunciation": "لا سكولا"
+        },
+        {
+          "word": "il libro",
+          "meaning": "كتاب",
+          "pronunciation": "إيل ليبرو"
+        },
+        {
+          "word": "la penna",
+          "meaning": "قلم",
+          "pronunciation": "لا بينا"
+        },
+        {
+          "word": "la matita",
+          "meaning": "قلم رصاص",
+          "pronunciation": "لا ماتيتا"
+        },
+        {
+          "word": "il quaderno",
+          "meaning": "كراسة",
+          "pronunciation": "إيل كواديرنو"
+        },
+        {
+          "word": "l’insegnante",
+          "meaning": "معلّم",
+          "pronunciation": "لينسيّانتي"
+        },
+        {
+          "word": "lo studente",
+          "meaning": "طالب",
+          "pronunciation": "لو ستودينتي"
+        },
+        {
+          "word": "la classe",
+          "meaning": "فصل",
+          "pronunciation": "لا كلاسّي"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "السفر",
+      "emoji": "✈️",
+      "words": [
+        {
+          "word": "il viaggio",
+          "meaning": "رحلة",
+          "pronunciation": "إيل فيادجو"
+        },
+        {
+          "word": "l’aeroporto",
+          "meaning": "مطار",
+          "pronunciation": "لائيروبورتو"
+        },
+        {
+          "word": "la stazione",
+          "meaning": "محطة",
+          "pronunciation": "لا ستاتسيوني"
+        },
+        {
+          "word": "il treno",
+          "meaning": "قطار",
+          "pronunciation": "إيل ترينو"
+        },
+        {
+          "word": "il biglietto",
+          "meaning": "تذكرة",
+          "pronunciation": "إيل بيلييتو"
+        },
+        {
+          "word": "l’albergo",
+          "meaning": "فندق",
+          "pronunciation": "لالبيرجو"
+        },
+        {
+          "word": "il passaporto",
+          "meaning": "جواز سفر",
+          "pronunciation": "إيل باسابورتو"
+        },
+        {
+          "word": "la valigia",
+          "meaning": "حقيبة سفر",
+          "pronunciation": "لا فاليجا"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "الألوان",
+      "emoji": "🎨",
+      "words": [
+        {
+          "word": "rosso",
+          "meaning": "أحمر",
+          "pronunciation": "روسو"
+        },
+        {
+          "word": "blu",
+          "meaning": "أزرق",
+          "pronunciation": "بلو"
+        },
+        {
+          "word": "verde",
+          "meaning": "أخضر",
+          "pronunciation": "فيردي"
+        },
+        {
+          "word": "giallo",
+          "meaning": "أصفر",
+          "pronunciation": "جالو"
+        },
+        {
+          "word": "nero",
+          "meaning": "أسود",
+          "pronunciation": "نيرو"
+        },
+        {
+          "word": "bianco",
+          "meaning": "أبيض",
+          "pronunciation": "بيانكو"
+        },
+        {
+          "word": "rosa",
+          "meaning": "وردي",
+          "pronunciation": "روزا"
+        },
+        {
+          "word": "arancione",
+          "meaning": "برتقالي",
+          "pronunciation": "أرانتشوني"
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "الأفعال",
+      "emoji": "⚡",
+      "words": [
+        {
+          "word": "essere",
+          "meaning": "يكون",
+          "pronunciation": "إيسّيري"
+        },
+        {
+          "word": "avere",
+          "meaning": "يملك",
+          "pronunciation": "أفيري"
+        },
+        {
+          "word": "andare",
+          "meaning": "يذهب",
+          "pronunciation": "أنداري"
+        },
+        {
+          "word": "fare",
+          "meaning": "يفعل",
+          "pronunciation": "فاري"
+        },
+        {
+          "word": "parlare",
+          "meaning": "يتحدث",
+          "pronunciation": "بارلاري"
+        },
+        {
+          "word": "amare",
+          "meaning": "يحب",
+          "pronunciation": "أماري"
+        },
+        {
+          "word": "mangiare",
+          "meaning": "يأكل",
+          "pronunciation": "مانجاري"
+        },
+        {
+          "word": "bere",
+          "meaning": "يشرب",
+          "pronunciation": "بيري"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "جسم الإنسان",
+      "emoji": "🧍",
+      "words": [
+        {
+          "word": "la testa",
+          "meaning": "رأس",
+          "pronunciation": "لا تيستا"
+        },
+        {
+          "word": "l’occhio",
+          "meaning": "عين",
+          "pronunciation": "لوكيو"
+        },
+        {
+          "word": "l’orecchio",
+          "meaning": "أذن",
+          "pronunciation": "لورّيكيو"
+        },
+        {
+          "word": "il naso",
+          "meaning": "أنف",
+          "pronunciation": "إيل نازو"
+        },
+        {
+          "word": "la bocca",
+          "meaning": "فم",
+          "pronunciation": "لا بوكّا"
+        },
+        {
+          "word": "la mano",
+          "meaning": "يد",
+          "pronunciation": "لا مانو"
+        },
+        {
+          "word": "il braccio",
+          "meaning": "ذراع",
+          "pronunciation": "إيل براتشو"
+        },
+        {
+          "word": "il piede",
+          "meaning": "قدم",
+          "pronunciation": "إيل بييدي"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "الوقت",
+      "emoji": "⏰",
+      "words": [
+        {
+          "word": "oggi",
+          "meaning": "اليوم",
+          "pronunciation": "أودجي"
+        },
+        {
+          "word": "domani",
+          "meaning": "غدًا",
+          "pronunciation": "دوماني"
+        },
+        {
+          "word": "ieri",
+          "meaning": "أمس",
+          "pronunciation": "ييري"
+        },
+        {
+          "word": "la mattina",
+          "meaning": "الصباح",
+          "pronunciation": "لا ماتّينا"
+        },
+        {
+          "word": "il pomeriggio",
+          "meaning": "بعد الظهر",
+          "pronunciation": "إيل بوميريدجو"
+        },
+        {
+          "word": "la sera",
+          "meaning": "المساء",
+          "pronunciation": "لا سيرا"
+        },
+        {
+          "word": "la settimana",
+          "meaning": "أسبوع",
+          "pronunciation": "لا سيتّيمانا"
+        },
+        {
+          "word": "l’anno",
+          "meaning": "سنة",
+          "pronunciation": "لانّو"
+        }
+      ]
+    }
+  ]
+}

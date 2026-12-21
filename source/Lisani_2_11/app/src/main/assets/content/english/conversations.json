@@ -1,0 +1,51 @@
+{
+  "language": "en",
+  "dialogs": [
+    {
+      "id": "1",
+      "title": "At the café",
+      "meaning": "في المقهى",
+      "lines": [
+        {
+          "speaker": "Customer",
+          "text": "Hello. Can I have a coffee?"
+        },
+        {
+          "speaker": "Server",
+          "text": "Of course. Anything else?"
+        },
+        {
+          "speaker": "Customer",
+          "text": "A glass of water, please."
+        },
+        {
+          "speaker": "Server",
+          "text": "Here you are."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Meeting a friend",
+      "meaning": "لقاء صديق",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi! How are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am great, thanks. And you?"
+        },
+        {
+          "speaker": "A",
+          "text": "I am fine. Nice to see you."
+        },
+        {
+          "speaker": "B",
+          "text": "Nice to see you too."
+        }
+      ]
+    }
+  ]
+}

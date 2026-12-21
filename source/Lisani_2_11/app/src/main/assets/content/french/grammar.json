@@ -1,0 +1,181 @@
+{
+  "language": "fr",
+  "lessons": [
+    {
+      "id": "etre",
+      "title": "الفعل être",
+      "title_en": "The verb être",
+      "rule": "الفعل être يعني يكون. من تصريفاته: je suis، tu es، il/elle est، nous sommes، vous êtes، ils/elles sont.",
+      "rule_en": "Être means “to be”. Common forms include je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
+      "examples": [
+        {
+          "sentence": "Je suis étudiant.",
+          "meaning": "أنا طالب.",
+          "meaning_en": "I am a student."
+        }
+      ],
+      "question": "اختر التصريف الصحيح: Je ___ étudiant.",
+      "answer": "Je suis étudiant.",
+      "options": [
+        "Je es étudiant.",
+        "Je suis étudiant.",
+        "Je sommes étudiant."
+      ],
+      "question_en": "Choose the correct form: Je ___ étudiant."
+    },
+    {
+      "id": "articles",
+      "title": "أدوات التعريف والتنكير",
+      "title_en": "French articles",
+      "rule": "تتغير أداة الاسم حسب النوع والعدد: un للمذكر و une للمؤنث، و le/la للتعريف.",
+      "rule_en": "Articles agree with noun gender and number: un is masculine, une is feminine, while le/la are definite forms.",
+      "examples": [
+        {
+          "sentence": "Une maison est grande.",
+          "meaning": "منزل كبير.",
+          "meaning_en": "A house is big."
+        }
+      ],
+      "question": "اختر الأداة الصحيحة قبل كلمة maison.",
+      "answer": "Une maison est grande.",
+      "options": [
+        "Un maison est grande.",
+        "Une maison est grande.",
+        "Une maisons est grande."
+      ],
+      "question_en": "Choose the correct article before maison."
+    },
+    {
+      "id": "plural",
+      "title": "الجمع في الأسماء",
+      "title_en": "Plural nouns",
+      "rule": "غالبًا يضاف s إلى الاسم المكتوب، لكن النطق لا يتغير غالبًا وتوجد استثناءات.",
+      "rule_en": "An s is often added in writing to form the plural, although it is usually silent and there are exceptions.",
+      "examples": [
+        {
+          "sentence": "Les livres sont utiles.",
+          "meaning": "الكتب مفيدة.",
+          "meaning_en": "The books are useful."
+        }
+      ],
+      "question": "اختر صيغة الجمع الصحيحة لكلمة livre.",
+      "answer": "Les livres sont utiles.",
+      "options": [
+        "Le livre sont utiles.",
+        "Les livres sont utiles.",
+        "Les livres est utiles."
+      ],
+      "question_en": "Choose the correct plural form of livre."
+    },
+    {
+      "id": "er-verbs",
+      "title": "أفعال المجموعة الأولى",
+      "title_en": "Regular -er verbs",
+      "rule": "كثير من الأفعال المنتهية بـ -er تُصرف بحذف النهاية وإضافة: e, es, e, ons, ez, ent.",
+      "rule_en": "Many verbs ending in -er are conjugated by replacing -er with e, es, e, ons, ez, ent.",
+      "examples": [
+        {
+          "sentence": "Nous parlons français.",
+          "meaning": "نحن نتحدث الفرنسية.",
+          "meaning_en": "We speak French."
+        }
+      ],
+      "question": "أكمل الفعل parler مع nous.",
+      "answer": "Nous parlons français.",
+      "options": [
+        "Nous parle français.",
+        "Nous parlons français.",
+        "Nous parlez français."
+      ],
+      "question_en": "Complete the verb parler with nous."
+    },
+    {
+      "id": "pronouns",
+      "title": "ضمائر الفاعل",
+      "title_en": "Subject pronouns",
+      "rule": "ضمائر الفاعل هي je, tu, il, elle, on, nous, vous, ils, elles.",
+      "rule_en": "French subject pronouns include je, tu, il, elle, on, nous, vous, ils, and elles.",
+      "examples": [
+        {
+          "sentence": "Elles habitent ici.",
+          "meaning": "هن يسكنّ هنا.",
+          "meaning_en": "They live here."
+        }
+      ],
+      "question": "اختر ضمير الجمع المؤنث.",
+      "answer": "Elles habitent ici.",
+      "options": [
+        "Elle habitent ici.",
+        "Elles habitent ici.",
+        "Ils habite ici."
+      ],
+      "question_en": "Choose the feminine plural subject pronoun."
+    },
+    {
+      "id": "negation",
+      "title": "النفي ne ... pas",
+      "title_en": "Negation with ne...pas",
+      "rule": "يوضع ne قبل الفعل و pas بعده في النفي القياسي، وقد تصبح ne n’ قبل حرف متحرك.",
+      "rule_en": "In standard negation, ne comes before the verb and pas after it; ne becomes n’ before a vowel sound.",
+      "examples": [
+        {
+          "sentence": "Je ne parle pas anglais.",
+          "meaning": "أنا لا أتحدث الإنجليزية.",
+          "meaning_en": "I do not speak English."
+        }
+      ],
+      "question": "رتب أداة النفي حول الفعل parler.",
+      "answer": "Je ne parle pas anglais.",
+      "options": [
+        "Je parle ne pas anglais.",
+        "Je ne parle pas anglais.",
+        "Je pas ne parle anglais."
+      ],
+      "question_en": "Choose the correct ne...pas negation around parler."
+    },
+    {
+      "id": "gender",
+      "title": "تذكير وتأنيث الصفات",
+      "title_en": "Adjective agreement",
+      "rule": "تتوافق الصفة غالبًا مع الاسم في النوع والعدد، وقد يتغير شكلها في المؤنث والجمع.",
+      "rule_en": "Adjectives usually agree with the noun in gender and number; spelling may change for feminine and plural forms.",
+      "examples": [
+        {
+          "sentence": "Une petite voiture.",
+          "meaning": "سيارة صغيرة.",
+          "meaning_en": "A small car."
+        }
+      ],
+      "question": "اختر الصفة المؤنثة المناسبة لكلمة voiture.",
+      "answer": "Une petite voiture.",
+      "options": [
+        "Un petite voiture.",
+        "Une petit voiture.",
+        "Une petite voiture."
+      ],
+      "question_en": "Choose the correct feminine adjective for voiture."
+    },
+    {
+      "id": "possessives",
+      "title": "صفات الملكية",
+      "title_en": "Possessive adjectives",
+      "rule": "تتغير صفات الملكية حسب الشيء المملوك ونوعه وعدده: mon/ma/mes، ton/ta/tes.",
+      "rule_en": "Possessive adjectives agree with the possessed noun: mon/ma/mes, ton/ta/tes, and so on.",
+      "examples": [
+        {
+          "sentence": "C’est mon livre.",
+          "meaning": "هذا كتابي.",
+          "meaning_en": "This is my book."
+        }
+      ],
+      "question": "اختر صفة الملكية المناسبة قبل كلمة livre.",
+      "answer": "C’est mon livre.",
+      "options": [
+        "C’est ma livre.",
+        "C’est mon livre.",
+        "C’est mes livre."
+      ],
+      "question_en": "Choose the correct possessive adjective before livre."
+    }
+  ]
+}

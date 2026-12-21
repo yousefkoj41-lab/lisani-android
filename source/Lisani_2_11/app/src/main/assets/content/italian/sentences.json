@@ -1,0 +1,5082 @@
+{
+  "language": "it",
+  "title": "جمل يومية للمبتدئين",
+  "style": "A1",
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "التحيات",
+      "emoji": "👋",
+      "sentences": [
+        {
+          "id": 1,
+          "sentence": "Ciao!",
+          "meaning": "مرحبًا",
+          "pronunciation": "تشاو",
+          "level": "A1"
+        },
+        {
+          "id": 2,
+          "sentence": "Buongiorno.",
+          "meaning": "صباح الخير",
+          "pronunciation": "بونجورنو",
+          "level": "A1"
+        },
+        {
+          "id": 3,
+          "sentence": "Buonasera.",
+          "meaning": "مساء الخير",
+          "pronunciation": "بوناسيرا",
+          "level": "A1"
+        },
+        {
+          "id": 4,
+          "sentence": "Come stai?",
+          "meaning": "كيف حالك؟",
+          "pronunciation": "كومي ستاي",
+          "level": "A1"
+        },
+        {
+          "id": 5,
+          "sentence": "Sto bene, grazie.",
+          "meaning": "أنا بخير، شكرًا",
+          "pronunciation": "ستو بيني جراتسيه",
+          "level": "A1"
+        },
+        {
+          "id": 6,
+          "sentence": "A dopo.",
+          "meaning": "أراك لاحقًا",
+          "pronunciation": "آ دوبو",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "introductions",
+      "title": "التعارف",
+      "emoji": "🤝",
+      "sentences": [
+        {
+          "id": 7,
+          "sentence": "Come ti chiami?",
+          "meaning": "ما اسمك؟",
+          "pronunciation": "كومي تي كيامي",
+          "level": "A1"
+        },
+        {
+          "id": 8,
+          "sentence": "Mi chiamo Sara.",
+          "meaning": "اسمي سارة",
+          "pronunciation": "مي كيامو سارا",
+          "level": "A1"
+        },
+        {
+          "id": 9,
+          "sentence": "Piacere di conoscerti.",
+          "meaning": "سعيد بلقائك",
+          "pronunciation": "بياتشيري دي كونوشيرتي",
+          "level": "A1"
+        },
+        {
+          "id": 10,
+          "sentence": "Di dove sei?",
+          "meaning": "من أين أنت؟",
+          "pronunciation": "دي دوفي ساي",
+          "level": "A1"
+        },
+        {
+          "id": 11,
+          "sentence": "Vengo dall’Egitto.",
+          "meaning": "أنا من مصر",
+          "pronunciation": "فينجو داليجيتو",
+          "level": "A1"
+        },
+        {
+          "id": 12,
+          "sentence": "Sono uno studente.",
+          "meaning": "أنا طالب",
+          "pronunciation": "سونو أونو ستودينتي",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "عبارات يومية",
+      "emoji": "💬",
+      "sentences": [
+        {
+          "id": 13,
+          "sentence": "Capisco.",
+          "meaning": "أنا أفهم",
+          "pronunciation": "كابيسكو",
+          "level": "A1"
+        },
+        {
+          "id": 14,
+          "sentence": "Non capisco.",
+          "meaning": "أنا لا أفهم",
+          "pronunciation": "نون كابيسكو",
+          "level": "A1"
+        },
+        {
+          "id": 15,
+          "sentence": "Per favore, parla lentamente.",
+          "meaning": "تحدث ببطء من فضلك",
+          "pronunciation": "بير فافوري بارلا لينتامنتي",
+          "level": "A1"
+        },
+        {
+          "id": 16,
+          "sentence": "Puoi aiutarmi?",
+          "meaning": "هل يمكنك مساعدتي؟",
+          "pronunciation": "بووي أيوطارمي",
+          "level": "A1"
+        },
+        {
+          "id": 17,
+          "sentence": "Grazie mille.",
+          "meaning": "شكرًا جزيلًا",
+          "pronunciation": "جراتسيه ميلّي",
+          "level": "A1"
+        },
+        {
+          "id": 18,
+          "sentence": "Prego.",
+          "meaning": "على الرحب والسعة",
+          "pronunciation": "بريجو",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "في المطعم",
+      "emoji": "🍽️",
+      "sentences": [
+        {
+          "id": 19,
+          "sentence": "Un tavolo per due, per favore.",
+          "meaning": "طاولة لشخصين من فضلك",
+          "pronunciation": "أون تافولو بير دوي بير فافوري",
+          "level": "A1"
+        },
+        {
+          "id": 20,
+          "sentence": "Posso vedere il menù?",
+          "meaning": "هل يمكنني رؤية القائمة؟",
+          "pronunciation": "بوسّو فيديري إيل مينو",
+          "level": "A1"
+        },
+        {
+          "id": 21,
+          "sentence": "Vorrei dell’acqua.",
+          "meaning": "أريد ماءً",
+          "pronunciation": "فورّاي ديل أكوا",
+          "level": "A1"
+        },
+        {
+          "id": 22,
+          "sentence": "Il cibo è delizioso.",
+          "meaning": "الطعام لذيذ",
+          "pronunciation": "إيل تشيبو إيه ديليتسيوزو",
+          "level": "A1"
+        },
+        {
+          "id": 23,
+          "sentence": "Il conto, per favore.",
+          "meaning": "الحساب من فضلك",
+          "pronunciation": "إيل كونتو بير فافوري",
+          "level": "A1"
+        },
+        {
+          "id": 24,
+          "sentence": "Grazie per il pasto.",
+          "meaning": "شكرًا على الوجبة",
+          "pronunciation": "جراتسيه بير إيل باستو",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "السفر",
+      "emoji": "✈️",
+      "sentences": [
+        {
+          "id": 25,
+          "sentence": "Dov’è la stazione?",
+          "meaning": "أين المحطة؟",
+          "pronunciation": "دوفيه لا ستاتسيوني",
+          "level": "A1"
+        },
+        {
+          "id": 26,
+          "sentence": "Ho bisogno di un taxi.",
+          "meaning": "أحتاج سيارة أجرة",
+          "pronunciation": "أو بيسونيو دي أون تاكسي",
+          "level": "A1"
+        },
+        {
+          "id": 27,
+          "sentence": "Quanto costa il biglietto?",
+          "meaning": "كم سعر التذكرة؟",
+          "pronunciation": "كوانتو كوستا إيل بيلييتو",
+          "level": "A1"
+        },
+        {
+          "id": 28,
+          "sentence": "Ho una prenotazione.",
+          "meaning": "لدي حجز",
+          "pronunciation": "أو أونا برينوتاتسيوني",
+          "level": "A1"
+        },
+        {
+          "id": 29,
+          "sentence": "Dov’è l’albergo?",
+          "meaning": "أين الفندق؟",
+          "pronunciation": "دوفيه لالبيرجو",
+          "level": "A1"
+        },
+        {
+          "id": 30,
+          "sentence": "Buon viaggio!",
+          "meaning": "رحلة آمنة",
+          "pronunciation": "بون فيادجو",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_01",
+      "title": "طلبات ومواقف يومية",
+      "emoji": "🧭",
+      "sentences": [
+        {
+          "sentence": "Dov'è il libro?",
+          "meaning": "أين الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12055
+        },
+        {
+          "sentence": "Dov'è la borsa?",
+          "meaning": "أين الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12056
+        },
+        {
+          "sentence": "Dov'è il telefono?",
+          "meaning": "أين الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12057
+        },
+        {
+          "sentence": "Dov'è il biglietto?",
+          "meaning": "أين التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12058
+        },
+        {
+          "sentence": "Dov'è la chiave?",
+          "meaning": "أين المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12059
+        },
+        {
+          "sentence": "Dov'è la tazza?",
+          "meaning": "أين الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12060
+        },
+        {
+          "sentence": "Dov'è la bottiglia?",
+          "meaning": "أين الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12061
+        },
+        {
+          "sentence": "Dov'è la sedia?",
+          "meaning": "أين الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12062
+        },
+        {
+          "sentence": "Dov'è il tavolo?",
+          "meaning": "أين الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12063
+        },
+        {
+          "sentence": "Dov'è il computer?",
+          "meaning": "أين الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12064
+        },
+        {
+          "sentence": "Dov'è il quaderno?",
+          "meaning": "أين الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12065
+        },
+        {
+          "sentence": "Dov'è la matita?",
+          "meaning": "أين قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12066
+        },
+        {
+          "sentence": "Dov'è la mappa?",
+          "meaning": "أين الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12067
+        },
+        {
+          "sentence": "Dov'è la macchina fotografica?",
+          "meaning": "أين الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12068
+        },
+        {
+          "sentence": "Dov'è l’ombrello?",
+          "meaning": "أين المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12069
+        },
+        {
+          "sentence": "Dov'è la giacca?",
+          "meaning": "أين السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12070
+        },
+        {
+          "sentence": "Dov'è la bicicletta?",
+          "meaning": "أين الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12071
+        },
+        {
+          "sentence": "Dov'è l’auto?",
+          "meaning": "أين السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12072
+        },
+        {
+          "sentence": "Dov'è la valigia?",
+          "meaning": "أين حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12073
+        },
+        {
+          "sentence": "Dov'è il passaporto?",
+          "meaning": "أين جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12074
+        },
+        {
+          "sentence": "Dov'è il dizionario?",
+          "meaning": "أين القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12075
+        },
+        {
+          "sentence": "Dov'è l’orologio?",
+          "meaning": "أين الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12076
+        },
+        {
+          "sentence": "Dov'è la lampada?",
+          "meaning": "أين المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12077
+        },
+        {
+          "sentence": "Dov'è il giocattolo?",
+          "meaning": "أين اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12078
+        },
+        {
+          "sentence": "Dov'è la palla?",
+          "meaning": "أين الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12079
+        },
+        {
+          "sentence": "Dov'è il giornale?",
+          "meaning": "أين الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12080
+        },
+        {
+          "sentence": "Dov'è la lettera?",
+          "meaning": "أين الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12081
+        },
+        {
+          "sentence": "Cerco il libro.",
+          "meaning": "أبحث عن الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12082
+        },
+        {
+          "sentence": "Cerco la borsa.",
+          "meaning": "أبحث عن الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12083
+        },
+        {
+          "sentence": "Cerco il telefono.",
+          "meaning": "أبحث عن الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12084
+        },
+        {
+          "sentence": "Cerco il biglietto.",
+          "meaning": "أبحث عن التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12085
+        },
+        {
+          "sentence": "Cerco la chiave.",
+          "meaning": "أبحث عن المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12086
+        },
+        {
+          "sentence": "Cerco la tazza.",
+          "meaning": "أبحث عن الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12087
+        },
+        {
+          "sentence": "Cerco la bottiglia.",
+          "meaning": "أبحث عن الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12088
+        },
+        {
+          "sentence": "Cerco la sedia.",
+          "meaning": "أبحث عن الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12089
+        },
+        {
+          "sentence": "Cerco il tavolo.",
+          "meaning": "أبحث عن الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12090
+        },
+        {
+          "sentence": "Cerco il computer.",
+          "meaning": "أبحث عن الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12091
+        },
+        {
+          "sentence": "Cerco il quaderno.",
+          "meaning": "أبحث عن الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12092
+        },
+        {
+          "sentence": "Cerco la matita.",
+          "meaning": "أبحث عن قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12093
+        },
+        {
+          "sentence": "Cerco la mappa.",
+          "meaning": "أبحث عن الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12094
+        },
+        {
+          "sentence": "Cerco la macchina fotografica.",
+          "meaning": "أبحث عن الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12095
+        },
+        {
+          "sentence": "Cerco l’ombrello.",
+          "meaning": "أبحث عن المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12096
+        },
+        {
+          "sentence": "Cerco la giacca.",
+          "meaning": "أبحث عن السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12097
+        },
+        {
+          "sentence": "Cerco la bicicletta.",
+          "meaning": "أبحث عن الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12098
+        },
+        {
+          "sentence": "Cerco l’auto.",
+          "meaning": "أبحث عن السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12099
+        },
+        {
+          "sentence": "Cerco la valigia.",
+          "meaning": "أبحث عن حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12100
+        },
+        {
+          "sentence": "Cerco il passaporto.",
+          "meaning": "أبحث عن جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12101
+        },
+        {
+          "sentence": "Cerco il dizionario.",
+          "meaning": "أبحث عن القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12102
+        },
+        {
+          "sentence": "Cerco l’orologio.",
+          "meaning": "أبحث عن الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12103
+        },
+        {
+          "sentence": "Cerco la lampada.",
+          "meaning": "أبحث عن المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12104
+        },
+        {
+          "sentence": "Cerco il giocattolo.",
+          "meaning": "أبحث عن اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12105
+        },
+        {
+          "sentence": "Cerco la palla.",
+          "meaning": "أبحث عن الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12106
+        },
+        {
+          "sentence": "Cerco il giornale.",
+          "meaning": "أبحث عن الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12107
+        },
+        {
+          "sentence": "Cerco la lettera.",
+          "meaning": "أبحث عن الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12108
+        },
+        {
+          "sentence": "Voglio il libro.",
+          "meaning": "أريد الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12109
+        },
+        {
+          "sentence": "Voglio la borsa.",
+          "meaning": "أريد الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12110
+        },
+        {
+          "sentence": "Voglio il telefono.",
+          "meaning": "أريد الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12111
+        },
+        {
+          "sentence": "Voglio il biglietto.",
+          "meaning": "أريد التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12112
+        },
+        {
+          "sentence": "Voglio la chiave.",
+          "meaning": "أريد المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12113
+        },
+        {
+          "sentence": "Voglio la tazza.",
+          "meaning": "أريد الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12114
+        },
+        {
+          "sentence": "Voglio la bottiglia.",
+          "meaning": "أريد الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12115
+        },
+        {
+          "sentence": "Voglio la sedia.",
+          "meaning": "أريد الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12116
+        },
+        {
+          "sentence": "Voglio il tavolo.",
+          "meaning": "أريد الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12117
+        },
+        {
+          "sentence": "Voglio il computer.",
+          "meaning": "أريد الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12118
+        },
+        {
+          "sentence": "Voglio il quaderno.",
+          "meaning": "أريد الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12119
+        },
+        {
+          "sentence": "Voglio la matita.",
+          "meaning": "أريد قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12120
+        },
+        {
+          "sentence": "Voglio la mappa.",
+          "meaning": "أريد الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12121
+        },
+        {
+          "sentence": "Voglio la macchina fotografica.",
+          "meaning": "أريد الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12122
+        },
+        {
+          "sentence": "Voglio l’ombrello.",
+          "meaning": "أريد المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12123
+        },
+        {
+          "sentence": "Voglio la giacca.",
+          "meaning": "أريد السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12124
+        },
+        {
+          "sentence": "Voglio la bicicletta.",
+          "meaning": "أريد الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12125
+        },
+        {
+          "sentence": "Voglio l’auto.",
+          "meaning": "أريد السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12126
+        },
+        {
+          "sentence": "Voglio la valigia.",
+          "meaning": "أريد حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12127
+        },
+        {
+          "sentence": "Voglio il passaporto.",
+          "meaning": "أريد جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12128
+        },
+        {
+          "sentence": "Voglio il dizionario.",
+          "meaning": "أريد القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12129
+        },
+        {
+          "sentence": "Voglio l’orologio.",
+          "meaning": "أريد الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12130
+        },
+        {
+          "sentence": "Voglio la lampada.",
+          "meaning": "أريد المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12131
+        },
+        {
+          "sentence": "Voglio il giocattolo.",
+          "meaning": "أريد اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12132
+        },
+        {
+          "sentence": "Voglio la palla.",
+          "meaning": "أريد الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12133
+        },
+        {
+          "sentence": "Voglio il giornale.",
+          "meaning": "أريد الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12134
+        },
+        {
+          "sentence": "Voglio la lettera.",
+          "meaning": "أريد الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12135
+        },
+        {
+          "sentence": "Ho il libro qui.",
+          "meaning": "لدي الكتاب هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12136
+        },
+        {
+          "sentence": "Ho la borsa qui.",
+          "meaning": "لدي الحقيبة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12137
+        },
+        {
+          "sentence": "Ho il telefono qui.",
+          "meaning": "لدي الهاتف هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12138
+        },
+        {
+          "sentence": "Ho il biglietto qui.",
+          "meaning": "لدي التذكرة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12139
+        },
+        {
+          "sentence": "Ho la chiave qui.",
+          "meaning": "لدي المفتاح هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12140
+        },
+        {
+          "sentence": "Ho la tazza qui.",
+          "meaning": "لدي الكوب هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12141
+        },
+        {
+          "sentence": "Ho la bottiglia qui.",
+          "meaning": "لدي الزجاجة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12142
+        },
+        {
+          "sentence": "Ho la sedia qui.",
+          "meaning": "لدي الكرسي هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12143
+        },
+        {
+          "sentence": "Ho il tavolo qui.",
+          "meaning": "لدي الطاولة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12144
+        },
+        {
+          "sentence": "Ho il computer qui.",
+          "meaning": "لدي الحاسوب هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12145
+        },
+        {
+          "sentence": "Ho il quaderno qui.",
+          "meaning": "لدي الكراسة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12146
+        },
+        {
+          "sentence": "Ho la matita qui.",
+          "meaning": "لدي قلم الرصاص هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12147
+        },
+        {
+          "sentence": "Ho la mappa qui.",
+          "meaning": "لدي الخريطة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12148
+        },
+        {
+          "sentence": "Ho la macchina fotografica qui.",
+          "meaning": "لدي الكاميرا هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12149
+        },
+        {
+          "sentence": "Ho l’ombrello qui.",
+          "meaning": "لدي المظلة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12150
+        },
+        {
+          "sentence": "Ho la giacca qui.",
+          "meaning": "لدي السترة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12151
+        },
+        {
+          "sentence": "Ho la bicicletta qui.",
+          "meaning": "لدي الدراجة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12152
+        },
+        {
+          "sentence": "Ho l’auto qui.",
+          "meaning": "لدي السيارة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12153
+        },
+        {
+          "sentence": "Ho la valigia qui.",
+          "meaning": "لدي حقيبة السفر هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12154
+        },
+        {
+          "sentence": "Ho il passaporto qui.",
+          "meaning": "لدي جواز السفر هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12155
+        },
+        {
+          "sentence": "Ho il dizionario qui.",
+          "meaning": "لدي القاموس هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12156
+        },
+        {
+          "sentence": "Ho l’orologio qui.",
+          "meaning": "لدي الساعة اليدوية هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12157
+        },
+        {
+          "sentence": "Ho la lampada qui.",
+          "meaning": "لدي المصباح هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12158
+        },
+        {
+          "sentence": "Ho il giocattolo qui.",
+          "meaning": "لدي اللعبة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12159
+        },
+        {
+          "sentence": "Ho la palla qui.",
+          "meaning": "لدي الكرة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12160
+        },
+        {
+          "sentence": "Ho il giornale qui.",
+          "meaning": "لدي الجريدة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12161
+        },
+        {
+          "sentence": "Ho la lettera qui.",
+          "meaning": "لدي الرسالة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12162
+        },
+        {
+          "sentence": "Puoi portare il libro?",
+          "meaning": "هل يمكنك إحضار الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12163
+        },
+        {
+          "sentence": "Puoi portare la borsa?",
+          "meaning": "هل يمكنك إحضار الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12164
+        },
+        {
+          "sentence": "Puoi portare il telefono?",
+          "meaning": "هل يمكنك إحضار الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12165
+        },
+        {
+          "sentence": "Puoi portare il biglietto?",
+          "meaning": "هل يمكنك إحضار التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12166
+        },
+        {
+          "sentence": "Puoi portare la chiave?",
+          "meaning": "هل يمكنك إحضار المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12167
+        },
+        {
+          "sentence": "Puoi portare la tazza?",
+          "meaning": "هل يمكنك إحضار الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12168
+        },
+        {
+          "sentence": "Puoi portare la bottiglia?",
+          "meaning": "هل يمكنك إحضار الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12169
+        },
+        {
+          "sentence": "Puoi portare la sedia?",
+          "meaning": "هل يمكنك إحضار الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12170
+        },
+        {
+          "sentence": "Puoi portare il tavolo?",
+          "meaning": "هل يمكنك إحضار الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12171
+        },
+        {
+          "sentence": "Puoi portare il computer?",
+          "meaning": "هل يمكنك إحضار الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12172
+        },
+        {
+          "sentence": "Puoi portare il quaderno?",
+          "meaning": "هل يمكنك إحضار الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12173
+        },
+        {
+          "sentence": "Puoi portare la matita?",
+          "meaning": "هل يمكنك إحضار قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12174
+        },
+        {
+          "sentence": "Puoi portare la mappa?",
+          "meaning": "هل يمكنك إحضار الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12175
+        },
+        {
+          "sentence": "Puoi portare la macchina fotografica?",
+          "meaning": "هل يمكنك إحضار الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12176
+        },
+        {
+          "sentence": "Puoi portare l’ombrello?",
+          "meaning": "هل يمكنك إحضار المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12177
+        },
+        {
+          "sentence": "Puoi portare la giacca?",
+          "meaning": "هل يمكنك إحضار السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12178
+        },
+        {
+          "sentence": "Puoi portare la bicicletta?",
+          "meaning": "هل يمكنك إحضار الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12179
+        },
+        {
+          "sentence": "Puoi portare l’auto?",
+          "meaning": "هل يمكنك إحضار السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12180
+        },
+        {
+          "sentence": "Puoi portare la valigia?",
+          "meaning": "هل يمكنك إحضار حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12181
+        },
+        {
+          "sentence": "Puoi portare il passaporto?",
+          "meaning": "هل يمكنك إحضار جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12182
+        },
+        {
+          "sentence": "Puoi portare il dizionario?",
+          "meaning": "هل يمكنك إحضار القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12183
+        },
+        {
+          "sentence": "Puoi portare l’orologio?",
+          "meaning": "هل يمكنك إحضار الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12184
+        },
+        {
+          "sentence": "Puoi portare la lampada?",
+          "meaning": "هل يمكنك إحضار المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12185
+        },
+        {
+          "sentence": "Puoi portare il giocattolo?",
+          "meaning": "هل يمكنك إحضار اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12186
+        },
+        {
+          "sentence": "Puoi portare la palla?",
+          "meaning": "هل يمكنك إحضار الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12187
+        },
+        {
+          "sentence": "Puoi portare il giornale?",
+          "meaning": "هل يمكنك إحضار الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12188
+        },
+        {
+          "sentence": "Puoi portare la lettera?",
+          "meaning": "هل يمكنك إحضار الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12189
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_02",
+      "title": "الشراء والأشياء الشخصية",
+      "emoji": "🛍️",
+      "sentences": [
+        {
+          "sentence": "Porta il libro, per favore.",
+          "meaning": "أحضر الكتاب من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12190
+        },
+        {
+          "sentence": "Porta la borsa, per favore.",
+          "meaning": "أحضر الحقيبة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12191
+        },
+        {
+          "sentence": "Porta il telefono, per favore.",
+          "meaning": "أحضر الهاتف من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12192
+        },
+        {
+          "sentence": "Porta il biglietto, per favore.",
+          "meaning": "أحضر التذكرة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12193
+        },
+        {
+          "sentence": "Porta la chiave, per favore.",
+          "meaning": "أحضر المفتاح من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12194
+        },
+        {
+          "sentence": "Porta la tazza, per favore.",
+          "meaning": "أحضر الكوب من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12195
+        },
+        {
+          "sentence": "Porta la bottiglia, per favore.",
+          "meaning": "أحضر الزجاجة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12196
+        },
+        {
+          "sentence": "Porta la sedia, per favore.",
+          "meaning": "أحضر الكرسي من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12197
+        },
+        {
+          "sentence": "Porta il tavolo, per favore.",
+          "meaning": "أحضر الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12198
+        },
+        {
+          "sentence": "Porta il computer, per favore.",
+          "meaning": "أحضر الحاسوب من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12199
+        },
+        {
+          "sentence": "Porta il quaderno, per favore.",
+          "meaning": "أحضر الكراسة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12200
+        },
+        {
+          "sentence": "Porta la matita, per favore.",
+          "meaning": "أحضر قلم الرصاص من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12201
+        },
+        {
+          "sentence": "Porta la mappa, per favore.",
+          "meaning": "أحضر الخريطة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12202
+        },
+        {
+          "sentence": "Porta la macchina fotografica, per favore.",
+          "meaning": "أحضر الكاميرا من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12203
+        },
+        {
+          "sentence": "Porta l’ombrello, per favore.",
+          "meaning": "أحضر المظلة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12204
+        },
+        {
+          "sentence": "Porta la giacca, per favore.",
+          "meaning": "أحضر السترة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12205
+        },
+        {
+          "sentence": "Porta la bicicletta, per favore.",
+          "meaning": "أحضر الدراجة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12206
+        },
+        {
+          "sentence": "Porta l’auto, per favore.",
+          "meaning": "أحضر السيارة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12207
+        },
+        {
+          "sentence": "Porta la valigia, per favore.",
+          "meaning": "أحضر حقيبة السفر من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12208
+        },
+        {
+          "sentence": "Porta il passaporto, per favore.",
+          "meaning": "أحضر جواز السفر من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12209
+        },
+        {
+          "sentence": "Porta il dizionario, per favore.",
+          "meaning": "أحضر القاموس من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12210
+        },
+        {
+          "sentence": "Porta l’orologio, per favore.",
+          "meaning": "أحضر الساعة اليدوية من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12211
+        },
+        {
+          "sentence": "Porta la lampada, per favore.",
+          "meaning": "أحضر المصباح من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12212
+        },
+        {
+          "sentence": "Porta il giocattolo, per favore.",
+          "meaning": "أحضر اللعبة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12213
+        },
+        {
+          "sentence": "Porta la palla, per favore.",
+          "meaning": "أحضر الكرة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12214
+        },
+        {
+          "sentence": "Porta il giornale, per favore.",
+          "meaning": "أحضر الجريدة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12215
+        },
+        {
+          "sentence": "Porta la lettera, per favore.",
+          "meaning": "أحضر الرسالة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12216
+        },
+        {
+          "sentence": "Ho comprato il libro ieri.",
+          "meaning": "اشتريت الكتاب أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12217
+        },
+        {
+          "sentence": "Ho comprato la borsa ieri.",
+          "meaning": "اشتريت الحقيبة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12218
+        },
+        {
+          "sentence": "Ho comprato il telefono ieri.",
+          "meaning": "اشتريت الهاتف أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12219
+        },
+        {
+          "sentence": "Ho comprato il biglietto ieri.",
+          "meaning": "اشتريت التذكرة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12220
+        },
+        {
+          "sentence": "Ho comprato la chiave ieri.",
+          "meaning": "اشتريت المفتاح أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12221
+        },
+        {
+          "sentence": "Ho comprato la tazza ieri.",
+          "meaning": "اشتريت الكوب أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12222
+        },
+        {
+          "sentence": "Ho comprato la bottiglia ieri.",
+          "meaning": "اشتريت الزجاجة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12223
+        },
+        {
+          "sentence": "Ho comprato la sedia ieri.",
+          "meaning": "اشتريت الكرسي أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12224
+        },
+        {
+          "sentence": "Ho comprato il tavolo ieri.",
+          "meaning": "اشتريت الطاولة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12225
+        },
+        {
+          "sentence": "Ho comprato il computer ieri.",
+          "meaning": "اشتريت الحاسوب أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12226
+        },
+        {
+          "sentence": "Ho comprato il quaderno ieri.",
+          "meaning": "اشتريت الكراسة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12227
+        },
+        {
+          "sentence": "Ho comprato la matita ieri.",
+          "meaning": "اشتريت قلم الرصاص أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12228
+        },
+        {
+          "sentence": "Ho comprato la mappa ieri.",
+          "meaning": "اشتريت الخريطة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12229
+        },
+        {
+          "sentence": "Ho comprato la macchina fotografica ieri.",
+          "meaning": "اشتريت الكاميرا أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12230
+        },
+        {
+          "sentence": "Ho comprato l’ombrello ieri.",
+          "meaning": "اشتريت المظلة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12231
+        },
+        {
+          "sentence": "Ho comprato la giacca ieri.",
+          "meaning": "اشتريت السترة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12232
+        },
+        {
+          "sentence": "Ho comprato la bicicletta ieri.",
+          "meaning": "اشتريت الدراجة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12233
+        },
+        {
+          "sentence": "Ho comprato l’auto ieri.",
+          "meaning": "اشتريت السيارة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12234
+        },
+        {
+          "sentence": "Ho comprato la valigia ieri.",
+          "meaning": "اشتريت حقيبة السفر أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12235
+        },
+        {
+          "sentence": "Ho comprato il passaporto ieri.",
+          "meaning": "اشتريت جواز السفر أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12236
+        },
+        {
+          "sentence": "Ho comprato il dizionario ieri.",
+          "meaning": "اشتريت القاموس أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12237
+        },
+        {
+          "sentence": "Ho comprato l’orologio ieri.",
+          "meaning": "اشتريت الساعة اليدوية أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12238
+        },
+        {
+          "sentence": "Ho comprato la lampada ieri.",
+          "meaning": "اشتريت المصباح أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12239
+        },
+        {
+          "sentence": "Ho comprato il giocattolo ieri.",
+          "meaning": "اشتريت اللعبة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12240
+        },
+        {
+          "sentence": "Ho comprato la palla ieri.",
+          "meaning": "اشتريت الكرة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12241
+        },
+        {
+          "sentence": "Ho comprato il giornale ieri.",
+          "meaning": "اشتريت الجريدة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12242
+        },
+        {
+          "sentence": "Ho comprato la lettera ieri.",
+          "meaning": "اشتريت الرسالة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12243
+        },
+        {
+          "sentence": "Userò il libro domani.",
+          "meaning": "سأستخدم الكتاب غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12244
+        },
+        {
+          "sentence": "Userò la borsa domani.",
+          "meaning": "سأستخدم الحقيبة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12245
+        },
+        {
+          "sentence": "Userò il telefono domani.",
+          "meaning": "سأستخدم الهاتف غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12246
+        },
+        {
+          "sentence": "Userò il biglietto domani.",
+          "meaning": "سأستخدم التذكرة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12247
+        },
+        {
+          "sentence": "Userò la chiave domani.",
+          "meaning": "سأستخدم المفتاح غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12248
+        },
+        {
+          "sentence": "Userò la tazza domani.",
+          "meaning": "سأستخدم الكوب غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12249
+        },
+        {
+          "sentence": "Userò la bottiglia domani.",
+          "meaning": "سأستخدم الزجاجة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12250
+        },
+        {
+          "sentence": "Userò la sedia domani.",
+          "meaning": "سأستخدم الكرسي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12251
+        },
+        {
+          "sentence": "Userò il tavolo domani.",
+          "meaning": "سأستخدم الطاولة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12252
+        },
+        {
+          "sentence": "Userò il computer domani.",
+          "meaning": "سأستخدم الحاسوب غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12253
+        },
+        {
+          "sentence": "Userò il quaderno domani.",
+          "meaning": "سأستخدم الكراسة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12254
+        },
+        {
+          "sentence": "Userò la matita domani.",
+          "meaning": "سأستخدم قلم الرصاص غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12255
+        },
+        {
+          "sentence": "Userò la mappa domani.",
+          "meaning": "سأستخدم الخريطة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12256
+        },
+        {
+          "sentence": "Userò la macchina fotografica domani.",
+          "meaning": "سأستخدم الكاميرا غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12257
+        },
+        {
+          "sentence": "Userò l’ombrello domani.",
+          "meaning": "سأستخدم المظلة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12258
+        },
+        {
+          "sentence": "Userò la giacca domani.",
+          "meaning": "سأستخدم السترة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12259
+        },
+        {
+          "sentence": "Userò la bicicletta domani.",
+          "meaning": "سأستخدم الدراجة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12260
+        },
+        {
+          "sentence": "Userò l’auto domani.",
+          "meaning": "سأستخدم السيارة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12261
+        },
+        {
+          "sentence": "Userò la valigia domani.",
+          "meaning": "سأستخدم حقيبة السفر غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12262
+        },
+        {
+          "sentence": "Userò il passaporto domani.",
+          "meaning": "سأستخدم جواز السفر غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12263
+        },
+        {
+          "sentence": "Userò il dizionario domani.",
+          "meaning": "سأستخدم القاموس غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12264
+        },
+        {
+          "sentence": "Userò l’orologio domani.",
+          "meaning": "سأستخدم الساعة اليدوية غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12265
+        },
+        {
+          "sentence": "Userò la lampada domani.",
+          "meaning": "سأستخدم المصباح غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12266
+        },
+        {
+          "sentence": "Userò il giocattolo domani.",
+          "meaning": "سأستخدم اللعبة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12267
+        },
+        {
+          "sentence": "Userò la palla domani.",
+          "meaning": "سأستخدم الكرة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12268
+        },
+        {
+          "sentence": "Userò il giornale domani.",
+          "meaning": "سأستخدم الجريدة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12269
+        },
+        {
+          "sentence": "Userò la lettera domani.",
+          "meaning": "سأستخدم الرسالة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12270
+        },
+        {
+          "sentence": "A lei piace il libro.",
+          "meaning": "هي تحب الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12271
+        },
+        {
+          "sentence": "A lei piace la borsa.",
+          "meaning": "هي تحب الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12272
+        },
+        {
+          "sentence": "A lei piace il telefono.",
+          "meaning": "هي تحب الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12273
+        },
+        {
+          "sentence": "A lei piace il biglietto.",
+          "meaning": "هي تحب التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12274
+        },
+        {
+          "sentence": "A lei piace la chiave.",
+          "meaning": "هي تحب المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12275
+        },
+        {
+          "sentence": "A lei piace la tazza.",
+          "meaning": "هي تحب الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12276
+        },
+        {
+          "sentence": "A lei piace la bottiglia.",
+          "meaning": "هي تحب الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12277
+        },
+        {
+          "sentence": "A lei piace la sedia.",
+          "meaning": "هي تحب الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12278
+        },
+        {
+          "sentence": "A lei piace il tavolo.",
+          "meaning": "هي تحب الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12279
+        },
+        {
+          "sentence": "A lei piace il computer.",
+          "meaning": "هي تحب الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12280
+        },
+        {
+          "sentence": "A lei piace il quaderno.",
+          "meaning": "هي تحب الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12281
+        },
+        {
+          "sentence": "A lei piace la matita.",
+          "meaning": "هي تحب قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12282
+        },
+        {
+          "sentence": "A lei piace la mappa.",
+          "meaning": "هي تحب الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12283
+        },
+        {
+          "sentence": "A lei piace la macchina fotografica.",
+          "meaning": "هي تحب الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12284
+        },
+        {
+          "sentence": "A lei piace l’ombrello.",
+          "meaning": "هي تحب المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12285
+        },
+        {
+          "sentence": "A lei piace la giacca.",
+          "meaning": "هي تحب السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12286
+        },
+        {
+          "sentence": "A lei piace la bicicletta.",
+          "meaning": "هي تحب الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12287
+        },
+        {
+          "sentence": "A lei piace l’auto.",
+          "meaning": "هي تحب السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12288
+        },
+        {
+          "sentence": "A lei piace la valigia.",
+          "meaning": "هي تحب حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12289
+        },
+        {
+          "sentence": "A lei piace il passaporto.",
+          "meaning": "هي تحب جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12290
+        },
+        {
+          "sentence": "A lei piace il dizionario.",
+          "meaning": "هي تحب القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12291
+        },
+        {
+          "sentence": "A lei piace l’orologio.",
+          "meaning": "هي تحب الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12292
+        },
+        {
+          "sentence": "A lei piace la lampada.",
+          "meaning": "هي تحب المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12293
+        },
+        {
+          "sentence": "A lei piace il giocattolo.",
+          "meaning": "هي تحب اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12294
+        },
+        {
+          "sentence": "A lei piace la palla.",
+          "meaning": "هي تحب الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12295
+        },
+        {
+          "sentence": "A lei piace il giornale.",
+          "meaning": "هي تحب الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12296
+        },
+        {
+          "sentence": "A lei piace la lettera.",
+          "meaning": "هي تحب الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12297
+        },
+        {
+          "sentence": "Lui cerca il libro.",
+          "meaning": "هو يبحث عن الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12298
+        },
+        {
+          "sentence": "Lui cerca la borsa.",
+          "meaning": "هو يبحث عن الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12299
+        },
+        {
+          "sentence": "Lui cerca il telefono.",
+          "meaning": "هو يبحث عن الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12300
+        },
+        {
+          "sentence": "Lui cerca il biglietto.",
+          "meaning": "هو يبحث عن التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12301
+        },
+        {
+          "sentence": "Lui cerca la chiave.",
+          "meaning": "هو يبحث عن المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12302
+        },
+        {
+          "sentence": "Lui cerca la tazza.",
+          "meaning": "هو يبحث عن الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12303
+        },
+        {
+          "sentence": "Lui cerca la bottiglia.",
+          "meaning": "هو يبحث عن الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12304
+        },
+        {
+          "sentence": "Lui cerca la sedia.",
+          "meaning": "هو يبحث عن الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12305
+        },
+        {
+          "sentence": "Lui cerca il tavolo.",
+          "meaning": "هو يبحث عن الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12306
+        },
+        {
+          "sentence": "Lui cerca il computer.",
+          "meaning": "هو يبحث عن الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12307
+        },
+        {
+          "sentence": "Lui cerca il quaderno.",
+          "meaning": "هو يبحث عن الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12308
+        },
+        {
+          "sentence": "Lui cerca la matita.",
+          "meaning": "هو يبحث عن قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12309
+        },
+        {
+          "sentence": "Lui cerca la mappa.",
+          "meaning": "هو يبحث عن الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12310
+        },
+        {
+          "sentence": "Lui cerca la macchina fotografica.",
+          "meaning": "هو يبحث عن الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12311
+        },
+        {
+          "sentence": "Lui cerca l’ombrello.",
+          "meaning": "هو يبحث عن المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12312
+        },
+        {
+          "sentence": "Lui cerca la giacca.",
+          "meaning": "هو يبحث عن السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12313
+        },
+        {
+          "sentence": "Lui cerca la bicicletta.",
+          "meaning": "هو يبحث عن الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12314
+        },
+        {
+          "sentence": "Lui cerca l’auto.",
+          "meaning": "هو يبحث عن السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12315
+        },
+        {
+          "sentence": "Lui cerca la valigia.",
+          "meaning": "هو يبحث عن حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12316
+        },
+        {
+          "sentence": "Lui cerca il passaporto.",
+          "meaning": "هو يبحث عن جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12317
+        },
+        {
+          "sentence": "Lui cerca il dizionario.",
+          "meaning": "هو يبحث عن القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12318
+        },
+        {
+          "sentence": "Lui cerca l’orologio.",
+          "meaning": "هو يبحث عن الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12319
+        },
+        {
+          "sentence": "Lui cerca la lampada.",
+          "meaning": "هو يبحث عن المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12320
+        },
+        {
+          "sentence": "Lui cerca il giocattolo.",
+          "meaning": "هو يبحث عن اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12321
+        },
+        {
+          "sentence": "Lui cerca la palla.",
+          "meaning": "هو يبحث عن الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12322
+        },
+        {
+          "sentence": "Lui cerca il giornale.",
+          "meaning": "هو يبحث عن الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12323
+        },
+        {
+          "sentence": "Lui cerca la lettera.",
+          "meaning": "هو يبحث عن الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12324
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_03",
+      "title": "التواصل وطرح الأسئلة",
+      "emoji": "💬",
+      "sentences": [
+        {
+          "sentence": "Noi usiamo il libro oggi.",
+          "meaning": "نحن نستخدم الكتاب اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12325
+        },
+        {
+          "sentence": "Noi usiamo la borsa oggi.",
+          "meaning": "نحن نستخدم الحقيبة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12326
+        },
+        {
+          "sentence": "Noi usiamo il telefono oggi.",
+          "meaning": "نحن نستخدم الهاتف اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12327
+        },
+        {
+          "sentence": "Noi usiamo il biglietto oggi.",
+          "meaning": "نحن نستخدم التذكرة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12328
+        },
+        {
+          "sentence": "Noi usiamo la chiave oggi.",
+          "meaning": "نحن نستخدم المفتاح اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12329
+        },
+        {
+          "sentence": "Noi usiamo la tazza oggi.",
+          "meaning": "نحن نستخدم الكوب اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12330
+        },
+        {
+          "sentence": "Noi usiamo la bottiglia oggi.",
+          "meaning": "نحن نستخدم الزجاجة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12331
+        },
+        {
+          "sentence": "Noi usiamo la sedia oggi.",
+          "meaning": "نحن نستخدم الكرسي اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12332
+        },
+        {
+          "sentence": "Noi usiamo il tavolo oggi.",
+          "meaning": "نحن نستخدم الطاولة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12333
+        },
+        {
+          "sentence": "Noi usiamo il computer oggi.",
+          "meaning": "نحن نستخدم الحاسوب اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12334
+        },
+        {
+          "sentence": "Noi usiamo il quaderno oggi.",
+          "meaning": "نحن نستخدم الكراسة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12335
+        },
+        {
+          "sentence": "Noi usiamo la matita oggi.",
+          "meaning": "نحن نستخدم قلم الرصاص اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12336
+        },
+        {
+          "sentence": "Noi usiamo la mappa oggi.",
+          "meaning": "نحن نستخدم الخريطة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12337
+        },
+        {
+          "sentence": "Noi usiamo la macchina fotografica oggi.",
+          "meaning": "نحن نستخدم الكاميرا اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12338
+        },
+        {
+          "sentence": "Noi usiamo l’ombrello oggi.",
+          "meaning": "نحن نستخدم المظلة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12339
+        },
+        {
+          "sentence": "Noi usiamo la giacca oggi.",
+          "meaning": "نحن نستخدم السترة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12340
+        },
+        {
+          "sentence": "Noi usiamo la bicicletta oggi.",
+          "meaning": "نحن نستخدم الدراجة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12341
+        },
+        {
+          "sentence": "Noi usiamo l’auto oggi.",
+          "meaning": "نحن نستخدم السيارة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12342
+        },
+        {
+          "sentence": "Noi usiamo la valigia oggi.",
+          "meaning": "نحن نستخدم حقيبة السفر اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12343
+        },
+        {
+          "sentence": "Noi usiamo il passaporto oggi.",
+          "meaning": "نحن نستخدم جواز السفر اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12344
+        },
+        {
+          "sentence": "Noi usiamo il dizionario oggi.",
+          "meaning": "نحن نستخدم القاموس اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12345
+        },
+        {
+          "sentence": "Noi usiamo l’orologio oggi.",
+          "meaning": "نحن نستخدم الساعة اليدوية اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12346
+        },
+        {
+          "sentence": "Noi usiamo la lampada oggi.",
+          "meaning": "نحن نستخدم المصباح اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12347
+        },
+        {
+          "sentence": "Noi usiamo il giocattolo oggi.",
+          "meaning": "نحن نستخدم اللعبة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12348
+        },
+        {
+          "sentence": "Noi usiamo la palla oggi.",
+          "meaning": "نحن نستخدم الكرة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12349
+        },
+        {
+          "sentence": "Noi usiamo il giornale oggi.",
+          "meaning": "نحن نستخدم الجريدة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12350
+        },
+        {
+          "sentence": "Noi usiamo la lettera oggi.",
+          "meaning": "نحن نستخدم الرسالة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12351
+        },
+        {
+          "sentence": "Hai il libro?",
+          "meaning": "هل لديك الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12352
+        },
+        {
+          "sentence": "Hai la borsa?",
+          "meaning": "هل لديك الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12353
+        },
+        {
+          "sentence": "Hai il telefono?",
+          "meaning": "هل لديك الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12354
+        },
+        {
+          "sentence": "Hai il biglietto?",
+          "meaning": "هل لديك التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12355
+        },
+        {
+          "sentence": "Hai la chiave?",
+          "meaning": "هل لديك المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12356
+        },
+        {
+          "sentence": "Hai la tazza?",
+          "meaning": "هل لديك الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12357
+        },
+        {
+          "sentence": "Hai la bottiglia?",
+          "meaning": "هل لديك الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12358
+        },
+        {
+          "sentence": "Hai la sedia?",
+          "meaning": "هل لديك الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12359
+        },
+        {
+          "sentence": "Hai il tavolo?",
+          "meaning": "هل لديك الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12360
+        },
+        {
+          "sentence": "Hai il computer?",
+          "meaning": "هل لديك الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12361
+        },
+        {
+          "sentence": "Hai il quaderno?",
+          "meaning": "هل لديك الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12362
+        },
+        {
+          "sentence": "Hai la matita?",
+          "meaning": "هل لديك قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12363
+        },
+        {
+          "sentence": "Hai la mappa?",
+          "meaning": "هل لديك الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12364
+        },
+        {
+          "sentence": "Hai la macchina fotografica?",
+          "meaning": "هل لديك الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12365
+        },
+        {
+          "sentence": "Hai l’ombrello?",
+          "meaning": "هل لديك المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12366
+        },
+        {
+          "sentence": "Hai la giacca?",
+          "meaning": "هل لديك السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12367
+        },
+        {
+          "sentence": "Hai la bicicletta?",
+          "meaning": "هل لديك الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12368
+        },
+        {
+          "sentence": "Hai l’auto?",
+          "meaning": "هل لديك السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12369
+        },
+        {
+          "sentence": "Hai la valigia?",
+          "meaning": "هل لديك حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12370
+        },
+        {
+          "sentence": "Hai il passaporto?",
+          "meaning": "هل لديك جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12371
+        },
+        {
+          "sentence": "Hai il dizionario?",
+          "meaning": "هل لديك القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12372
+        },
+        {
+          "sentence": "Hai l’orologio?",
+          "meaning": "هل لديك الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12373
+        },
+        {
+          "sentence": "Hai la lampada?",
+          "meaning": "هل لديك المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12374
+        },
+        {
+          "sentence": "Hai il giocattolo?",
+          "meaning": "هل لديك اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12375
+        },
+        {
+          "sentence": "Hai la palla?",
+          "meaning": "هل لديك الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12376
+        },
+        {
+          "sentence": "Hai il giornale?",
+          "meaning": "هل لديك الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12377
+        },
+        {
+          "sentence": "Hai la lettera?",
+          "meaning": "هل لديك الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12378
+        },
+        {
+          "sentence": "Non riesco a trovare il libro.",
+          "meaning": "لا أستطيع العثور على الكتاب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12379
+        },
+        {
+          "sentence": "Non riesco a trovare la borsa.",
+          "meaning": "لا أستطيع العثور على الحقيبة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12380
+        },
+        {
+          "sentence": "Non riesco a trovare il telefono.",
+          "meaning": "لا أستطيع العثور على الهاتف.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12381
+        },
+        {
+          "sentence": "Non riesco a trovare il biglietto.",
+          "meaning": "لا أستطيع العثور على التذكرة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12382
+        },
+        {
+          "sentence": "Non riesco a trovare la chiave.",
+          "meaning": "لا أستطيع العثور على المفتاح.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12383
+        },
+        {
+          "sentence": "Non riesco a trovare la tazza.",
+          "meaning": "لا أستطيع العثور على الكوب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12384
+        },
+        {
+          "sentence": "Non riesco a trovare la bottiglia.",
+          "meaning": "لا أستطيع العثور على الزجاجة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12385
+        },
+        {
+          "sentence": "Non riesco a trovare la sedia.",
+          "meaning": "لا أستطيع العثور على الكرسي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12386
+        },
+        {
+          "sentence": "Non riesco a trovare il tavolo.",
+          "meaning": "لا أستطيع العثور على الطاولة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12387
+        },
+        {
+          "sentence": "Non riesco a trovare il computer.",
+          "meaning": "لا أستطيع العثور على الحاسوب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12388
+        },
+        {
+          "sentence": "Non riesco a trovare il quaderno.",
+          "meaning": "لا أستطيع العثور على الكراسة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12389
+        },
+        {
+          "sentence": "Non riesco a trovare la matita.",
+          "meaning": "لا أستطيع العثور على قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12390
+        },
+        {
+          "sentence": "Non riesco a trovare la mappa.",
+          "meaning": "لا أستطيع العثور على الخريطة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12391
+        },
+        {
+          "sentence": "Non riesco a trovare la macchina fotografica.",
+          "meaning": "لا أستطيع العثور على الكاميرا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12392
+        },
+        {
+          "sentence": "Non riesco a trovare l’ombrello.",
+          "meaning": "لا أستطيع العثور على المظلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12393
+        },
+        {
+          "sentence": "Non riesco a trovare la giacca.",
+          "meaning": "لا أستطيع العثور على السترة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12394
+        },
+        {
+          "sentence": "Non riesco a trovare la bicicletta.",
+          "meaning": "لا أستطيع العثور على الدراجة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12395
+        },
+        {
+          "sentence": "Non riesco a trovare l’auto.",
+          "meaning": "لا أستطيع العثور على السيارة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12396
+        },
+        {
+          "sentence": "Non riesco a trovare la valigia.",
+          "meaning": "لا أستطيع العثور على حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12397
+        },
+        {
+          "sentence": "Non riesco a trovare il passaporto.",
+          "meaning": "لا أستطيع العثور على جواز السفر.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12398
+        },
+        {
+          "sentence": "Non riesco a trovare il dizionario.",
+          "meaning": "لا أستطيع العثور على القاموس.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12399
+        },
+        {
+          "sentence": "Non riesco a trovare l’orologio.",
+          "meaning": "لا أستطيع العثور على الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12400
+        },
+        {
+          "sentence": "Non riesco a trovare la lampada.",
+          "meaning": "لا أستطيع العثور على المصباح.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12401
+        },
+        {
+          "sentence": "Non riesco a trovare il giocattolo.",
+          "meaning": "لا أستطيع العثور على اللعبة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12402
+        },
+        {
+          "sentence": "Non riesco a trovare la palla.",
+          "meaning": "لا أستطيع العثور على الكرة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12403
+        },
+        {
+          "sentence": "Non riesco a trovare il giornale.",
+          "meaning": "لا أستطيع العثور على الجريدة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12404
+        },
+        {
+          "sentence": "Non riesco a trovare la lettera.",
+          "meaning": "لا أستطيع العثور على الرسالة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12405
+        },
+        {
+          "sentence": "Metti il libro sul tavolo.",
+          "meaning": "ضع الكتاب على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12406
+        },
+        {
+          "sentence": "Metti la borsa sul tavolo.",
+          "meaning": "ضع الحقيبة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12407
+        },
+        {
+          "sentence": "Metti il telefono sul tavolo.",
+          "meaning": "ضع الهاتف على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12408
+        },
+        {
+          "sentence": "Metti il biglietto sul tavolo.",
+          "meaning": "ضع التذكرة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12409
+        },
+        {
+          "sentence": "Metti la chiave sul tavolo.",
+          "meaning": "ضع المفتاح على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12410
+        },
+        {
+          "sentence": "Metti la tazza sul tavolo.",
+          "meaning": "ضع الكوب على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12411
+        },
+        {
+          "sentence": "Metti la bottiglia sul tavolo.",
+          "meaning": "ضع الزجاجة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12412
+        },
+        {
+          "sentence": "Metti la sedia sul tavolo.",
+          "meaning": "ضع الكرسي على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12413
+        },
+        {
+          "sentence": "Metti il tavolo sul tavolo.",
+          "meaning": "ضع الطاولة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12414
+        },
+        {
+          "sentence": "Metti il computer sul tavolo.",
+          "meaning": "ضع الحاسوب على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12415
+        },
+        {
+          "sentence": "Metti il quaderno sul tavolo.",
+          "meaning": "ضع الكراسة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12416
+        },
+        {
+          "sentence": "Metti la matita sul tavolo.",
+          "meaning": "ضع قلم الرصاص على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12417
+        },
+        {
+          "sentence": "Metti la mappa sul tavolo.",
+          "meaning": "ضع الخريطة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12418
+        },
+        {
+          "sentence": "Metti la macchina fotografica sul tavolo.",
+          "meaning": "ضع الكاميرا على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12419
+        },
+        {
+          "sentence": "Metti l’ombrello sul tavolo.",
+          "meaning": "ضع المظلة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12420
+        },
+        {
+          "sentence": "Metti la giacca sul tavolo.",
+          "meaning": "ضع السترة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12421
+        },
+        {
+          "sentence": "Metti la bicicletta sul tavolo.",
+          "meaning": "ضع الدراجة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12422
+        },
+        {
+          "sentence": "Metti l’auto sul tavolo.",
+          "meaning": "ضع السيارة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12423
+        },
+        {
+          "sentence": "Metti la valigia sul tavolo.",
+          "meaning": "ضع حقيبة السفر على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12424
+        },
+        {
+          "sentence": "Metti il passaporto sul tavolo.",
+          "meaning": "ضع جواز السفر على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12425
+        },
+        {
+          "sentence": "Metti il dizionario sul tavolo.",
+          "meaning": "ضع القاموس على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12426
+        },
+        {
+          "sentence": "Metti l’orologio sul tavolo.",
+          "meaning": "ضع الساعة اليدوية على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12427
+        },
+        {
+          "sentence": "Metti la lampada sul tavolo.",
+          "meaning": "ضع المصباح على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12428
+        },
+        {
+          "sentence": "Metti il giocattolo sul tavolo.",
+          "meaning": "ضع اللعبة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12429
+        },
+        {
+          "sentence": "Metti la palla sul tavolo.",
+          "meaning": "ضع الكرة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12430
+        },
+        {
+          "sentence": "Metti il giornale sul tavolo.",
+          "meaning": "ضع الجريدة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12431
+        },
+        {
+          "sentence": "Metti la lettera sul tavolo.",
+          "meaning": "ضع الرسالة على الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12432
+        },
+        {
+          "sentence": "Prendi il libro con te.",
+          "meaning": "خذ الكتاب معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12433
+        },
+        {
+          "sentence": "Prendi la borsa con te.",
+          "meaning": "خذ الحقيبة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12434
+        },
+        {
+          "sentence": "Prendi il telefono con te.",
+          "meaning": "خذ الهاتف معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12435
+        },
+        {
+          "sentence": "Prendi il biglietto con te.",
+          "meaning": "خذ التذكرة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12436
+        },
+        {
+          "sentence": "Prendi la chiave con te.",
+          "meaning": "خذ المفتاح معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12437
+        },
+        {
+          "sentence": "Prendi la tazza con te.",
+          "meaning": "خذ الكوب معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12438
+        },
+        {
+          "sentence": "Prendi la bottiglia con te.",
+          "meaning": "خذ الزجاجة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12439
+        },
+        {
+          "sentence": "Prendi la sedia con te.",
+          "meaning": "خذ الكرسي معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12440
+        },
+        {
+          "sentence": "Prendi il tavolo con te.",
+          "meaning": "خذ الطاولة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12441
+        },
+        {
+          "sentence": "Prendi il computer con te.",
+          "meaning": "خذ الحاسوب معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12442
+        },
+        {
+          "sentence": "Prendi il quaderno con te.",
+          "meaning": "خذ الكراسة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12443
+        },
+        {
+          "sentence": "Prendi la matita con te.",
+          "meaning": "خذ قلم الرصاص معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12444
+        },
+        {
+          "sentence": "Prendi la mappa con te.",
+          "meaning": "خذ الخريطة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12445
+        },
+        {
+          "sentence": "Prendi la macchina fotografica con te.",
+          "meaning": "خذ الكاميرا معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12446
+        },
+        {
+          "sentence": "Prendi l’ombrello con te.",
+          "meaning": "خذ المظلة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12447
+        },
+        {
+          "sentence": "Prendi la giacca con te.",
+          "meaning": "خذ السترة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12448
+        },
+        {
+          "sentence": "Prendi la bicicletta con te.",
+          "meaning": "خذ الدراجة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12449
+        },
+        {
+          "sentence": "Prendi l’auto con te.",
+          "meaning": "خذ السيارة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12450
+        },
+        {
+          "sentence": "Prendi la valigia con te.",
+          "meaning": "خذ حقيبة السفر معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12451
+        },
+        {
+          "sentence": "Prendi il passaporto con te.",
+          "meaning": "خذ جواز السفر معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12452
+        },
+        {
+          "sentence": "Prendi il dizionario con te.",
+          "meaning": "خذ القاموس معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12453
+        },
+        {
+          "sentence": "Prendi l’orologio con te.",
+          "meaning": "خذ الساعة اليدوية معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12454
+        },
+        {
+          "sentence": "Prendi la lampada con te.",
+          "meaning": "خذ المصباح معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12455
+        },
+        {
+          "sentence": "Prendi il giocattolo con te.",
+          "meaning": "خذ اللعبة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12456
+        },
+        {
+          "sentence": "Prendi la palla con te.",
+          "meaning": "خذ الكرة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12457
+        },
+        {
+          "sentence": "Prendi il giornale con te.",
+          "meaning": "خذ الجريدة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12458
+        },
+        {
+          "sentence": "Prendi la lettera con te.",
+          "meaning": "خذ الرسالة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12459
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_04",
+      "title": "المنزل والدراسة",
+      "emoji": "🏠",
+      "sentences": [
+        {
+          "sentence": "Ho trovato il libro vicino alla porta.",
+          "meaning": "وجدت الكتاب بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12460
+        },
+        {
+          "sentence": "Ho trovato la borsa vicino alla porta.",
+          "meaning": "وجدت الحقيبة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12461
+        },
+        {
+          "sentence": "Ho trovato il telefono vicino alla porta.",
+          "meaning": "وجدت الهاتف بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12462
+        },
+        {
+          "sentence": "Ho trovato il biglietto vicino alla porta.",
+          "meaning": "وجدت التذكرة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12463
+        },
+        {
+          "sentence": "Ho trovato la chiave vicino alla porta.",
+          "meaning": "وجدت المفتاح بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12464
+        },
+        {
+          "sentence": "Ho trovato la tazza vicino alla porta.",
+          "meaning": "وجدت الكوب بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12465
+        },
+        {
+          "sentence": "Ho trovato la bottiglia vicino alla porta.",
+          "meaning": "وجدت الزجاجة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12466
+        },
+        {
+          "sentence": "Ho trovato la sedia vicino alla porta.",
+          "meaning": "وجدت الكرسي بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12467
+        },
+        {
+          "sentence": "Ho trovato il tavolo vicino alla porta.",
+          "meaning": "وجدت الطاولة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12468
+        },
+        {
+          "sentence": "Ho trovato il computer vicino alla porta.",
+          "meaning": "وجدت الحاسوب بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12469
+        },
+        {
+          "sentence": "Ho trovato il quaderno vicino alla porta.",
+          "meaning": "وجدت الكراسة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12470
+        },
+        {
+          "sentence": "Ho trovato la matita vicino alla porta.",
+          "meaning": "وجدت قلم الرصاص بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12471
+        },
+        {
+          "sentence": "Ho trovato la mappa vicino alla porta.",
+          "meaning": "وجدت الخريطة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12472
+        },
+        {
+          "sentence": "Ho trovato la macchina fotografica vicino alla porta.",
+          "meaning": "وجدت الكاميرا بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12473
+        },
+        {
+          "sentence": "Ho trovato l’ombrello vicino alla porta.",
+          "meaning": "وجدت المظلة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12474
+        },
+        {
+          "sentence": "Ho trovato la giacca vicino alla porta.",
+          "meaning": "وجدت السترة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12475
+        },
+        {
+          "sentence": "Ho trovato la bicicletta vicino alla porta.",
+          "meaning": "وجدت الدراجة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12476
+        },
+        {
+          "sentence": "Ho trovato l’auto vicino alla porta.",
+          "meaning": "وجدت السيارة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12477
+        },
+        {
+          "sentence": "Ho trovato la valigia vicino alla porta.",
+          "meaning": "وجدت حقيبة السفر بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12478
+        },
+        {
+          "sentence": "Ho trovato il passaporto vicino alla porta.",
+          "meaning": "وجدت جواز السفر بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12479
+        },
+        {
+          "sentence": "Ho trovato il dizionario vicino alla porta.",
+          "meaning": "وجدت القاموس بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12480
+        },
+        {
+          "sentence": "Ho trovato l’orologio vicino alla porta.",
+          "meaning": "وجدت الساعة اليدوية بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12481
+        },
+        {
+          "sentence": "Ho trovato la lampada vicino alla porta.",
+          "meaning": "وجدت المصباح بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12482
+        },
+        {
+          "sentence": "Ho trovato il giocattolo vicino alla porta.",
+          "meaning": "وجدت اللعبة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12483
+        },
+        {
+          "sentence": "Ho trovato la palla vicino alla porta.",
+          "meaning": "وجدت الكرة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12484
+        },
+        {
+          "sentence": "Ho trovato il giornale vicino alla porta.",
+          "meaning": "وجدت الجريدة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12485
+        },
+        {
+          "sentence": "Ho trovato la lettera vicino alla porta.",
+          "meaning": "وجدت الرسالة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12486
+        },
+        {
+          "sentence": "Uso il libro ogni giorno.",
+          "meaning": "أستخدم الكتاب كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12487
+        },
+        {
+          "sentence": "Uso la borsa ogni giorno.",
+          "meaning": "أستخدم الحقيبة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12488
+        },
+        {
+          "sentence": "Uso il telefono ogni giorno.",
+          "meaning": "أستخدم الهاتف كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12489
+        },
+        {
+          "sentence": "Uso il biglietto ogni giorno.",
+          "meaning": "أستخدم التذكرة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12490
+        },
+        {
+          "sentence": "Uso la chiave ogni giorno.",
+          "meaning": "أستخدم المفتاح كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12491
+        },
+        {
+          "sentence": "Uso la tazza ogni giorno.",
+          "meaning": "أستخدم الكوب كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12492
+        },
+        {
+          "sentence": "Uso la bottiglia ogni giorno.",
+          "meaning": "أستخدم الزجاجة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12493
+        },
+        {
+          "sentence": "Uso la sedia ogni giorno.",
+          "meaning": "أستخدم الكرسي كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12494
+        },
+        {
+          "sentence": "Uso il tavolo ogni giorno.",
+          "meaning": "أستخدم الطاولة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12495
+        },
+        {
+          "sentence": "Uso il computer ogni giorno.",
+          "meaning": "أستخدم الحاسوب كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12496
+        },
+        {
+          "sentence": "Uso il quaderno ogni giorno.",
+          "meaning": "أستخدم الكراسة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12497
+        },
+        {
+          "sentence": "Uso la matita ogni giorno.",
+          "meaning": "أستخدم قلم الرصاص كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12498
+        },
+        {
+          "sentence": "Uso la mappa ogni giorno.",
+          "meaning": "أستخدم الخريطة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12499
+        },
+        {
+          "sentence": "Uso la macchina fotografica ogni giorno.",
+          "meaning": "أستخدم الكاميرا كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12500
+        },
+        {
+          "sentence": "Uso l’ombrello ogni giorno.",
+          "meaning": "أستخدم المظلة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12501
+        },
+        {
+          "sentence": "Uso la giacca ogni giorno.",
+          "meaning": "أستخدم السترة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12502
+        },
+        {
+          "sentence": "Uso la bicicletta ogni giorno.",
+          "meaning": "أستخدم الدراجة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12503
+        },
+        {
+          "sentence": "Uso l’auto ogni giorno.",
+          "meaning": "أستخدم السيارة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12504
+        },
+        {
+          "sentence": "Uso la valigia ogni giorno.",
+          "meaning": "أستخدم حقيبة السفر كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12505
+        },
+        {
+          "sentence": "Uso il passaporto ogni giorno.",
+          "meaning": "أستخدم جواز السفر كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12506
+        },
+        {
+          "sentence": "Uso il dizionario ogni giorno.",
+          "meaning": "أستخدم القاموس كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12507
+        },
+        {
+          "sentence": "Uso l’orologio ogni giorno.",
+          "meaning": "أستخدم الساعة اليدوية كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12508
+        },
+        {
+          "sentence": "Uso la lampada ogni giorno.",
+          "meaning": "أستخدم المصباح كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12509
+        },
+        {
+          "sentence": "Uso il giocattolo ogni giorno.",
+          "meaning": "أستخدم اللعبة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12510
+        },
+        {
+          "sentence": "Uso la palla ogni giorno.",
+          "meaning": "أستخدم الكرة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12511
+        },
+        {
+          "sentence": "Uso il giornale ogni giorno.",
+          "meaning": "أستخدم الجريدة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12512
+        },
+        {
+          "sentence": "Uso la lettera ogni giorno.",
+          "meaning": "أستخدم الرسالة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12513
+        },
+        {
+          "sentence": "Ho lasciato il libro a casa.",
+          "meaning": "تركت الكتاب في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12514
+        },
+        {
+          "sentence": "Ho lasciato la borsa a casa.",
+          "meaning": "تركت الحقيبة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12515
+        },
+        {
+          "sentence": "Ho lasciato il telefono a casa.",
+          "meaning": "تركت الهاتف في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12516
+        },
+        {
+          "sentence": "Ho lasciato il biglietto a casa.",
+          "meaning": "تركت التذكرة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12517
+        },
+        {
+          "sentence": "Ho lasciato la chiave a casa.",
+          "meaning": "تركت المفتاح في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12518
+        },
+        {
+          "sentence": "Ho lasciato la tazza a casa.",
+          "meaning": "تركت الكوب في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12519
+        },
+        {
+          "sentence": "Ho lasciato la bottiglia a casa.",
+          "meaning": "تركت الزجاجة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12520
+        },
+        {
+          "sentence": "Ho lasciato la sedia a casa.",
+          "meaning": "تركت الكرسي في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12521
+        },
+        {
+          "sentence": "Ho lasciato il tavolo a casa.",
+          "meaning": "تركت الطاولة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12522
+        },
+        {
+          "sentence": "Ho lasciato il computer a casa.",
+          "meaning": "تركت الحاسوب في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12523
+        },
+        {
+          "sentence": "Ho lasciato il quaderno a casa.",
+          "meaning": "تركت الكراسة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12524
+        },
+        {
+          "sentence": "Ho lasciato la matita a casa.",
+          "meaning": "تركت قلم الرصاص في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12525
+        },
+        {
+          "sentence": "Ho lasciato la mappa a casa.",
+          "meaning": "تركت الخريطة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12526
+        },
+        {
+          "sentence": "Ho lasciato la macchina fotografica a casa.",
+          "meaning": "تركت الكاميرا في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12527
+        },
+        {
+          "sentence": "Ho lasciato l’ombrello a casa.",
+          "meaning": "تركت المظلة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12528
+        },
+        {
+          "sentence": "Ho lasciato la giacca a casa.",
+          "meaning": "تركت السترة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12529
+        },
+        {
+          "sentence": "Ho lasciato la bicicletta a casa.",
+          "meaning": "تركت الدراجة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12530
+        },
+        {
+          "sentence": "Ho lasciato l’auto a casa.",
+          "meaning": "تركت السيارة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12531
+        },
+        {
+          "sentence": "Ho lasciato la valigia a casa.",
+          "meaning": "تركت حقيبة السفر في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12532
+        },
+        {
+          "sentence": "Ho lasciato il passaporto a casa.",
+          "meaning": "تركت جواز السفر في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12533
+        },
+        {
+          "sentence": "Ho lasciato il dizionario a casa.",
+          "meaning": "تركت القاموس في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12534
+        },
+        {
+          "sentence": "Ho lasciato l’orologio a casa.",
+          "meaning": "تركت الساعة اليدوية في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12535
+        },
+        {
+          "sentence": "Ho lasciato la lampada a casa.",
+          "meaning": "تركت المصباح في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12536
+        },
+        {
+          "sentence": "Ho lasciato il giocattolo a casa.",
+          "meaning": "تركت اللعبة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12537
+        },
+        {
+          "sentence": "Ho lasciato la palla a casa.",
+          "meaning": "تركت الكرة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12538
+        },
+        {
+          "sentence": "Ho lasciato il giornale a casa.",
+          "meaning": "تركت الجريدة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12539
+        },
+        {
+          "sentence": "Ho lasciato la lettera a casa.",
+          "meaning": "تركت الرسالة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12540
+        },
+        {
+          "sentence": "Stanno usando il libro adesso.",
+          "meaning": "هم يستخدمون الكتاب الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12541
+        },
+        {
+          "sentence": "Stanno usando la borsa adesso.",
+          "meaning": "هم يستخدمون الحقيبة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12542
+        },
+        {
+          "sentence": "Stanno usando il telefono adesso.",
+          "meaning": "هم يستخدمون الهاتف الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12543
+        },
+        {
+          "sentence": "Stanno usando il biglietto adesso.",
+          "meaning": "هم يستخدمون التذكرة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12544
+        },
+        {
+          "sentence": "Stanno usando la chiave adesso.",
+          "meaning": "هم يستخدمون المفتاح الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12545
+        },
+        {
+          "sentence": "Stanno usando la tazza adesso.",
+          "meaning": "هم يستخدمون الكوب الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12546
+        },
+        {
+          "sentence": "Stanno usando la bottiglia adesso.",
+          "meaning": "هم يستخدمون الزجاجة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12547
+        },
+        {
+          "sentence": "Stanno usando la sedia adesso.",
+          "meaning": "هم يستخدمون الكرسي الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12548
+        },
+        {
+          "sentence": "Stanno usando il tavolo adesso.",
+          "meaning": "هم يستخدمون الطاولة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12549
+        },
+        {
+          "sentence": "Stanno usando il computer adesso.",
+          "meaning": "هم يستخدمون الحاسوب الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12550
+        },
+        {
+          "sentence": "Stanno usando il quaderno adesso.",
+          "meaning": "هم يستخدمون الكراسة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12551
+        },
+        {
+          "sentence": "Stanno usando la matita adesso.",
+          "meaning": "هم يستخدمون قلم الرصاص الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12552
+        },
+        {
+          "sentence": "Stanno usando la mappa adesso.",
+          "meaning": "هم يستخدمون الخريطة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12553
+        },
+        {
+          "sentence": "Stanno usando la macchina fotografica adesso.",
+          "meaning": "هم يستخدمون الكاميرا الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12554
+        },
+        {
+          "sentence": "Stanno usando l’ombrello adesso.",
+          "meaning": "هم يستخدمون المظلة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12555
+        },
+        {
+          "sentence": "Stanno usando la giacca adesso.",
+          "meaning": "هم يستخدمون السترة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12556
+        },
+        {
+          "sentence": "Stanno usando la bicicletta adesso.",
+          "meaning": "هم يستخدمون الدراجة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12557
+        },
+        {
+          "sentence": "Stanno usando l’auto adesso.",
+          "meaning": "هم يستخدمون السيارة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12558
+        },
+        {
+          "sentence": "Stanno usando la valigia adesso.",
+          "meaning": "هم يستخدمون حقيبة السفر الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12559
+        },
+        {
+          "sentence": "Stanno usando il passaporto adesso.",
+          "meaning": "هم يستخدمون جواز السفر الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12560
+        },
+        {
+          "sentence": "Stanno usando il dizionario adesso.",
+          "meaning": "هم يستخدمون القاموس الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12561
+        },
+        {
+          "sentence": "Stanno usando l’orologio adesso.",
+          "meaning": "هم يستخدمون الساعة اليدوية الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12562
+        },
+        {
+          "sentence": "Stanno usando la lampada adesso.",
+          "meaning": "هم يستخدمون المصباح الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12563
+        },
+        {
+          "sentence": "Stanno usando il giocattolo adesso.",
+          "meaning": "هم يستخدمون اللعبة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12564
+        },
+        {
+          "sentence": "Stanno usando la palla adesso.",
+          "meaning": "هم يستخدمون الكرة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12565
+        },
+        {
+          "sentence": "Stanno usando il giornale adesso.",
+          "meaning": "هم يستخدمون الجريدة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12566
+        },
+        {
+          "sentence": "Stanno usando la lettera adesso.",
+          "meaning": "هم يستخدمون الرسالة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12567
+        },
+        {
+          "sentence": "Posso prendere in prestito il libro?",
+          "meaning": "هل يمكنني استعارة الكتاب؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12568
+        },
+        {
+          "sentence": "Posso prendere in prestito la borsa?",
+          "meaning": "هل يمكنني استعارة الحقيبة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12569
+        },
+        {
+          "sentence": "Posso prendere in prestito il telefono?",
+          "meaning": "هل يمكنني استعارة الهاتف؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12570
+        },
+        {
+          "sentence": "Posso prendere in prestito il biglietto?",
+          "meaning": "هل يمكنني استعارة التذكرة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12571
+        },
+        {
+          "sentence": "Posso prendere in prestito la chiave?",
+          "meaning": "هل يمكنني استعارة المفتاح؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12572
+        },
+        {
+          "sentence": "Posso prendere in prestito la tazza?",
+          "meaning": "هل يمكنني استعارة الكوب؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12573
+        },
+        {
+          "sentence": "Posso prendere in prestito la bottiglia?",
+          "meaning": "هل يمكنني استعارة الزجاجة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12574
+        },
+        {
+          "sentence": "Posso prendere in prestito la sedia?",
+          "meaning": "هل يمكنني استعارة الكرسي؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12575
+        },
+        {
+          "sentence": "Posso prendere in prestito il tavolo?",
+          "meaning": "هل يمكنني استعارة الطاولة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12576
+        },
+        {
+          "sentence": "Posso prendere in prestito il computer?",
+          "meaning": "هل يمكنني استعارة الحاسوب؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12577
+        },
+        {
+          "sentence": "Posso prendere in prestito il quaderno?",
+          "meaning": "هل يمكنني استعارة الكراسة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12578
+        },
+        {
+          "sentence": "Posso prendere in prestito la matita?",
+          "meaning": "هل يمكنني استعارة قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12579
+        },
+        {
+          "sentence": "Posso prendere in prestito la mappa?",
+          "meaning": "هل يمكنني استعارة الخريطة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12580
+        },
+        {
+          "sentence": "Posso prendere in prestito la macchina fotografica?",
+          "meaning": "هل يمكنني استعارة الكاميرا؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12581
+        },
+        {
+          "sentence": "Posso prendere in prestito l’ombrello?",
+          "meaning": "هل يمكنني استعارة المظلة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12582
+        },
+        {
+          "sentence": "Posso prendere in prestito la giacca?",
+          "meaning": "هل يمكنني استعارة السترة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12583
+        },
+        {
+          "sentence": "Posso prendere in prestito la bicicletta?",
+          "meaning": "هل يمكنني استعارة الدراجة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12584
+        },
+        {
+          "sentence": "Posso prendere in prestito l’auto?",
+          "meaning": "هل يمكنني استعارة السيارة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12585
+        },
+        {
+          "sentence": "Posso prendere in prestito la valigia?",
+          "meaning": "هل يمكنني استعارة حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12586
+        },
+        {
+          "sentence": "Posso prendere in prestito il passaporto?",
+          "meaning": "هل يمكنني استعارة جواز السفر؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12587
+        },
+        {
+          "sentence": "Posso prendere in prestito il dizionario?",
+          "meaning": "هل يمكنني استعارة القاموس؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12588
+        },
+        {
+          "sentence": "Posso prendere in prestito l’orologio?",
+          "meaning": "هل يمكنني استعارة الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12589
+        },
+        {
+          "sentence": "Posso prendere in prestito la lampada?",
+          "meaning": "هل يمكنني استعارة المصباح؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12590
+        },
+        {
+          "sentence": "Posso prendere in prestito il giocattolo?",
+          "meaning": "هل يمكنني استعارة اللعبة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12591
+        },
+        {
+          "sentence": "Posso prendere in prestito la palla?",
+          "meaning": "هل يمكنني استعارة الكرة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12592
+        },
+        {
+          "sentence": "Posso prendere in prestito il giornale?",
+          "meaning": "هل يمكنني استعارة الجريدة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12593
+        },
+        {
+          "sentence": "Posso prendere in prestito la lettera?",
+          "meaning": "هل يمكنني استعارة الرسالة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12594
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_05",
+      "title": "المراجعة والتصرفات اليومية",
+      "emoji": "📘",
+      "sentences": [
+        {
+          "sentence": "Per favore, pulisci il libro.",
+          "meaning": "من فضلك نظّف الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12595
+        },
+        {
+          "sentence": "Per favore, pulisci la borsa.",
+          "meaning": "من فضلك نظّف الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12596
+        },
+        {
+          "sentence": "Per favore, pulisci il telefono.",
+          "meaning": "من فضلك نظّف الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12597
+        },
+        {
+          "sentence": "Per favore, pulisci il biglietto.",
+          "meaning": "من فضلك نظّف التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12598
+        },
+        {
+          "sentence": "Per favore, pulisci la chiave.",
+          "meaning": "من فضلك نظّف المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12599
+        },
+        {
+          "sentence": "Per favore, pulisci la tazza.",
+          "meaning": "من فضلك نظّف الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12600
+        },
+        {
+          "sentence": "Per favore, pulisci la bottiglia.",
+          "meaning": "من فضلك نظّف الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12601
+        },
+        {
+          "sentence": "Per favore, pulisci la sedia.",
+          "meaning": "من فضلك نظّف الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12602
+        },
+        {
+          "sentence": "Per favore, pulisci il tavolo.",
+          "meaning": "من فضلك نظّف الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12603
+        },
+        {
+          "sentence": "Per favore, pulisci il computer.",
+          "meaning": "من فضلك نظّف الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12604
+        },
+        {
+          "sentence": "Per favore, pulisci il quaderno.",
+          "meaning": "من فضلك نظّف الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12605
+        },
+        {
+          "sentence": "Per favore, pulisci la matita.",
+          "meaning": "من فضلك نظّف قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12606
+        },
+        {
+          "sentence": "Per favore, pulisci la mappa.",
+          "meaning": "من فضلك نظّف الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12607
+        },
+        {
+          "sentence": "Per favore, pulisci la macchina fotografica.",
+          "meaning": "من فضلك نظّف الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12608
+        },
+        {
+          "sentence": "Per favore, pulisci l’ombrello.",
+          "meaning": "من فضلك نظّف المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12609
+        },
+        {
+          "sentence": "Per favore, pulisci la giacca.",
+          "meaning": "من فضلك نظّف السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12610
+        },
+        {
+          "sentence": "Per favore, pulisci la bicicletta.",
+          "meaning": "من فضلك نظّف الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12611
+        },
+        {
+          "sentence": "Per favore, pulisci l’auto.",
+          "meaning": "من فضلك نظّف السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12612
+        },
+        {
+          "sentence": "Per favore, pulisci la valigia.",
+          "meaning": "من فضلك نظّف حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12613
+        },
+        {
+          "sentence": "Per favore, pulisci il passaporto.",
+          "meaning": "من فضلك نظّف جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12614
+        },
+        {
+          "sentence": "Per favore, pulisci il dizionario.",
+          "meaning": "من فضلك نظّف القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12615
+        },
+        {
+          "sentence": "Per favore, pulisci l’orologio.",
+          "meaning": "من فضلك نظّف الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12616
+        },
+        {
+          "sentence": "Per favore, pulisci la lampada.",
+          "meaning": "من فضلك نظّف المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12617
+        },
+        {
+          "sentence": "Per favore, pulisci il giocattolo.",
+          "meaning": "من فضلك نظّف اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12618
+        },
+        {
+          "sentence": "Per favore, pulisci la palla.",
+          "meaning": "من فضلك نظّف الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12619
+        },
+        {
+          "sentence": "Per favore, pulisci il giornale.",
+          "meaning": "من فضلك نظّف الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12620
+        },
+        {
+          "sentence": "Per favore, pulisci la lettera.",
+          "meaning": "من فضلك نظّف الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12621
+        },
+        {
+          "sentence": "Ho scelto il libro per il viaggio.",
+          "meaning": "اخترت الكتاب للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12622
+        },
+        {
+          "sentence": "Ho scelto la borsa per il viaggio.",
+          "meaning": "اخترت الحقيبة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12623
+        },
+        {
+          "sentence": "Ho scelto il telefono per il viaggio.",
+          "meaning": "اخترت الهاتف للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12624
+        },
+        {
+          "sentence": "Ho scelto il biglietto per il viaggio.",
+          "meaning": "اخترت التذكرة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12625
+        },
+        {
+          "sentence": "Ho scelto la chiave per il viaggio.",
+          "meaning": "اخترت المفتاح للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12626
+        },
+        {
+          "sentence": "Ho scelto la tazza per il viaggio.",
+          "meaning": "اخترت الكوب للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12627
+        },
+        {
+          "sentence": "Ho scelto la bottiglia per il viaggio.",
+          "meaning": "اخترت الزجاجة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12628
+        },
+        {
+          "sentence": "Ho scelto la sedia per il viaggio.",
+          "meaning": "اخترت الكرسي للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12629
+        },
+        {
+          "sentence": "Ho scelto il tavolo per il viaggio.",
+          "meaning": "اخترت الطاولة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12630
+        },
+        {
+          "sentence": "Ho scelto il computer per il viaggio.",
+          "meaning": "اخترت الحاسوب للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12631
+        },
+        {
+          "sentence": "Ho scelto il quaderno per il viaggio.",
+          "meaning": "اخترت الكراسة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12632
+        },
+        {
+          "sentence": "Ho scelto la matita per il viaggio.",
+          "meaning": "اخترت قلم الرصاص للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12633
+        },
+        {
+          "sentence": "Ho scelto la mappa per il viaggio.",
+          "meaning": "اخترت الخريطة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12634
+        },
+        {
+          "sentence": "Ho scelto la macchina fotografica per il viaggio.",
+          "meaning": "اخترت الكاميرا للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12635
+        },
+        {
+          "sentence": "Ho scelto l’ombrello per il viaggio.",
+          "meaning": "اخترت المظلة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12636
+        },
+        {
+          "sentence": "Ho scelto la giacca per il viaggio.",
+          "meaning": "اخترت السترة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12637
+        },
+        {
+          "sentence": "Ho scelto la bicicletta per il viaggio.",
+          "meaning": "اخترت الدراجة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12638
+        },
+        {
+          "sentence": "Ho scelto l’auto per il viaggio.",
+          "meaning": "اخترت السيارة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12639
+        },
+        {
+          "sentence": "Ho scelto la valigia per il viaggio.",
+          "meaning": "اخترت حقيبة السفر للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12640
+        },
+        {
+          "sentence": "Ho scelto il passaporto per il viaggio.",
+          "meaning": "اخترت جواز السفر للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12641
+        },
+        {
+          "sentence": "Ho scelto il dizionario per il viaggio.",
+          "meaning": "اخترت القاموس للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12642
+        },
+        {
+          "sentence": "Ho scelto l’orologio per il viaggio.",
+          "meaning": "اخترت الساعة اليدوية للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12643
+        },
+        {
+          "sentence": "Ho scelto la lampada per il viaggio.",
+          "meaning": "اخترت المصباح للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12644
+        },
+        {
+          "sentence": "Ho scelto il giocattolo per il viaggio.",
+          "meaning": "اخترت اللعبة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12645
+        },
+        {
+          "sentence": "Ho scelto la palla per il viaggio.",
+          "meaning": "اخترت الكرة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12646
+        },
+        {
+          "sentence": "Ho scelto il giornale per il viaggio.",
+          "meaning": "اخترت الجريدة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12647
+        },
+        {
+          "sentence": "Ho scelto la lettera per il viaggio.",
+          "meaning": "اخترت الرسالة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12648
+        },
+        {
+          "sentence": "il libro è molto utile.",
+          "meaning": "الكتاب مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12649
+        },
+        {
+          "sentence": "la borsa è molto utile.",
+          "meaning": "الحقيبة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12650
+        },
+        {
+          "sentence": "il telefono è molto utile.",
+          "meaning": "الهاتف مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12651
+        },
+        {
+          "sentence": "il biglietto è molto utile.",
+          "meaning": "التذكرة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12652
+        },
+        {
+          "sentence": "la chiave è molto utile.",
+          "meaning": "المفتاح مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12653
+        },
+        {
+          "sentence": "la tazza è molto utile.",
+          "meaning": "الكوب مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12654
+        },
+        {
+          "sentence": "la bottiglia è molto utile.",
+          "meaning": "الزجاجة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12655
+        },
+        {
+          "sentence": "la sedia è molto utile.",
+          "meaning": "الكرسي مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12656
+        },
+        {
+          "sentence": "il tavolo è molto utile.",
+          "meaning": "الطاولة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12657
+        },
+        {
+          "sentence": "il computer è molto utile.",
+          "meaning": "الحاسوب مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12658
+        },
+        {
+          "sentence": "il quaderno è molto utile.",
+          "meaning": "الكراسة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12659
+        },
+        {
+          "sentence": "la matita è molto utile.",
+          "meaning": "قلم الرصاص مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12660
+        },
+        {
+          "sentence": "la mappa è molto utile.",
+          "meaning": "الخريطة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12661
+        },
+        {
+          "sentence": "la macchina fotografica è molto utile.",
+          "meaning": "الكاميرا مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12662
+        },
+        {
+          "sentence": "l’ombrello è molto utile.",
+          "meaning": "المظلة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12663
+        },
+        {
+          "sentence": "la giacca è molto utile.",
+          "meaning": "السترة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12664
+        },
+        {
+          "sentence": "la bicicletta è molto utile.",
+          "meaning": "الدراجة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12665
+        },
+        {
+          "sentence": "l’auto è molto utile.",
+          "meaning": "السيارة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12666
+        },
+        {
+          "sentence": "la valigia è molto utile.",
+          "meaning": "حقيبة السفر مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12667
+        },
+        {
+          "sentence": "il passaporto è molto utile.",
+          "meaning": "جواز السفر مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12668
+        },
+        {
+          "sentence": "il dizionario è molto utile.",
+          "meaning": "القاموس مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12669
+        },
+        {
+          "sentence": "l’orologio è molto utile.",
+          "meaning": "الساعة اليدوية مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12670
+        },
+        {
+          "sentence": "la lampada è molto utile.",
+          "meaning": "المصباح مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12671
+        },
+        {
+          "sentence": "il giocattolo è molto utile.",
+          "meaning": "اللعبة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12672
+        },
+        {
+          "sentence": "la palla è molto utile.",
+          "meaning": "الكرة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12673
+        },
+        {
+          "sentence": "il giornale è molto utile.",
+          "meaning": "الجريدة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12674
+        },
+        {
+          "sentence": "la lettera è molto utile.",
+          "meaning": "الرسالة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12675
+        },
+        {
+          "sentence": "Porterò il libro con me.",
+          "meaning": "سأحضر الكتاب معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12676
+        },
+        {
+          "sentence": "Porterò la borsa con me.",
+          "meaning": "سأحضر الحقيبة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12677
+        },
+        {
+          "sentence": "Porterò il telefono con me.",
+          "meaning": "سأحضر الهاتف معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12678
+        },
+        {
+          "sentence": "Porterò il biglietto con me.",
+          "meaning": "سأحضر التذكرة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12679
+        },
+        {
+          "sentence": "Porterò la chiave con me.",
+          "meaning": "سأحضر المفتاح معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12680
+        },
+        {
+          "sentence": "Porterò la tazza con me.",
+          "meaning": "سأحضر الكوب معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12681
+        },
+        {
+          "sentence": "Porterò la bottiglia con me.",
+          "meaning": "سأحضر الزجاجة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12682
+        },
+        {
+          "sentence": "Porterò la sedia con me.",
+          "meaning": "سأحضر الكرسي معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12683
+        },
+        {
+          "sentence": "Porterò il tavolo con me.",
+          "meaning": "سأحضر الطاولة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12684
+        },
+        {
+          "sentence": "Porterò il computer con me.",
+          "meaning": "سأحضر الحاسوب معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12685
+        },
+        {
+          "sentence": "Porterò il quaderno con me.",
+          "meaning": "سأحضر الكراسة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12686
+        },
+        {
+          "sentence": "Porterò la matita con me.",
+          "meaning": "سأحضر قلم الرصاص معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12687
+        },
+        {
+          "sentence": "Porterò la mappa con me.",
+          "meaning": "سأحضر الخريطة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12688
+        },
+        {
+          "sentence": "Porterò la macchina fotografica con me.",
+          "meaning": "سأحضر الكاميرا معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12689
+        },
+        {
+          "sentence": "Porterò l’ombrello con me.",
+          "meaning": "سأحضر المظلة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12690
+        },
+        {
+          "sentence": "Porterò la giacca con me.",
+          "meaning": "سأحضر السترة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12691
+        },
+        {
+          "sentence": "Porterò la bicicletta con me.",
+          "meaning": "سأحضر الدراجة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12692
+        },
+        {
+          "sentence": "Porterò l’auto con me.",
+          "meaning": "سأحضر السيارة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12693
+        },
+        {
+          "sentence": "Porterò la valigia con me.",
+          "meaning": "سأحضر حقيبة السفر معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12694
+        },
+        {
+          "sentence": "Porterò il passaporto con me.",
+          "meaning": "سأحضر جواز السفر معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12695
+        },
+        {
+          "sentence": "Porterò il dizionario con me.",
+          "meaning": "سأحضر القاموس معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12696
+        },
+        {
+          "sentence": "Porterò l’orologio con me.",
+          "meaning": "سأحضر الساعة اليدوية معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12697
+        },
+        {
+          "sentence": "Porterò la lampada con me.",
+          "meaning": "سأحضر المصباح معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12698
+        },
+        {
+          "sentence": "Porterò il giocattolo con me.",
+          "meaning": "سأحضر اللعبة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12699
+        },
+        {
+          "sentence": "Porterò la palla con me.",
+          "meaning": "سأحضر الكرة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12700
+        },
+        {
+          "sentence": "Porterò il giornale con me.",
+          "meaning": "سأحضر الجريدة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12701
+        },
+        {
+          "sentence": "Porterò la lettera con me.",
+          "meaning": "سأحضر الرسالة معي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12702
+        },
+        {
+          "sentence": "Dove posso comprare il libro?",
+          "meaning": "أين يمكنني شراء الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12703
+        },
+        {
+          "sentence": "Dove posso comprare la borsa?",
+          "meaning": "أين يمكنني شراء الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12704
+        },
+        {
+          "sentence": "Dove posso comprare il telefono?",
+          "meaning": "أين يمكنني شراء الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12705
+        },
+        {
+          "sentence": "Dove posso comprare il biglietto?",
+          "meaning": "أين يمكنني شراء التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12706
+        },
+        {
+          "sentence": "Dove posso comprare la chiave?",
+          "meaning": "أين يمكنني شراء المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12707
+        },
+        {
+          "sentence": "Dove posso comprare la tazza?",
+          "meaning": "أين يمكنني شراء الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12708
+        },
+        {
+          "sentence": "Dove posso comprare la bottiglia?",
+          "meaning": "أين يمكنني شراء الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12709
+        },
+        {
+          "sentence": "Dove posso comprare la sedia?",
+          "meaning": "أين يمكنني شراء الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12710
+        },
+        {
+          "sentence": "Dove posso comprare il tavolo?",
+          "meaning": "أين يمكنني شراء الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12711
+        },
+        {
+          "sentence": "Dove posso comprare il computer?",
+          "meaning": "أين يمكنني شراء الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12712
+        },
+        {
+          "sentence": "Dove posso comprare il quaderno?",
+          "meaning": "أين يمكنني شراء الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12713
+        },
+        {
+          "sentence": "Dove posso comprare la matita?",
+          "meaning": "أين يمكنني شراء قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12714
+        },
+        {
+          "sentence": "Dove posso comprare la mappa?",
+          "meaning": "أين يمكنني شراء الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12715
+        },
+        {
+          "sentence": "Dove posso comprare la macchina fotografica?",
+          "meaning": "أين يمكنني شراء الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12716
+        },
+        {
+          "sentence": "Dove posso comprare l’ombrello?",
+          "meaning": "أين يمكنني شراء المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12717
+        },
+        {
+          "sentence": "Dove posso comprare la giacca?",
+          "meaning": "أين يمكنني شراء السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12718
+        },
+        {
+          "sentence": "Dove posso comprare la bicicletta?",
+          "meaning": "أين يمكنني شراء الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12719
+        },
+        {
+          "sentence": "Dove posso comprare l’auto?",
+          "meaning": "أين يمكنني شراء السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12720
+        },
+        {
+          "sentence": "Dove posso comprare la valigia?",
+          "meaning": "أين يمكنني شراء حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12721
+        },
+        {
+          "sentence": "Dove posso comprare il passaporto?",
+          "meaning": "أين يمكنني شراء جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12722
+        },
+        {
+          "sentence": "Dove posso comprare il dizionario?",
+          "meaning": "أين يمكنني شراء القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12723
+        },
+        {
+          "sentence": "Dove posso comprare l’orologio?",
+          "meaning": "أين يمكنني شراء الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12724
+        },
+        {
+          "sentence": "Dove posso comprare la lampada?",
+          "meaning": "أين يمكنني شراء المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12725
+        },
+        {
+          "sentence": "Dove posso comprare il giocattolo?",
+          "meaning": "أين يمكنني شراء اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12726
+        },
+        {
+          "sentence": "Dove posso comprare la palla?",
+          "meaning": "أين يمكنني شراء الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12727
+        },
+        {
+          "sentence": "Dove posso comprare il giornale?",
+          "meaning": "أين يمكنني شراء الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12728
+        },
+        {
+          "sentence": "Dove posso comprare la lettera?",
+          "meaning": "أين يمكنني شراء الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12729
+        }
+      ]
+    },
+    {
+      "id": "practice_extra",
+      "title": "عبارات مهمة إضافية",
+      "emoji": "⭐",
+      "sentences": [
+        {
+          "sentence": "Sto imparando una nuova lingua.",
+          "meaning": "أنا أتعلم لغة جديدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12730
+        },
+        {
+          "sentence": "La pratica porta al progresso.",
+          "meaning": "الممارسة تقود إلى التقدم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12731
+        },
+        {
+          "sentence": "Parla lentamente, per favore.",
+          "meaning": "تحدث ببطء من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12732
+        },
+        {
+          "sentence": "Puoi ripetere, per favore?",
+          "meaning": "هل يمكنك تكرار ذلك؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12733
+        },
+        {
+          "sentence": "Capisco la domanda.",
+          "meaning": "أنا أفهم السؤال.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12734
+        },
+        {
+          "sentence": "Ho bisogno di più tempo.",
+          "meaning": "أحتاج إلى مزيد من الوقت.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12735
+        },
+        {
+          "sentence": "Cominciamo la lezione.",
+          "meaning": "لنبدأ الدرس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12736
+        },
+        {
+          "sentence": "Ho fatto un piccolo errore.",
+          "meaning": "ارتكبت خطأً بسيطًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12737
+        },
+        {
+          "sentence": "Ci proverò di nuovo.",
+          "meaning": "سأحاول مرة أخرى.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12738
+        }
+      ]
+    }
+  ]
+}

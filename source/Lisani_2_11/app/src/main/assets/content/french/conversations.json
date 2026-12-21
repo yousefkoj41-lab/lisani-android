@@ -1,0 +1,51 @@
+{
+  "language": "fr",
+  "dialogs": [
+    {
+      "id": "1",
+      "title": "Au café",
+      "meaning": "في المقهى",
+      "lines": [
+        {
+          "speaker": "Client",
+          "text": "Bonjour. Je voudrais un café."
+        },
+        {
+          "speaker": "Serveur",
+          "text": "Bien sûr. Autre chose ?"
+        },
+        {
+          "speaker": "Client",
+          "text": "Un verre d’eau, s’il vous plaît."
+        },
+        {
+          "speaker": "Serveur",
+          "text": "Voilà."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Rencontrer un ami",
+      "meaning": "لقاء صديق",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Salut ! Comment ça va ?"
+        },
+        {
+          "speaker": "B",
+          "text": "Très bien, merci. Et toi ?"
+        },
+        {
+          "speaker": "A",
+          "text": "Ça va bien. Je suis content de te voir."
+        },
+        {
+          "speaker": "B",
+          "text": "Moi aussi."
+        }
+      ]
+    }
+  ]
+}

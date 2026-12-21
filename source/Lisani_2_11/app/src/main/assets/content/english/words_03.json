@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "مكتبة الكلمات الإنجليزية - الدفعة الثالثة",
+  "batch": 3,
+  "word_count": 200,
+  "categories": [
+    {
+      "id": "agriculture_farming",
+      "title": "الزراعة وتربية الحيوانات",
+      "emoji": "🚜",
+      "words": [
+        {
+          "word": "Plough",
+          "meaning": "محراث",
+          "pronunciation": "بلاو"
+        },
+        {
+          "word": "Tractor",
+          "meaning": "جرار زراعي",
+          "pronunciation": "تراكتور"
+        },
+        {
+          "word": "Harvest",
+          "meaning": "حصاد",
+          "pronunciation": "هارفست"
+        },
+        {
+          "word": "Sowing",
+          "meaning": "بذر",
+          "pronunciation": "سوينج"
+        },
+        {
+          "word": "Seedling",
+          "meaning": "شتلة",
+          "pronunciation": "سيدلينج"
+        },
+        {
+          "word": "Irrigation",
+          "meaning": "ريّ",
+          "pronunciation": "إريجيشن"
+        },
+        {
+          "word": "Fertilizer",
+          "meaning": "سماد",
+          "pronunciation": "فيرتلايزر"
+        },
+        {
+          "word": "Pesticide",
+          "meaning": "مبيد حشري",
+          "pronunciation": "بيستسايد"
+        },
+        {
+          "word": "Greenhouse",
+          "meaning": "صوبة زراعية",
+          "pronunciation": "جرين هاوس"
+        },
+        {
+          "word": "Orchard",
+          "meaning": "بستان أشجار الفاكهة",
+          "pronunciation": "أورتشرد"
+        },
+        {
+          "word": "Vineyard",
+          "meaning": "كرم عنب",
+          "pronunciation": "فاينيارد"
+        },
+        {
+          "word": "Barn",
+          "meaning": "حظيرة أو مخزن زراعي",
+          "pronunciation": "بارن"
+        },
+        {
+          "word": "Stable",
+          "meaning": "إسطبل",
+          "pronunciation": "ستَيبل"
+        },
+        {
+          "word": "Livestock",
+          "meaning": "ماشية",
+          "pronunciation": "لايف ستوك"
+        },
+        {
+          "word": "Poultry",
+          "meaning": "دواجن",
+          "pronunciation": "بولتري"
+        },
+        {
+          "word": "Cattle",
+          "meaning": "أبقار",
+          "pronunciation": "كاتل"
+        },
+        {
+          "word": "Flock",
+          "meaning": "قطيع من الطيور أو الأغنام",
+          "pronunciation": "فلوك"
+        },
+        {
+          "word": "Herd",
+          "meaning": "قطيع من الماشية",
+          "pronunciation": "هيرد"
+        },
+        {
+          "word": "Grain",
+          "meaning": "حبوب",
+          "pronunciation": "جرين"
+        },
+        {
+          "word": "Wheat",
+          "meaning": "قمح",
+          "pronunciation": "ويت"
+        }
+      ]
+    },
+    {
+      "id": "gardening_plants",
+      "title": "البستنة والنباتات",
+      "emoji": "🪴",
+      "words": [
+        {
+          "word": "Soil",
+          "meaning": "تربة",
+          "pronunciation": "سويل"
+        },
+        {
+          "word": "Compost",
+          "meaning": "سماد عضوي",
+          "pronunciation": "كومبوست"
+        },
+        {
+          "word": "Flowerpot",
+          "meaning": "أصيص زهور",
+          "pronunciation": "فلاور بوت"
+        },
+        {
+          "word": "Shovel",
+          "meaning": "مجرفة",
+          "pronunciation": "شَفِل"
+        },
+        {
+          "word": "Rake",
+          "meaning": "مشط الحديقة",
+          "pronunciation": "ريك"
+        },
+        {
+          "word": "Hoe",
+          "meaning": "معزقة",
+          "pronunciation": "هو"
+        },
+        {
+          "word": "Pruning shears",
+          "meaning": "مقص تقليم",
+          "pronunciation": "برونينج شيرز"
+        },
+        {
+          "word": "Watering can",
+          "meaning": "إبريق ريّ",
+          "pronunciation": "ووترينج كان"
+        },
+        {
+          "word": "Lawn",
+          "meaning": "مسطح عشبي",
+          "pronunciation": "لون"
+        },
+        {
+          "word": "Hedge",
+          "meaning": "سياج نباتي",
+          "pronunciation": "هِدج"
+        },
+        {
+          "word": "Weed",
+          "meaning": "عشب ضار",
+          "pronunciation": "ويد"
+        },
+        {
+          "word": "Root",
+          "meaning": "جذر",
+          "pronunciation": "روت"
+        },
+        {
+          "word": "Stem",
+          "meaning": "ساق النبات",
+          "pronunciation": "ستِم"
+        },
+        {
+          "word": "Leaf",
+          "meaning": "ورقة نبات",
+          "pronunciation": "ليف"
+        },
+        {
+          "word": "Branch",
+          "meaning": "غصن",
+          "pronunciation": "برانش"
+        },
+        {
+          "word": "Bark",
+          "meaning": "لحاء الشجرة",
+          "pronunciation": "بارك"
+        },
+        {
+          "word": "Petal",
+          "meaning": "بتلة زهرة",
+          "pronunciation": "بيتل"
+        },
+        {
+          "word": "Thorn",
+          "meaning": "شوكة",
+          "pronunciation": "ثورن"
+        },
+        {
+          "word": "Bulb",
+          "meaning": "بصلة نباتية",
+          "pronunciation": "بَلب"
+        },
+        {
+          "word": "Sapling",
+          "meaning": "شجرة صغيرة",
+          "pronunciation": "سابلينج"
+        }
+      ]
+    },
+    {
+      "id": "construction_materials",
+      "title": "البناء ومواد التشييد",
+      "emoji": "🏗️",
+      "words": [
+        {
+          "word": "Brick",
+          "meaning": "طوبة",
+          "pronunciation": "بريك"
+        },
+        {
+          "word": "Cement",
+          "meaning": "أسمنت",
+          "pronunciation": "سِمنت"
+        },
+        {
+          "word": "Concrete",
+          "meaning": "خرسانة",
+          "pronunciation": "كونكريت"
+        },
+        {
+          "word": "Sand",
+          "meaning": "رمل",
+          "pronunciation": "ساند"
+        },
+        {
+          "word": "Gravel",
+          "meaning": "حصى",
+          "pronunciation": "جرافِل"
+        },
+        {
+          "word": "Timber",
+          "meaning": "خشب بناء",
+          "pronunciation": "تِمبر"
+        },
+        {
+          "word": "Lumber",
+          "meaning": "أخشاب منشورة",
+          "pronunciation": "لامبر"
+        },
+        {
+          "word": "Plywood",
+          "meaning": "خشب رقائقي",
+          "pronunciation": "بلاي وود"
+        },
+        {
+          "word": "Tile",
+          "meaning": "بلاطة",
+          "pronunciation": "تايل"
+        },
+        {
+          "word": "Marble",
+          "meaning": "رخام",
+          "pronunciation": "ماربل"
+        },
+        {
+          "word": "Granite",
+          "meaning": "جرانيت",
+          "pronunciation": "جرانِت"
+        },
+        {
+          "word": "Steel",
+          "meaning": "فولاذ",
+          "pronunciation": "ستيل"
+        },
+        {
+          "word": "Copper",
+          "meaning": "نحاس",
+          "pronunciation": "كوبر"
+        },
+        {
+          "word": "Aluminum",
+          "meaning": "ألومنيوم",
+          "pronunciation": "ألمنيَم"
+        },
+        {
+          "word": "Pipe",
+          "meaning": "أنبوب",
+          "pronunciation": "بايب"
+        },
+        {
+          "word": "Beam",
+          "meaning": "عارضة إنشائية",
+          "pronunciation": "بيم"
+        },
+        {
+          "word": "Column",
+          "meaning": "عمود إنشائي",
+          "pronunciation": "كولَم"
+        },
+        {
+          "word": "Roof",
+          "meaning": "سقف المبنى",
+          "pronunciation": "روف"
+        },
+        {
+          "word": "Ceiling",
+          "meaning": "سقف داخلي",
+          "pronunciation": "سيلينج"
+        },
+        {
+          "word": "Foundation",
+          "meaning": "أساس المبنى",
+          "pronunciation": "فاونديشن"
+        }
+      ]
+    },
+    {
+      "id": "tools_workshop",
+      "title": "الأدوات والورشة",
+      "emoji": "🧰",
+      "words": [
+        {
+          "word": "Hammer",
+          "meaning": "مطرقة",
+          "pronunciation": "هامر"
+        },
+        {
+          "word": "Screwdriver",
+          "meaning": "مفك",
+          "pronunciation": "سكرو درايفر"
+        },
+        {
+          "word": "Wrench",
+          "meaning": "مفتاح ربط",
+          "pronunciation": "رِنش"
+        },
+        {
+          "word": "Pliers",
+          "meaning": "كماشة",
+          "pronunciation": "بلايرز"
+        },
+        {
+          "word": "Drill",
+          "meaning": "مثقاب",
+          "pronunciation": "دريل"
+        },
+        {
+          "word": "Saw",
+          "meaning": "منشار",
+          "pronunciation": "سو"
+        },
+        {
+          "word": "Chisel",
+          "meaning": "إزميل",
+          "pronunciation": "تشِزل"
+        },
+        {
+          "word": "Ladder",
+          "meaning": "سُلّم",
+          "pronunciation": "لادر"
+        },
+        {
+          "word": "Tape measure",
+          "meaning": "شريط قياس",
+          "pronunciation": "تيب ميجر"
+        },
+        {
+          "word": "Level",
+          "meaning": "ميزان تسوية",
+          "pronunciation": "ليڤل"
+        },
+        {
+          "word": "Nail",
+          "meaning": "مسمار",
+          "pronunciation": "نيل"
+        },
+        {
+          "word": "Screw",
+          "meaning": "برغي",
+          "pronunciation": "سكرو"
+        },
+        {
+          "word": "Bolt",
+          "meaning": "مسمار قلاووظ",
+          "pronunciation": "بولت"
+        },
+        {
+          "word": "Nut",
+          "meaning": "صامولة",
+          "pronunciation": "نَت"
+        },
+        {
+          "word": "Hinge",
+          "meaning": "مفصلة",
+          "pronunciation": "هينج"
+        },
+        {
+          "word": "Clamp",
+          "meaning": "مشبك تثبيت",
+          "pronunciation": "كلامب"
+        },
+        {
+          "word": "Toolbox",
+          "meaning": "صندوق أدوات",
+          "pronunciation": "تول بوكس"
+        },
+        {
+          "word": "Workbench",
+          "meaning": "منضدة عمل",
+          "pronunciation": "وورك بنش"
+        },
+        {
+          "word": "Sandpaper",
+          "meaning": "ورق صنفرة",
+          "pronunciation": "ساند بيبر"
+        },
+        {
+          "word": "Glue",
+          "meaning": "غراء",
+          "pronunciation": "جلو"
+        }
+      ]
+    },
+    {
+      "id": "law_civic_life",
+      "title": "القانون والحياة المدنية",
+      "emoji": "⚖️",
+      "words": [
+        {
+          "word": "Law",
+          "meaning": "قانون",
+          "pronunciation": "لو"
+        },
+        {
+          "word": "Court",
+          "meaning": "محكمة",
+          "pronunciation": "كورت"
+        },
+        {
+          "word": "Judge",
+          "meaning": "قاضٍ",
+          "pronunciation": "جَج"
+        },
+        {
+          "word": "Lawyer",
+          "meaning": "محامٍ",
+          "pronunciation": "لوير"
+        },
+        {
+          "word": "Jury",
+          "meaning": "هيئة محلفين",
+          "pronunciation": "جوري"
+        },
+        {
+          "word": "Trial",
+          "meaning": "محاكمة",
+          "pronunciation": "ترايل"
+        },
+        {
+          "word": "Evidence",
+          "meaning": "دليل أو أدلة",
+          "pronunciation": "إڤيدنس"
+        },
+        {
+          "word": "Witness",
+          "meaning": "شاهد",
+          "pronunciation": "وِتنس"
+        },
+        {
+          "word": "Verdict",
+          "meaning": "حكم قضائي",
+          "pronunciation": "ڤيردِكت"
+        },
+        {
+          "word": "Sentence",
+          "meaning": "عقوبة أو حكم",
+          "pronunciation": "سِنتنس"
+        },
+        {
+          "word": "Crime",
+          "meaning": "جريمة",
+          "pronunciation": "كرايم"
+        },
+        {
+          "word": "Theft",
+          "meaning": "سرقة",
+          "pronunciation": "ثِفت"
+        },
+        {
+          "word": "Fraud",
+          "meaning": "احتيال",
+          "pronunciation": "فرود"
+        },
+        {
+          "word": "Fine",
+          "meaning": "غرامة مالية",
+          "pronunciation": "فاين"
+        },
+        {
+          "word": "Prison",
+          "meaning": "سجن",
+          "pronunciation": "بريزن"
+        },
+        {
+          "word": "Citizen",
+          "meaning": "مواطن",
+          "pronunciation": "سِتِزن"
+        },
+        {
+          "word": "Government",
+          "meaning": "حكومة",
+          "pronunciation": "جَڤرنمنت"
+        },
+        {
+          "word": "Election",
+          "meaning": "انتخابات",
+          "pronunciation": "إليكشن"
+        },
+        {
+          "word": "Vote",
+          "meaning": "تصويت أو يصوّت",
+          "pronunciation": "ڤوت"
+        },
+        {
+          "word": "Mayor",
+          "meaning": "عمدة",
+          "pronunciation": "مير"
+        }
+      ]
+    },
+    {
+      "id": "geography_landforms",
+      "title": "الجغرافيا والتضاريس",
+      "emoji": "🌍",
+      "words": [
+        {
+          "word": "Continent",
+          "meaning": "قارة",
+          "pronunciation": "كونتِننت"
+        },
+        {
+          "word": "Island",
+          "meaning": "جزيرة",
+          "pronunciation": "آيلند"
+        },
+        {
+          "word": "Peninsula",
+          "meaning": "شبه جزيرة",
+          "pronunciation": "بِنِنسيولا"
+        },
+        {
+          "word": "Valley",
+          "meaning": "وادٍ",
+          "pronunciation": "ڤالي"
+        },
+        {
+          "word": "Desert",
+          "meaning": "صحراء",
+          "pronunciation": "ديزرت"
+        },
+        {
+          "word": "Canyon",
+          "meaning": "وادٍ عميق",
+          "pronunciation": "كانيَن"
+        },
+        {
+          "word": "Cliff",
+          "meaning": "جرف صخري",
+          "pronunciation": "كليف"
+        },
+        {
+          "word": "Plateau",
+          "meaning": "هضبة",
+          "pronunciation": "بلاتو"
+        },
+        {
+          "word": "Volcano",
+          "meaning": "بركان",
+          "pronunciation": "ڤولكينو"
+        },
+        {
+          "word": "Glacier",
+          "meaning": "نهر جليدي",
+          "pronunciation": "جلاسيَر"
+        },
+        {
+          "word": "Waterfall",
+          "meaning": "شلال",
+          "pronunciation": "ووتر فول"
+        },
+        {
+          "word": "Coastline",
+          "meaning": "خط ساحلي",
+          "pronunciation": "كوست لاين"
+        },
+        {
+          "word": "Shore",
+          "meaning": "شاطئ أو ضفة",
+          "pronunciation": "شور"
+        },
+        {
+          "word": "Bay",
+          "meaning": "خليج صغير",
+          "pronunciation": "باي"
+        },
+        {
+          "word": "Gulf",
+          "meaning": "خليج",
+          "pronunciation": "جَلف"
+        },
+        {
+          "word": "Strait",
+          "meaning": "مضيق بحري",
+          "pronunciation": "ستريت"
+        },
+        {
+          "word": "Ocean",
+          "meaning": "محيط",
+          "pronunciation": "أوشن"
+        },
+        {
+          "word": "Lake",
+          "meaning": "بحيرة",
+          "pronunciation": "ليك"
+        },
+        {
+          "word": "Pond",
+          "meaning": "بركة ماء",
+          "pronunciation": "بوند"
+        },
+        {
+          "word": "Swamp",
+          "meaning": "مستنقع",
+          "pronunciation": "سووامب"
+        }
+      ]
+    },
+    {
+      "id": "sports_competitions",
+      "title": "الرياضات والمنافسات",
+      "emoji": "🏅",
+      "words": [
+        {
+          "word": "Helmet",
+          "meaning": "خوذة",
+          "pronunciation": "هِلمِت"
+        },
+        {
+          "word": "Racket",
+          "meaning": "مضرب",
+          "pronunciation": "راكت"
+        },
+        {
+          "word": "Bat",
+          "meaning": "مضرب رياضي",
+          "pronunciation": "بات"
+        },
+        {
+          "word": "Goalpost",
+          "meaning": "قائم المرمى",
+          "pronunciation": "جول بوست"
+        },
+        {
+          "word": "Net",
+          "meaning": "شبكة",
+          "pronunciation": "نِت"
+        },
+        {
+          "word": "Whistle",
+          "meaning": "صافرة",
+          "pronunciation": "وِسِل"
+        },
+        {
+          "word": "Referee",
+          "meaning": "حكم مباراة",
+          "pronunciation": "رِفَري"
+        },
+        {
+          "word": "Athlete",
+          "meaning": "رياضي",
+          "pronunciation": "أثليت"
+        },
+        {
+          "word": "Tournament",
+          "meaning": "بطولة",
+          "pronunciation": "تورنامنت"
+        },
+        {
+          "word": "Championship",
+          "meaning": "بطولة أو لقب",
+          "pronunciation": "تشامبيَنشِب"
+        },
+        {
+          "word": "Medal",
+          "meaning": "ميدالية",
+          "pronunciation": "مِدَل"
+        },
+        {
+          "word": "Trophy",
+          "meaning": "كأس الجائزة",
+          "pronunciation": "تروفي"
+        },
+        {
+          "word": "Scoreboard",
+          "meaning": "لوحة النتائج",
+          "pronunciation": "سكور بورد"
+        },
+        {
+          "word": "Sprint",
+          "meaning": "عدو سريع",
+          "pronunciation": "سبرينت"
+        },
+        {
+          "word": "Marathon",
+          "meaning": "سباق ماراثون",
+          "pronunciation": "ماراثون"
+        },
+        {
+          "word": "Gymnastics",
+          "meaning": "الجمباز",
+          "pronunciation": "جِمناستِكس"
+        },
+        {
+          "word": "Wrestling",
+          "meaning": "المصارعة",
+          "pronunciation": "رِسلينج"
+        },
+        {
+          "word": "Boxing",
+          "meaning": "الملاكمة",
+          "pronunciation": "بوكسينج"
+        },
+        {
+          "word": "Archery",
+          "meaning": "الرماية بالقوس",
+          "pronunciation": "آرتشَري"
+        },
+        {
+          "word": "Fencing",
+          "meaning": "المبارزة بالسيف",
+          "pronunciation": "فِنسينج"
+        }
+      ]
+    },
+    {
+      "id": "personal_hygiene",
+      "title": "النظافة والعناية الشخصية",
+      "emoji": "🧼",
+      "words": [
+        {
+          "word": "Soap",
+          "meaning": "صابون",
+          "pronunciation": "سوب"
+        },
+        {
+          "word": "Shampoo",
+          "meaning": "شامبو",
+          "pronunciation": "شامبو"
+        },
+        {
+          "word": "Conditioner",
+          "meaning": "بلسم للشعر",
+          "pronunciation": "كونديشنر"
+        },
+        {
+          "word": "Toothpaste",
+          "meaning": "معجون أسنان",
+          "pronunciation": "توث بيست"
+        },
+        {
+          "word": "Toothbrush",
+          "meaning": "فرشاة أسنان",
+          "pronunciation": "توث براش"
+        },
+        {
+          "word": "Floss",
+          "meaning": "خيط تنظيف الأسنان",
+          "pronunciation": "فلوس"
+        },
+        {
+          "word": "Razor",
+          "meaning": "شفرة حلاقة",
+          "pronunciation": "ريزر"
+        },
+        {
+          "word": "Shaving cream",
+          "meaning": "كريم حلاقة",
+          "pronunciation": "شيفينج كريم"
+        },
+        {
+          "word": "Deodorant",
+          "meaning": "مزيل العرق",
+          "pronunciation": "ديودورَنت"
+        },
+        {
+          "word": "Perfume",
+          "meaning": "عطر",
+          "pronunciation": "بيرفيوم"
+        },
+        {
+          "word": "Lotion",
+          "meaning": "لوشن أو مرطب للجسم",
+          "pronunciation": "لوشن"
+        },
+        {
+          "word": "Sunscreen",
+          "meaning": "واقي شمس",
+          "pronunciation": "سان سكرين"
+        },
+        {
+          "word": "Comb",
+          "meaning": "مشط",
+          "pronunciation": "كوم"
+        },
+        {
+          "word": "Hairbrush",
+          "meaning": "فرشاة شعر",
+          "pronunciation": "هير براش"
+        },
+        {
+          "word": "Towel",
+          "meaning": "منشفة",
+          "pronunciation": "تاوِل"
+        },
+        {
+          "word": "Tissue",
+          "meaning": "منديل ورقي",
+          "pronunciation": "تِشو"
+        },
+        {
+          "word": "Cotton swab",
+          "meaning": "عود قطني للأذن",
+          "pronunciation": "كوتن سواب"
+        },
+        {
+          "word": "Nail clipper",
+          "meaning": "قصافة أظافر",
+          "pronunciation": "نيل كليبر"
+        },
+        {
+          "word": "Makeup",
+          "meaning": "مستحضرات تجميل",
+          "pronunciation": "ميك أب"
+        },
+        {
+          "word": "Moisturizer",
+          "meaning": "كريم مرطب",
+          "pronunciation": "مويستشرايزر"
+        }
+      ]
+    },
+    {
+      "id": "household_cleaning",
+      "title": "تنظيف المنزل والأعمال المنزلية",
+      "emoji": "🧹",
+      "words": [
+        {
+          "word": "Laundry",
+          "meaning": "غسيل الملابس",
+          "pronunciation": "لوندري"
+        },
+        {
+          "word": "Detergent",
+          "meaning": "منظف",
+          "pronunciation": "ديترجنت"
+        },
+        {
+          "word": "Fabric softener",
+          "meaning": "منعم الأقمشة",
+          "pronunciation": "فابريك سوفتنر"
+        },
+        {
+          "word": "Bleach",
+          "meaning": "مبيض ملابس",
+          "pronunciation": "بليتش"
+        },
+        {
+          "word": "Dish soap",
+          "meaning": "سائل غسل الأطباق",
+          "pronunciation": "ديش سوب"
+        },
+        {
+          "word": "Sponge",
+          "meaning": "إسفنجة",
+          "pronunciation": "سبونج"
+        },
+        {
+          "word": "Mop",
+          "meaning": "ممسحة أرضيات",
+          "pronunciation": "موب"
+        },
+        {
+          "word": "Broom",
+          "meaning": "مكنسة يدوية",
+          "pronunciation": "بروم"
+        },
+        {
+          "word": "Dustpan",
+          "meaning": "جاروف صغير",
+          "pronunciation": "دَست بان"
+        },
+        {
+          "word": "Vacuum cleaner",
+          "meaning": "مكنسة كهربائية",
+          "pronunciation": "فاكيوم كلينر"
+        },
+        {
+          "word": "Duster",
+          "meaning": "منفضة غبار",
+          "pronunciation": "دَستر"
+        },
+        {
+          "word": "Iron",
+          "meaning": "مكواة",
+          "pronunciation": "آيرن"
+        },
+        {
+          "word": "Ironing board",
+          "meaning": "طاولة كيّ",
+          "pronunciation": "آيرونينج بورد"
+        },
+        {
+          "word": "Dishwasher",
+          "meaning": "غسالة أطباق",
+          "pronunciation": "ديش واشر"
+        },
+        {
+          "word": "Washing machine",
+          "meaning": "غسالة ملابس",
+          "pronunciation": "واشينج ماشين"
+        },
+        {
+          "word": "Dryer",
+          "meaning": "مجفف ملابس",
+          "pronunciation": "دراير"
+        },
+        {
+          "word": "Laundry basket",
+          "meaning": "سلة غسيل",
+          "pronunciation": "لوندري باسكت"
+        },
+        {
+          "word": "Bin liner",
+          "meaning": "كيس سلة مهملات",
+          "pronunciation": "بِن لاينر"
+        },
+        {
+          "word": "Scrub",
+          "meaning": "يفرك للتنظيف",
+          "pronunciation": "سكرَب"
+        },
+        {
+          "word": "Dust",
+          "meaning": "غبار",
+          "pronunciation": "دَست"
+        }
+      ]
+    },
+    {
+      "id": "marine_life_insects",
+      "title": "الكائنات البحرية والحشرات",
+      "emoji": "🪼",
+      "words": [
+        {
+          "word": "Octopus",
+          "meaning": "أخطبوط",
+          "pronunciation": "أوكتوبَس"
+        },
+        {
+          "word": "Squid",
+          "meaning": "حبار",
+          "pronunciation": "سكْوِد"
+        },
+        {
+          "word": "Jellyfish",
+          "meaning": "قنديل البحر",
+          "pronunciation": "جيلي فيش"
+        },
+        {
+          "word": "Starfish",
+          "meaning": "نجم البحر",
+          "pronunciation": "ستار فيش"
+        },
+        {
+          "word": "Seahorse",
+          "meaning": "فرس البحر",
+          "pronunciation": "سي هورس"
+        },
+        {
+          "word": "Shark",
+          "meaning": "قرش",
+          "pronunciation": "شارك"
+        },
+        {
+          "word": "Whale",
+          "meaning": "حوت",
+          "pronunciation": "ويل"
+        },
+        {
+          "word": "Seal",
+          "meaning": "فقمة",
+          "pronunciation": "سيل"
+        },
+        {
+          "word": "Crab",
+          "meaning": "سلطعون",
+          "pronunciation": "كراب"
+        },
+        {
+          "word": "Lobster",
+          "meaning": "كركند",
+          "pronunciation": "لوبستر"
+        },
+        {
+          "word": "Shrimp",
+          "meaning": "جمبري",
+          "pronunciation": "شريمب"
+        },
+        {
+          "word": "Oyster",
+          "meaning": "محار",
+          "pronunciation": "أويستر"
+        },
+        {
+          "word": "Clam",
+          "meaning": "صدفة بحرية صالحة للأكل",
+          "pronunciation": "كلام"
+        },
+        {
+          "word": "Mussel",
+          "meaning": "بلح البحر",
+          "pronunciation": "مَسِل"
+        },
+        {
+          "word": "Coral",
+          "meaning": "مرجان",
+          "pronunciation": "كورَل"
+        },
+        {
+          "word": "Turtle",
+          "meaning": "سلحفاة",
+          "pronunciation": "تيرتل"
+        },
+        {
+          "word": "Penguin",
+          "meaning": "بطريق",
+          "pronunciation": "بنجوين"
+        },
+        {
+          "word": "Butterfly",
+          "meaning": "فراشة",
+          "pronunciation": "باترفلاي"
+        },
+        {
+          "word": "Mosquito",
+          "meaning": "بعوضة",
+          "pronunciation": "موسكيتو"
+        },
+        {
+          "word": "Dragonfly",
+          "meaning": "يعسوب",
+          "pronunciation": "دراجون فلاي"
+        }
+      ]
+    }
+  ],
+  "note_ar": "النطق المكتوب بالعربية تقريبي للتسهيل، ويُفضّل استخدام الصوت الأصلي من محرك النطق داخل التطبيق."
+}

@@ -1,0 +1,107 @@
+
+{
+  "language": "en",
+  "title": "الأرقام الإنجليزية",
+  "number_system": "decimal",
+  "style": "British English",
+  "zero": {
+    "number": 0,
+    "word": "Zero",
+    "meaning": "صفر",
+    "pronunciation": "زيرو"
+  },
+  "units": [
+    {"number": 1, "word": "One", "meaning": "واحد", "pronunciation": "وان"},
+    {"number": 2, "word": "Two", "meaning": "اثنان", "pronunciation": "تو"},
+    {"number": 3, "word": "Three", "meaning": "ثلاثة", "pronunciation": "ثري"},
+    {"number": 4, "word": "Four", "meaning": "أربعة", "pronunciation": "فور"},
+    {"number": 5, "word": "Five", "meaning": "خمسة", "pronunciation": "فايف"},
+    {"number": 6, "word": "Six", "meaning": "ستة", "pronunciation": "سيكس"},
+    {"number": 7, "word": "Seven", "meaning": "سبعة", "pronunciation": "سيفن"},
+    {"number": 8, "word": "Eight", "meaning": "ثمانية", "pronunciation": "إيت"},
+    {"number": 9, "word": "Nine", "meaning": "تسعة", "pronunciation": "ناين"}
+  ],
+  "teens": [
+    {"number": 10, "word": "Ten", "meaning": "عشرة", "pronunciation": "تين"},
+    {"number": 11, "word": "Eleven", "meaning": "أحد عشر", "pronunciation": "إليفن"},
+    {"number": 12, "word": "Twelve", "meaning": "اثنا عشر", "pronunciation": "تويلف"},
+    {"number": 13, "word": "Thirteen", "meaning": "ثلاثة عشر", "pronunciation": "ثيرتين"},
+    {"number": 14, "word": "Fourteen", "meaning": "أربعة عشر", "pronunciation": "فورتين"},
+    {"number": 15, "word": "Fifteen", "meaning": "خمسة عشر", "pronunciation": "فيفتين"},
+    {"number": 16, "word": "Sixteen", "meaning": "ستة عشر", "pronunciation": "سيكستين"},
+    {"number": 17, "word": "Seventeen", "meaning": "سبعة عشر", "pronunciation": "سيفنتين"},
+    {"number": 18, "word": "Eighteen", "meaning": "ثمانية عشر", "pronunciation": "إيتين"},
+    {"number": 19, "word": "Nineteen", "meaning": "تسعة عشر", "pronunciation": "ناينتين"}
+  ],
+  "tens": [
+    {"number": 20, "word": "Twenty", "meaning": "عشرون", "pronunciation": "توينتي"},
+    {"number": 30, "word": "Thirty", "meaning": "ثلاثون", "pronunciation": "ثيرتي"},
+    {"number": 40, "word": "Forty", "meaning": "أربعون", "pronunciation": "فورتي"},
+    {"number": 50, "word": "Fifty", "meaning": "خمسون", "pronunciation": "فيفتي"},
+    {"number": 60, "word": "Sixty", "meaning": "ستون", "pronunciation": "سيكستي"},
+    {"number": 70, "word": "Seventy", "meaning": "سبعون", "pronunciation": "سيفنتي"},
+    {"number": 80, "word": "Eighty", "meaning": "ثمانون", "pronunciation": "إيتي"},
+    {"number": 90, "word": "Ninety", "meaning": "تسعون", "pronunciation": "ناينتي"}
+  ],
+  "hundred": {
+    "number": 100,
+    "word": "One hundred",
+    "meaning": "مائة",
+    "pronunciation": "وان هاندرد"
+  },
+  "thousand": {
+    "number": 1000,
+    "word": "One thousand",
+    "meaning": "ألف",
+    "pronunciation": "وان ثاوزند"
+  },
+  "composition_rules": {
+    "tens_separator": "-",
+    "hundreds_separator": " and ",
+    "description_ar": "تتكون الأعداد المركبة من المئات والعشرات والوحدات وفق قواعد اللغة الإنجليزية."
+  },
+  "examples": [
+    {
+      "number": 21,
+      "word": "Twenty-one",
+      "meaning": "واحد وعشرون",
+      "pronunciation": "توينتي وان"
+    },
+    {
+      "number": 35,
+      "word": "Thirty-five",
+      "meaning": "خمسة وثلاثون",
+      "pronunciation": "ثيرتي فايف"
+    },
+    {
+      "number": 99,
+      "word": "Ninety-nine",
+      "meaning": "تسعة وتسعون",
+      "pronunciation": "ناينتي ناين"
+    },
+    {
+      "number": 101,
+      "word": "One hundred and one",
+      "meaning": "مائة وواحد",
+      "pronunciation": "وان هاندرد أند وان"
+    },
+    {
+      "number": 125,
+      "word": "One hundred and twenty-five",
+      "meaning": "مائة وخمسة وعشرون",
+      "pronunciation": "وان هاندرد أند توينتي فايف"
+    },
+    {
+      "number": 999,
+      "word": "Nine hundred and ninety-nine",
+      "meaning": "تسعمائة وتسعة وتسعون",
+      "pronunciation": "ناين هاندرد أند ناينتي ناين"
+    },
+    {
+      "number": 1000,
+      "word": "One thousand",
+      "meaning": "ألف",
+      "pronunciation": "وان ثاوزند"
+    }
+  ]
+}

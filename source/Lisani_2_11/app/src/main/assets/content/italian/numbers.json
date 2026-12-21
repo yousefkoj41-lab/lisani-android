@@ -1,0 +1,222 @@
+{
+  "language": "it",
+  "title": "الأرقام والأعداد",
+  "number_system": "base-10",
+  "zero": {
+    "number": 0,
+    "word": "zero",
+    "meaning": "صفر",
+    "pronunciation": "zero"
+  },
+  "units": [
+    {
+      "number": 1,
+      "word": "uno",
+      "meaning": "واحد",
+      "pronunciation": "uno"
+    },
+    {
+      "number": 2,
+      "word": "due",
+      "meaning": "اثنان",
+      "pronunciation": "due"
+    },
+    {
+      "number": 3,
+      "word": "tre",
+      "meaning": "ثلاثة",
+      "pronunciation": "tre"
+    },
+    {
+      "number": 4,
+      "word": "quattro",
+      "meaning": "أربعة",
+      "pronunciation": "quattro"
+    },
+    {
+      "number": 5,
+      "word": "cinque",
+      "meaning": "خمسة",
+      "pronunciation": "cinque"
+    },
+    {
+      "number": 6,
+      "word": "sei",
+      "meaning": "ستة",
+      "pronunciation": "sei"
+    },
+    {
+      "number": 7,
+      "word": "sette",
+      "meaning": "سبعة",
+      "pronunciation": "sette"
+    },
+    {
+      "number": 8,
+      "word": "otto",
+      "meaning": "ثمانية",
+      "pronunciation": "otto"
+    },
+    {
+      "number": 9,
+      "word": "nove",
+      "meaning": "تسعة",
+      "pronunciation": "nove"
+    }
+  ],
+  "teens": [
+    {
+      "number": 10,
+      "word": "dieci",
+      "meaning": "عشرة",
+      "pronunciation": "dieci"
+    },
+    {
+      "number": 11,
+      "word": "undici",
+      "meaning": "أحد عشر",
+      "pronunciation": "undici"
+    },
+    {
+      "number": 12,
+      "word": "dodici",
+      "meaning": "اثنا عشر",
+      "pronunciation": "dodici"
+    },
+    {
+      "number": 13,
+      "word": "tredici",
+      "meaning": "ثلاثة عشر",
+      "pronunciation": "tredici"
+    },
+    {
+      "number": 14,
+      "word": "quattordici",
+      "meaning": "أربعة عشر",
+      "pronunciation": "quattordici"
+    },
+    {
+      "number": 15,
+      "word": "quindici",
+      "meaning": "خمسة عشر",
+      "pronunciation": "quindici"
+    },
+    {
+      "number": 16,
+      "word": "sedici",
+      "meaning": "ستة عشر",
+      "pronunciation": "sedici"
+    },
+    {
+      "number": 17,
+      "word": "diciassette",
+      "meaning": "سبعة عشر",
+      "pronunciation": "diciassette"
+    },
+    {
+      "number": 18,
+      "word": "diciotto",
+      "meaning": "ثمانية عشر",
+      "pronunciation": "diciotto"
+    },
+    {
+      "number": 19,
+      "word": "diciannove",
+      "meaning": "تسعة عشر",
+      "pronunciation": "diciannove"
+    }
+  ],
+  "tens": [
+    {
+      "number": 20,
+      "word": "venti",
+      "meaning": "عشرون",
+      "pronunciation": "venti"
+    },
+    {
+      "number": 30,
+      "word": "trenta",
+      "meaning": "ثلاثون",
+      "pronunciation": "trenta"
+    },
+    {
+      "number": 40,
+      "word": "quaranta",
+      "meaning": "أربعون",
+      "pronunciation": "quaranta"
+    },
+    {
+      "number": 50,
+      "word": "cinquanta",
+      "meaning": "خمسون",
+      "pronunciation": "cinquanta"
+    },
+    {
+      "number": 60,
+      "word": "sessanta",
+      "meaning": "ستون",
+      "pronunciation": "sessanta"
+    },
+    {
+      "number": 70,
+      "word": "settanta",
+      "meaning": "سبعون",
+      "pronunciation": "settanta"
+    },
+    {
+      "number": 80,
+      "word": "ottanta",
+      "meaning": "ثمانون",
+      "pronunciation": "ottanta"
+    },
+    {
+      "number": 90,
+      "word": "novanta",
+      "meaning": "تسعون",
+      "pronunciation": "novanta"
+    }
+  ],
+  "hundred": {
+    "number": 100,
+    "word": "cento",
+    "meaning": "مائة",
+    "pronunciation": "cento"
+  },
+  "thousand": {
+    "number": 1000,
+    "word": "mille",
+    "meaning": "ألف",
+    "pronunciation": "mille"
+  },
+  "composition_rules": [
+    "تتغير طريقة تركيب الأعداد حسب قواعد اللغة.",
+    "راجع أمثلة اللغة قبل تركيب أعداد جديدة."
+  ],
+  "examples": [
+    {
+      "term": "0 — zero",
+      "meaning": "صفر",
+      "pronunciation": "zero"
+    },
+    {
+      "term": "1 — uno",
+      "meaning": "واحد",
+      "pronunciation": "uno"
+    },
+    {
+      "term": "2 — due",
+      "meaning": "اثنان",
+      "pronunciation": "due"
+    },
+    {
+      "term": "3 — tre",
+      "meaning": "ثلاثة",
+      "pronunciation": "tre"
+    },
+    {
+      "term": "4 — quattro",
+      "meaning": "أربعة",
+      "pronunciation": "quattro"
+    }
+  ]
+}

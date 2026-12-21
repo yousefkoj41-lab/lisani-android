@@ -1,0 +1,181 @@
+{
+  "language": "it",
+  "lessons": [
+    {
+      "id": "essere",
+      "title": "الفعل essere",
+      "title_en": "The verb essere",
+      "rule": "الفعل essere يعني يكون. تصريفه: io sono، tu sei، lui/lei è، noi siamo، voi siete، loro sono.",
+      "rule_en": "Essere means “to be”: io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono.",
+      "examples": [
+        {
+          "sentence": "Io sono pronto.",
+          "meaning": "أنا مستعد.",
+          "meaning_en": "I am ready."
+        }
+      ],
+      "question": "اختر التصريف الصحيح: Io ___ pronto.",
+      "answer": "Io sono pronto.",
+      "options": [
+        "Io sei pronto.",
+        "Io sono pronto.",
+        "Io siamo pronto."
+      ],
+      "question_en": "Choose the correct form: Io ___ pronto."
+    },
+    {
+      "id": "articles",
+      "title": "أدوات التعريف",
+      "title_en": "Italian definite articles",
+      "rule": "تتغير أداة التعريف حسب النوع والعدد والحرف الأول: il/lo/la للمفرد، و i/gli/le للجمع.",
+      "rule_en": "Definite articles vary by gender, number, and initial sound: il/lo/la in singular and i/gli/le in plural.",
+      "examples": [
+        {
+          "sentence": "La casa è bella.",
+          "meaning": "المنزل جميل.",
+          "meaning_en": "The house is beautiful."
+        }
+      ],
+      "question": "اختر أداة التعريف المناسبة قبل casa.",
+      "answer": "La casa è bella.",
+      "options": [
+        "Il casa è bella.",
+        "La casa è bella.",
+        "Le casa è bella."
+      ],
+      "question_en": "Choose the correct definite article before casa."
+    },
+    {
+      "id": "gender",
+      "title": "تذكير وتأنيث الأسماء",
+      "title_en": "Noun gender",
+      "rule": "كثير من الأسماء المنتهية بـ -o مذكرة والمنتهية بـ -a مؤنثة، لكن توجد استثناءات كثيرة.",
+      "rule_en": "Many nouns ending in -o are masculine and those ending in -a are feminine, but there are exceptions.",
+      "examples": [
+        {
+          "sentence": "Il ragazzo è alto.",
+          "meaning": "الولد طويل.",
+          "meaning_en": "The boy is tall."
+        }
+      ],
+      "question": "اختر الصيغة الصحيحة للمذكر من ragazzo.",
+      "answer": "Il ragazzo è alto.",
+      "options": [
+        "La ragazzo è alto.",
+        "Il ragazzo è alto.",
+        "Il ragazza è alta."
+      ],
+      "question_en": "Choose the correct masculine phrase for ragazzo."
+    },
+    {
+      "id": "plural",
+      "title": "الجمع",
+      "title_en": "Plural forms",
+      "rule": "غالبًا تتحول نهاية -o إلى -i، ونهاية -a إلى -e، ونهاية -e إلى -i.",
+      "rule_en": "Common patterns change -o to -i, -a to -e, and -e to -i, with exceptions.",
+      "examples": [
+        {
+          "sentence": "Due libri sono nuovi.",
+          "meaning": "كتابان جديدان.",
+          "meaning_en": "Two books are new."
+        }
+      ],
+      "question": "اختر جمع كلمة libro.",
+      "answer": "Due libri sono nuovi.",
+      "options": [
+        "Due libro sono nuovi.",
+        "Due libri sono nuovi.",
+        "Due libre sono nuovi."
+      ],
+      "question_en": "Choose the plural of libro."
+    },
+    {
+      "id": "are-verbs",
+      "title": "أفعال -are في المضارع",
+      "title_en": "Present tense -are verbs",
+      "rule": "نحذف -are ونضيف: -o، -i، -a، -iamo، -ate، -ano بحسب الضمير.",
+      "rule_en": "Remove -are and add -o, -i, -a, -iamo, -ate, or -ano according to the subject.",
+      "examples": [
+        {
+          "sentence": "Noi parliamo italiano.",
+          "meaning": "نحن نتحدث الإيطالية.",
+          "meaning_en": "We speak Italian."
+        }
+      ],
+      "question": "أكمل الفعل parlare مع noi.",
+      "answer": "Noi parliamo italiano.",
+      "options": [
+        "Noi parlate italiano.",
+        "Noi parliamo italiano.",
+        "Noi parla italiano."
+      ],
+      "question_en": "Complete the verb parlare with noi."
+    },
+    {
+      "id": "pronouns",
+      "title": "ضمائر الفاعل",
+      "title_en": "Subject pronouns",
+      "rule": "الضمائر الأساسية: io، tu، lui، lei، noi، voi، loro. ويمكن حذف الضمير غالبًا لأن نهاية الفعل توضحه.",
+      "rule_en": "Core pronouns are io, tu, lui, lei, noi, voi, loro. The pronoun is often omitted because the verb ending identifies the subject.",
+      "examples": [
+        {
+          "sentence": "Parlo italiano.",
+          "meaning": "أتحدث الإيطالية.",
+          "meaning_en": "I speak Italian."
+        }
+      ],
+      "question": "اختر صيغة الفعل التي تناسب io.",
+      "answer": "Parlo italiano.",
+      "options": [
+        "Parli italiano.",
+        "Parlo italiano.",
+        "Parla italiano."
+      ],
+      "question_en": "Choose the verb form that agrees with io."
+    },
+    {
+      "id": "negation",
+      "title": "النفي باستخدام non",
+      "title_en": "Negation with non",
+      "rule": "نضع non قبل الفعل لتكوين النفي.",
+      "rule_en": "Place non before the verb to make a negative sentence.",
+      "examples": [
+        {
+          "sentence": "Non capisco.",
+          "meaning": "لا أفهم.",
+          "meaning_en": "I do not understand."
+        }
+      ],
+      "question": "أكمل النفي: ___ capisco.",
+      "answer": "Non capisco.",
+      "options": [
+        "Capisco non.",
+        "Non capisco.",
+        "Non no capisco."
+      ],
+      "question_en": "Complete the negative sentence: ___ capisco."
+    },
+    {
+      "id": "adjectives",
+      "title": "توافق الصفات",
+      "title_en": "Adjective agreement",
+      "rule": "تتوافق الصفة غالبًا مع الاسم في النوع والعدد؛ وقد تتغير النهاية بين -o و-a و-i و-e.",
+      "rule_en": "Adjectives usually agree with nouns in gender and number, often changing endings among -o, -a, -i, and -e.",
+      "examples": [
+        {
+          "sentence": "Le case sono grandi.",
+          "meaning": "المنازل كبيرة.",
+          "meaning_en": "The houses are big."
+        }
+      ],
+      "question": "اختر الصفة التي توافق case (مؤنث جمع).",
+      "answer": "Le case sono grandi.",
+      "options": [
+        "Le case è grandi.",
+        "Le case sono grande.",
+        "Le case sono grandi."
+      ],
+      "question_en": "Choose the adjective that agrees with case (feminine plural)."
+    }
+  ]
+}

@@ -1,0 +1,1078 @@
+{
+  "language": "en",
+  "title": "English Vocabulary - Additional Words Batch 01",
+  "batch": 1,
+  "word_count": 200,
+  "categories": [
+    {
+      "id": "daily_routines",
+      "title": "الروتين اليومي",
+      "emoji": "⏰",
+      "words": [
+        {
+          "word": "Wake up",
+          "meaning": "يستيقظ",
+          "pronunciation": "ويك أب"
+        },
+        {
+          "word": "Get up",
+          "meaning": "ينهض من السرير",
+          "pronunciation": "جيت أب"
+        },
+        {
+          "word": "Wash",
+          "meaning": "يغسل",
+          "pronunciation": "واش"
+        },
+        {
+          "word": "Brush",
+          "meaning": "يفرش",
+          "pronunciation": "براش"
+        },
+        {
+          "word": "Take a shower",
+          "meaning": "يستحم",
+          "pronunciation": "تيك أ شاور"
+        },
+        {
+          "word": "Get dressed",
+          "meaning": "يرتدي ملابسه",
+          "pronunciation": "جيت درِست"
+        },
+        {
+          "word": "Prepare",
+          "meaning": "يحضّر",
+          "pronunciation": "بريبير"
+        },
+        {
+          "word": "Leave",
+          "meaning": "يغادر",
+          "pronunciation": "ليف"
+        },
+        {
+          "word": "Arrive",
+          "meaning": "يصل",
+          "pronunciation": "أرايف"
+        },
+        {
+          "word": "Return",
+          "meaning": "يعود",
+          "pronunciation": "ريتيرن"
+        },
+        {
+          "word": "Wait",
+          "meaning": "ينتظر",
+          "pronunciation": "ويت"
+        },
+        {
+          "word": "Choose",
+          "meaning": "يختار",
+          "pronunciation": "تشوز"
+        },
+        {
+          "word": "Carry",
+          "meaning": "يحمل",
+          "pronunciation": "كاري"
+        },
+        {
+          "word": "Open",
+          "meaning": "يفتح",
+          "pronunciation": "أوبن"
+        },
+        {
+          "word": "Close",
+          "meaning": "يغلق",
+          "pronunciation": "كلوز"
+        },
+        {
+          "word": "Remember",
+          "meaning": "يتذكر",
+          "pronunciation": "ريميمبر"
+        },
+        {
+          "word": "Forget",
+          "meaning": "ينسى",
+          "pronunciation": "فورجيت"
+        },
+        {
+          "word": "Begin",
+          "meaning": "يبدأ",
+          "pronunciation": "بجين"
+        },
+        {
+          "word": "Finish",
+          "meaning": "ينهي",
+          "pronunciation": "فينش"
+        },
+        {
+          "word": "Practice",
+          "meaning": "يتدرّب",
+          "pronunciation": "براكتس"
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "المشاعر والأحاسيس",
+      "emoji": "😊",
+      "words": [
+        {
+          "word": "Happy",
+          "meaning": "سعيد",
+          "pronunciation": "هابي"
+        },
+        {
+          "word": "Sad",
+          "meaning": "حزين",
+          "pronunciation": "ساد"
+        },
+        {
+          "word": "Angry",
+          "meaning": "غاضب",
+          "pronunciation": "أنجري"
+        },
+        {
+          "word": "Afraid",
+          "meaning": "خائف",
+          "pronunciation": "أفريد"
+        },
+        {
+          "word": "Worried",
+          "meaning": "قلق",
+          "pronunciation": "ووريد"
+        },
+        {
+          "word": "Excited",
+          "meaning": "متحمس",
+          "pronunciation": "إكسايتد"
+        },
+        {
+          "word": "Bored",
+          "meaning": "يشعر بالملل",
+          "pronunciation": "بورد"
+        },
+        {
+          "word": "Tired",
+          "meaning": "متعب",
+          "pronunciation": "تايرد"
+        },
+        {
+          "word": "Hungry",
+          "meaning": "جائع",
+          "pronunciation": "هانجري"
+        },
+        {
+          "word": "Thirsty",
+          "meaning": "عطشان",
+          "pronunciation": "ثيرستي"
+        },
+        {
+          "word": "Surprised",
+          "meaning": "متفاجئ",
+          "pronunciation": "سربرايزد"
+        },
+        {
+          "word": "Calm",
+          "meaning": "هادئ",
+          "pronunciation": "كام"
+        },
+        {
+          "word": "Nervous",
+          "meaning": "متوتر",
+          "pronunciation": "نيرفس"
+        },
+        {
+          "word": "Proud",
+          "meaning": "فخور",
+          "pronunciation": "براود"
+        },
+        {
+          "word": "Shy",
+          "meaning": "خجول",
+          "pronunciation": "شاي"
+        },
+        {
+          "word": "Lonely",
+          "meaning": "وحيد",
+          "pronunciation": "لونلي"
+        },
+        {
+          "word": "Relaxed",
+          "meaning": "مسترخٍ",
+          "pronunciation": "ريلاكست"
+        },
+        {
+          "word": "Confused",
+          "meaning": "مرتبك",
+          "pronunciation": "كنفيوزد"
+        },
+        {
+          "word": "Disappointed",
+          "meaning": "محبط",
+          "pronunciation": "ديسابوينتد"
+        },
+        {
+          "word": "Grateful",
+          "meaning": "ممتن",
+          "pronunciation": "جريتفل"
+        }
+      ]
+    },
+    {
+      "id": "personality",
+      "title": "الشخصية والصفات",
+      "emoji": "🌟",
+      "words": [
+        {
+          "word": "Kind",
+          "meaning": "طيب",
+          "pronunciation": "كايند"
+        },
+        {
+          "word": "Honest",
+          "meaning": "صادق",
+          "pronunciation": "أونست"
+        },
+        {
+          "word": "Polite",
+          "meaning": "مهذب",
+          "pronunciation": "بولايت"
+        },
+        {
+          "word": "Friendly",
+          "meaning": "ودود",
+          "pronunciation": "فريندلي"
+        },
+        {
+          "word": "Patient",
+          "meaning": "صبور",
+          "pronunciation": "بيشنت"
+        },
+        {
+          "word": "Brave",
+          "meaning": "شجاع",
+          "pronunciation": "بريف"
+        },
+        {
+          "word": "Careful",
+          "meaning": "حذر",
+          "pronunciation": "كيرفل"
+        },
+        {
+          "word": "Quiet",
+          "meaning": "هادئ",
+          "pronunciation": "كوايت"
+        },
+        {
+          "word": "Clever",
+          "meaning": "ذكي",
+          "pronunciation": "كليفر"
+        },
+        {
+          "word": "Creative",
+          "meaning": "مبدع",
+          "pronunciation": "كرييتف"
+        },
+        {
+          "word": "Generous",
+          "meaning": "كريم",
+          "pronunciation": "جينرس"
+        },
+        {
+          "word": "Lazy",
+          "meaning": "كسول",
+          "pronunciation": "ليزي"
+        },
+        {
+          "word": "Serious",
+          "meaning": "جاد",
+          "pronunciation": "سيريس"
+        },
+        {
+          "word": "Funny",
+          "meaning": "مضحك",
+          "pronunciation": "فاني"
+        },
+        {
+          "word": "Helpful",
+          "meaning": "متعاون",
+          "pronunciation": "هيلبفل"
+        },
+        {
+          "word": "Confident",
+          "meaning": "واثق",
+          "pronunciation": "كونفيدنت"
+        },
+        {
+          "word": "Curious",
+          "meaning": "فضولي",
+          "pronunciation": "كيوريَس"
+        },
+        {
+          "word": "Rude",
+          "meaning": "وقح",
+          "pronunciation": "رود"
+        },
+        {
+          "word": "Selfish",
+          "meaning": "أناني",
+          "pronunciation": "سيلفش"
+        },
+        {
+          "word": "Hard-working",
+          "meaning": "مجتهد",
+          "pronunciation": "هارد ووركنج"
+        }
+      ]
+    },
+    {
+      "id": "describing_things",
+      "title": "وصف الأشياء",
+      "emoji": "📏",
+      "words": [
+        {
+          "word": "Big",
+          "meaning": "كبير",
+          "pronunciation": "بيج"
+        },
+        {
+          "word": "Small",
+          "meaning": "صغير",
+          "pronunciation": "سمول"
+        },
+        {
+          "word": "Tall",
+          "meaning": "طويل القامة",
+          "pronunciation": "تول"
+        },
+        {
+          "word": "Short",
+          "meaning": "قصير",
+          "pronunciation": "شورت"
+        },
+        {
+          "word": "Long",
+          "meaning": "طويل",
+          "pronunciation": "لونج"
+        },
+        {
+          "word": "Wide",
+          "meaning": "واسع",
+          "pronunciation": "وايد"
+        },
+        {
+          "word": "Narrow",
+          "meaning": "ضيق",
+          "pronunciation": "نارو"
+        },
+        {
+          "word": "Heavy",
+          "meaning": "ثقيل",
+          "pronunciation": "هيفي"
+        },
+        {
+          "word": "Lightweight",
+          "meaning": "خفيف الوزن",
+          "pronunciation": "لايت ويت"
+        },
+        {
+          "word": "Strong",
+          "meaning": "قوي",
+          "pronunciation": "سترونج"
+        },
+        {
+          "word": "Weak",
+          "meaning": "ضعيف",
+          "pronunciation": "ويك"
+        },
+        {
+          "word": "Fast",
+          "meaning": "سريع",
+          "pronunciation": "فاست"
+        },
+        {
+          "word": "Slow",
+          "meaning": "بطيء",
+          "pronunciation": "سلو"
+        },
+        {
+          "word": "Easy",
+          "meaning": "سهل",
+          "pronunciation": "إيزي"
+        },
+        {
+          "word": "Difficult",
+          "meaning": "صعب",
+          "pronunciation": "ديفكلت"
+        },
+        {
+          "word": "Dirty",
+          "meaning": "متسخ",
+          "pronunciation": "ديرتي"
+        },
+        {
+          "word": "Soft",
+          "meaning": "ناعم",
+          "pronunciation": "سوفت"
+        },
+        {
+          "word": "Hard",
+          "meaning": "صلب",
+          "pronunciation": "هارد"
+        },
+        {
+          "word": "Beautiful",
+          "meaning": "جميل",
+          "pronunciation": "بيوتفل"
+        },
+        {
+          "word": "Ugly",
+          "meaning": "قبيح",
+          "pronunciation": "أجلي"
+        }
+      ]
+    },
+    {
+      "id": "shopping_money",
+      "title": "التسوق والمال",
+      "emoji": "🛍️",
+      "words": [
+        {
+          "word": "Price",
+          "meaning": "السعر",
+          "pronunciation": "برايس"
+        },
+        {
+          "word": "Cost",
+          "meaning": "التكلفة",
+          "pronunciation": "كوست"
+        },
+        {
+          "word": "Cash",
+          "meaning": "نقدًا",
+          "pronunciation": "كاش"
+        },
+        {
+          "word": "Coin",
+          "meaning": "عملة معدنية",
+          "pronunciation": "كوين"
+        },
+        {
+          "word": "Banknote",
+          "meaning": "ورقة نقدية",
+          "pronunciation": "بانكنوت"
+        },
+        {
+          "word": "Wallet",
+          "meaning": "محفظة",
+          "pronunciation": "والت"
+        },
+        {
+          "word": "Purse",
+          "meaning": "حقيبة نقود",
+          "pronunciation": "بيرس"
+        },
+        {
+          "word": "Receipt",
+          "meaning": "إيصال",
+          "pronunciation": "ري سيت"
+        },
+        {
+          "word": "Discount",
+          "meaning": "خصم",
+          "pronunciation": "ديسكاونت"
+        },
+        {
+          "word": "Sale",
+          "meaning": "تخفيضات",
+          "pronunciation": "سيل"
+        },
+        {
+          "word": "Customer",
+          "meaning": "زبون",
+          "pronunciation": "كاستمر"
+        },
+        {
+          "word": "Seller",
+          "meaning": "بائع",
+          "pronunciation": "سيلر"
+        },
+        {
+          "word": "Shop assistant",
+          "meaning": "موظف متجر",
+          "pronunciation": "شوب أسيستنت"
+        },
+        {
+          "word": "Size",
+          "meaning": "مقاس",
+          "pronunciation": "سايز"
+        },
+        {
+          "word": "Try on",
+          "meaning": "يقيس الملابس",
+          "pronunciation": "تراي أون"
+        },
+        {
+          "word": "Fitting room",
+          "meaning": "غرفة قياس",
+          "pronunciation": "فيتنج روم"
+        },
+        {
+          "word": "Basket",
+          "meaning": "سلة",
+          "pronunciation": "باسكت"
+        },
+        {
+          "word": "Shopping cart",
+          "meaning": "عربة تسوق",
+          "pronunciation": "شوبنج كارت"
+        },
+        {
+          "word": "Change",
+          "meaning": "الباقي من النقود",
+          "pronunciation": "تشينج"
+        },
+        {
+          "word": "Affordable",
+          "meaning": "سعره مناسب",
+          "pronunciation": "أفوردبل"
+        }
+      ]
+    },
+    {
+      "id": "meals_cooking",
+      "title": "الوجبات والطهي",
+      "emoji": "🍳",
+      "words": [
+        {
+          "word": "Breakfast",
+          "meaning": "إفطار",
+          "pronunciation": "بريكفاست"
+        },
+        {
+          "word": "Lunch",
+          "meaning": "غداء",
+          "pronunciation": "لانش"
+        },
+        {
+          "word": "Dinner",
+          "meaning": "عشاء",
+          "pronunciation": "دينر"
+        },
+        {
+          "word": "Snack",
+          "meaning": "وجبة خفيفة",
+          "pronunciation": "سناك"
+        },
+        {
+          "word": "Meal",
+          "meaning": "وجبة",
+          "pronunciation": "ميل"
+        },
+        {
+          "word": "Recipe",
+          "meaning": "وصفة",
+          "pronunciation": "ريسبي"
+        },
+        {
+          "word": "Ingredient",
+          "meaning": "مكوّن",
+          "pronunciation": "إنجريديَنت"
+        },
+        {
+          "word": "Flour",
+          "meaning": "دقيق",
+          "pronunciation": "فلاور"
+        },
+        {
+          "word": "Sugar",
+          "meaning": "سكر",
+          "pronunciation": "شوجر"
+        },
+        {
+          "word": "Salt",
+          "meaning": "ملح",
+          "pronunciation": "سولت"
+        },
+        {
+          "word": "Pepper",
+          "meaning": "فلفل",
+          "pronunciation": "بيبر"
+        },
+        {
+          "word": "Oil",
+          "meaning": "زيت",
+          "pronunciation": "أويل"
+        },
+        {
+          "word": "Butter",
+          "meaning": "زبدة",
+          "pronunciation": "بَتر"
+        },
+        {
+          "word": "Honey",
+          "meaning": "عسل",
+          "pronunciation": "هاني"
+        },
+        {
+          "word": "Soup",
+          "meaning": "شوربة",
+          "pronunciation": "سوب"
+        },
+        {
+          "word": "Salad",
+          "meaning": "سلطة",
+          "pronunciation": "سالاد"
+        },
+        {
+          "word": "Sandwich",
+          "meaning": "شطيرة",
+          "pronunciation": "ساندويتش"
+        },
+        {
+          "word": "Boil",
+          "meaning": "يغلي",
+          "pronunciation": "بويل"
+        },
+        {
+          "word": "Fry",
+          "meaning": "يقلي",
+          "pronunciation": "فراي"
+        },
+        {
+          "word": "Bake",
+          "meaning": "يخبز",
+          "pronunciation": "بيك"
+        }
+      ]
+    },
+    {
+      "id": "city_places",
+      "title": "المدينة والأماكن العامة",
+      "emoji": "🏙️",
+      "words": [
+        {
+          "word": "Street",
+          "meaning": "شارع",
+          "pronunciation": "ستريت"
+        },
+        {
+          "word": "Avenue",
+          "meaning": "شارع واسع",
+          "pronunciation": "أفينيو"
+        },
+        {
+          "word": "Bridge",
+          "meaning": "جسر",
+          "pronunciation": "بريدج"
+        },
+        {
+          "word": "Square",
+          "meaning": "ميدان",
+          "pronunciation": "سكوير"
+        },
+        {
+          "word": "Traffic",
+          "meaning": "حركة المرور",
+          "pronunciation": "ترافيك"
+        },
+        {
+          "word": "Traffic light",
+          "meaning": "إشارة مرور",
+          "pronunciation": "ترافيك لايت"
+        },
+        {
+          "word": "Sidewalk",
+          "meaning": "رصيف",
+          "pronunciation": "سايدووك"
+        },
+        {
+          "word": "Corner",
+          "meaning": "ناصية",
+          "pronunciation": "كورنر"
+        },
+        {
+          "word": "Building",
+          "meaning": "مبنى",
+          "pronunciation": "بيلدنج"
+        },
+        {
+          "word": "Office",
+          "meaning": "مكتب",
+          "pronunciation": "أوفيس"
+        },
+        {
+          "word": "Post office",
+          "meaning": "مكتب بريد",
+          "pronunciation": "بوست أوفيس"
+        },
+        {
+          "word": "Police station",
+          "meaning": "قسم شرطة",
+          "pronunciation": "بوليس ستيشن"
+        },
+        {
+          "word": "Fire station",
+          "meaning": "محطة إطفاء",
+          "pronunciation": "فاير ستيشن"
+        },
+        {
+          "word": "Bakery",
+          "meaning": "مخبز",
+          "pronunciation": "بيكري"
+        },
+        {
+          "word": "Cinema",
+          "meaning": "سينما",
+          "pronunciation": "سينما"
+        },
+        {
+          "word": "Theatre",
+          "meaning": "مسرح",
+          "pronunciation": "ثيتر"
+        },
+        {
+          "word": "Factory",
+          "meaning": "مصنع",
+          "pronunciation": "فاكتري"
+        },
+        {
+          "word": "Village",
+          "meaning": "قرية",
+          "pronunciation": "فيليج"
+        },
+        {
+          "word": "Capital",
+          "meaning": "عاصمة",
+          "pronunciation": "كابيتل"
+        },
+        {
+          "word": "Entrance",
+          "meaning": "مدخل",
+          "pronunciation": "إنترانس"
+        }
+      ]
+    },
+    {
+      "id": "communication_media",
+      "title": "التواصل والإعلام",
+      "emoji": "📱",
+      "words": [
+        {
+          "word": "Message",
+          "meaning": "رسالة",
+          "pronunciation": "ميسج"
+        },
+        {
+          "word": "Email",
+          "meaning": "بريد إلكتروني",
+          "pronunciation": "إيميل"
+        },
+        {
+          "word": "Letter",
+          "meaning": "خطاب",
+          "pronunciation": "ليتر"
+        },
+        {
+          "word": "Newspaper",
+          "meaning": "جريدة",
+          "pronunciation": "نيوزبيبر"
+        },
+        {
+          "word": "Magazine",
+          "meaning": "مجلة",
+          "pronunciation": "ماجازين"
+        },
+        {
+          "word": "Article",
+          "meaning": "مقال",
+          "pronunciation": "آرتيكل"
+        },
+        {
+          "word": "Story",
+          "meaning": "قصة",
+          "pronunciation": "ستوري"
+        },
+        {
+          "word": "News",
+          "meaning": "أخبار",
+          "pronunciation": "نيوز"
+        },
+        {
+          "word": "Phone call",
+          "meaning": "مكالمة هاتفية",
+          "pronunciation": "فون كول"
+        },
+        {
+          "word": "Text message",
+          "meaning": "رسالة نصية",
+          "pronunciation": "تكست ميسج"
+        },
+        {
+          "word": "Voicemail",
+          "meaning": "بريد صوتي",
+          "pronunciation": "فويس ميل"
+        },
+        {
+          "word": "Video",
+          "meaning": "فيديو",
+          "pronunciation": "فيديو"
+        },
+        {
+          "word": "Image",
+          "meaning": "صورة",
+          "pronunciation": "إيمج"
+        },
+        {
+          "word": "Online",
+          "meaning": "متصل بالإنترنت",
+          "pronunciation": "أونلاين"
+        },
+        {
+          "word": "Download",
+          "meaning": "ينزّل",
+          "pronunciation": "داونلود"
+        },
+        {
+          "word": "Upload",
+          "meaning": "يرفع ملفًا",
+          "pronunciation": "أبلود"
+        },
+        {
+          "word": "Search",
+          "meaning": "يبحث",
+          "pronunciation": "سيرتش"
+        },
+        {
+          "word": "Share",
+          "meaning": "يشارك",
+          "pronunciation": "شير"
+        },
+        {
+          "word": "Reply",
+          "meaning": "يرد",
+          "pronunciation": "ريبلاي"
+        },
+        {
+          "word": "Translate",
+          "meaning": "يترجم",
+          "pronunciation": "ترانسليت"
+        }
+      ]
+    },
+    {
+      "id": "work_business",
+      "title": "العمل والأعمال",
+      "emoji": "💼",
+      "words": [
+        {
+          "word": "Job",
+          "meaning": "وظيفة",
+          "pronunciation": "جوب"
+        },
+        {
+          "word": "Career",
+          "meaning": "مسار مهني",
+          "pronunciation": "كارير"
+        },
+        {
+          "word": "Company",
+          "meaning": "شركة",
+          "pronunciation": "كمبني"
+        },
+        {
+          "word": "Business",
+          "meaning": "عمل تجاري",
+          "pronunciation": "بيزنس"
+        },
+        {
+          "word": "Boss",
+          "meaning": "رئيس العمل",
+          "pronunciation": "بوس"
+        },
+        {
+          "word": "Employee",
+          "meaning": "موظف",
+          "pronunciation": "إمبلويي"
+        },
+        {
+          "word": "Colleague",
+          "meaning": "زميل عمل",
+          "pronunciation": "كوليج"
+        },
+        {
+          "word": "Manager",
+          "meaning": "مدير",
+          "pronunciation": "مانجر"
+        },
+        {
+          "word": "Meeting",
+          "meaning": "اجتماع",
+          "pronunciation": "ميتينج"
+        },
+        {
+          "word": "Schedule",
+          "meaning": "جدول مواعيد",
+          "pronunciation": "سكيدجول"
+        },
+        {
+          "word": "Project",
+          "meaning": "مشروع",
+          "pronunciation": "بروجكت"
+        },
+        {
+          "word": "Task",
+          "meaning": "مهمة",
+          "pronunciation": "تاسك"
+        },
+        {
+          "word": "Salary",
+          "meaning": "راتب",
+          "pronunciation": "سالاري"
+        },
+        {
+          "word": "Interview",
+          "meaning": "مقابلة",
+          "pronunciation": "إنترفيو"
+        },
+        {
+          "word": "Application form",
+          "meaning": "استمارة تقديم",
+          "pronunciation": "أبليكيشن فورم"
+        },
+        {
+          "word": "Experience",
+          "meaning": "خبرة",
+          "pronunciation": "إكسبيرينس"
+        },
+        {
+          "word": "Skill",
+          "meaning": "مهارة",
+          "pronunciation": "سكيل"
+        },
+        {
+          "word": "Training",
+          "meaning": "تدريب",
+          "pronunciation": "تريننج"
+        },
+        {
+          "word": "Deadline",
+          "meaning": "موعد نهائي",
+          "pronunciation": "ديدلاين"
+        },
+        {
+          "word": "Contract",
+          "meaning": "عقد",
+          "pronunciation": "كونتراكت"
+        }
+      ]
+    },
+    {
+      "id": "travel_accommodation",
+      "title": "السفر والإقامة",
+      "emoji": "🧳",
+      "words": [
+        {
+          "word": "Travel",
+          "meaning": "يسافر",
+          "pronunciation": "ترافل"
+        },
+        {
+          "word": "Tourist",
+          "meaning": "سائح",
+          "pronunciation": "توريست"
+        },
+        {
+          "word": "Guide",
+          "meaning": "مرشد",
+          "pronunciation": "جايد"
+        },
+        {
+          "word": "Map",
+          "meaning": "خريطة",
+          "pronunciation": "ماب"
+        },
+        {
+          "word": "Luggage",
+          "meaning": "أمتعة",
+          "pronunciation": "لاجيدج"
+        },
+        {
+          "word": "Suitcase",
+          "meaning": "حقيبة سفر",
+          "pronunciation": "سوتكيس"
+        },
+        {
+          "word": "Reservation",
+          "meaning": "حجز",
+          "pronunciation": "ريزرفيشن"
+        },
+        {
+          "word": "Booking",
+          "meaning": "حجز",
+          "pronunciation": "بوكنج"
+        },
+        {
+          "word": "Departure",
+          "meaning": "مغادرة",
+          "pronunciation": "ديبارتشر"
+        },
+        {
+          "word": "Arrival",
+          "meaning": "وصول",
+          "pronunciation": "أرايفل"
+        },
+        {
+          "word": "Delay",
+          "meaning": "تأخير",
+          "pronunciation": "ديلاي"
+        },
+        {
+          "word": "Platform",
+          "meaning": "رصيف محطة",
+          "pronunciation": "بلاتفورم"
+        },
+        {
+          "word": "Visa",
+          "meaning": "تأشيرة",
+          "pronunciation": "فيزا"
+        },
+        {
+          "word": "Customs",
+          "meaning": "الجمارك",
+          "pronunciation": "كاستمز"
+        },
+        {
+          "word": "Destination",
+          "meaning": "وجهة",
+          "pronunciation": "ديستينيشن"
+        },
+        {
+          "word": "Accommodation",
+          "meaning": "مكان إقامة",
+          "pronunciation": "أكوموديشن"
+        },
+        {
+          "word": "Hostel",
+          "meaning": "نزل",
+          "pronunciation": "هوستل"
+        },
+        {
+          "word": "Guesthouse",
+          "meaning": "بيت ضيافة",
+          "pronunciation": "جيست هاوس"
+        },
+        {
+          "word": "Check-in",
+          "meaning": "تسجيل الوصول",
+          "pronunciation": "تشيك إن"
+        },
+        {
+          "word": "Check-out",
+          "meaning": "تسجيل المغادرة",
+          "pronunciation": "تشيك آوت"
+        }
+      ]
+    }
+  ]
+}

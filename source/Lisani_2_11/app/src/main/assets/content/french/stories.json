@@ -1,0 +1,111 @@
+{
+  "language": "fr",
+  "stories": [
+    {
+      "id": "cafe-paris",
+      "title": "Un café à Paris",
+      "summary": "Amira commande une boisson dans un café.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Amira entre dans un petit café à Paris.",
+          "translation": "تدخل أميرة مقهى صغيرًا في باريس.",
+          "question": "أين تدخل أميرة؟",
+          "options": [
+            "Un café",
+            "Une école",
+            "Une gare"
+          ],
+          "answer": 0,
+          "explanation": "Un café تعني مقهى.",
+          "translation_en": "Amira enters a small café in Paris.",
+          "question_en": "Where does Amira go?",
+          "explanation_en": "Un café means a café."
+        },
+        {
+          "text": "Elle dit : « Un chocolat chaud, s’il vous plaît. »",
+          "translation": "تقول: شوكولاتة ساخنة من فضلك.",
+          "question": "ماذا تطلب أميرة؟",
+          "options": [
+            "Un chocolat chaud",
+            "Un jus froid",
+            "Un sandwich"
+          ],
+          "answer": 0,
+          "explanation": "Un chocolat chaud تعني شوكولاتة ساخنة.",
+          "translation_en": "She says: “A hot chocolate, please.”",
+          "question_en": "What does Amira order?",
+          "explanation_en": "Un chocolat chaud means a hot chocolate."
+        },
+        {
+          "text": "Le serveur sourit et répond : « Bien sûr ! »",
+          "translation": "يبتسم النادل ويجيب: بالتأكيد!",
+          "question": "ماذا يقول النادل؟",
+          "options": [
+            "Bien sûr",
+            "Au revoir",
+            "Je ne sais pas"
+          ],
+          "answer": 0,
+          "explanation": "Bien sûr تعني بالتأكيد.",
+          "translation_en": "The waiter smiles and answers: “Of course!”",
+          "question_en": "What does the waiter say?",
+          "explanation_en": "Bien sûr means of course."
+        }
+      ]
+    },
+    {
+      "id": "gare-france",
+      "title": "À la gare",
+      "summary": "Youssef achète un billet pour Lyon.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Youssef arrive à la gare le matin.",
+          "translation": "يصل يوسف إلى المحطة صباحًا.",
+          "question": "متى يصل يوسف؟",
+          "options": [
+            "Le matin",
+            "Le soir",
+            "À minuit"
+          ],
+          "answer": 0,
+          "explanation": "Le matin تعني في الصباح.",
+          "translation_en": "Youssef arrives at the station in the morning.",
+          "question_en": "When does Youssef arrive?",
+          "explanation_en": "Le matin means in the morning."
+        },
+        {
+          "text": "Il demande un billet pour Lyon.",
+          "translation": "يطلب تذكرة إلى ليون.",
+          "question": "إلى أين يريد الذهاب؟",
+          "options": [
+            "À Lyon",
+            "À Paris",
+            "À Nice"
+          ],
+          "answer": 0,
+          "explanation": "Pour Lyon تعني إلى ليون.",
+          "translation_en": "He asks for a ticket to Lyon.",
+          "question_en": "Where does he want to go?",
+          "explanation_en": "Pour Lyon means to Lyon."
+        },
+        {
+          "text": "Le train part à neuf heures.",
+          "translation": "يغادر القطار في الساعة التاسعة.",
+          "question": "في أي ساعة يغادر القطار؟",
+          "options": [
+            "À neuf heures",
+            "À midi",
+            "À cinq heures"
+          ],
+          "answer": 0,
+          "explanation": "À neuf heures تعني في التاسعة.",
+          "translation_en": "The train leaves at nine o’clock.",
+          "question_en": "When does the train leave?",
+          "explanation_en": "À neuf heures means at nine o’clock."
+        }
+      ]
+    }
+  ]
+}

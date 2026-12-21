@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "مكتبة الكلمات الإنجليزية - الدفعة الثامنة",
+  "batch": 8,
+  "word_count": 200,
+  "note_ar": "دفعة من 200 مفردة إنجليزية موزعة على عشرة موضوعات. النطق العربي تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الصوتي في التطبيق لسماع اللفظ الأصلي.",
+  "categories": [
+    {
+      "id": "office_administration",
+      "title": "إدارة المكاتب والقرطاسية",
+      "emoji": "📎",
+      "words": [
+        {
+          "word": "Agenda",
+          "meaning": "جدول الأعمال",
+          "pronunciation": "أجيندا"
+        },
+        {
+          "word": "Stapler",
+          "meaning": "دباسة",
+          "pronunciation": "ستايبلر"
+        },
+        {
+          "word": "Paper clip",
+          "meaning": "مشبك ورق",
+          "pronunciation": "بيبر كليب"
+        },
+        {
+          "word": "Binder",
+          "meaning": "مجلد بحلقات",
+          "pronunciation": "بايندر"
+        },
+        {
+          "word": "Filing cabinet",
+          "meaning": "خزانة ملفات",
+          "pronunciation": "فايلنج كابينِت"
+        },
+        {
+          "word": "Document tray",
+          "meaning": "حامل المستندات",
+          "pronunciation": "دوكيومنت تري"
+        },
+        {
+          "word": "Photocopier",
+          "meaning": "آلة تصوير المستندات",
+          "pronunciation": "فوتوكوبيَر"
+        },
+        {
+          "word": "Shredder",
+          "meaning": "آلة فرم الورق",
+          "pronunciation": "شريدر"
+        },
+        {
+          "word": "Paperweight",
+          "meaning": "ثقالة ورق",
+          "pronunciation": "بيبر ويت"
+        },
+        {
+          "word": "Sticky note",
+          "meaning": "ورقة ملاحظات لاصقة",
+          "pronunciation": "ستيكي نوت"
+        },
+        {
+          "word": "Envelope",
+          "meaning": "ظرف بريدي",
+          "pronunciation": "إنفلوپ"
+        },
+        {
+          "word": "Letterhead",
+          "meaning": "ورق رسمي يحمل ترويسة",
+          "pronunciation": "ليتر هيد"
+        },
+        {
+          "word": "Postage stamp",
+          "meaning": "طابع بريدي",
+          "pronunciation": "بوستِج ستامب"
+        },
+        {
+          "word": "Filing system",
+          "meaning": "نظام حفظ الملفات",
+          "pronunciation": "فايلنج سيستم"
+        },
+        {
+          "word": "Archive room",
+          "meaning": "غرفة الأرشيف",
+          "pronunciation": "آركايف روم"
+        },
+        {
+          "word": "Reception desk",
+          "meaning": "مكتب الاستقبال",
+          "pronunciation": "ريسيبشن ديسك"
+        },
+        {
+          "word": "Visitor badge",
+          "meaning": "بطاقة زائر",
+          "pronunciation": "فيزِتر بادج"
+        },
+        {
+          "word": "Timesheet",
+          "meaning": "كشف ساعات العمل",
+          "pronunciation": "تايم شيت"
+        },
+        {
+          "word": "Expense claim",
+          "meaning": "مطالبة بالمصروفات",
+          "pronunciation": "إكسبِنس كليم"
+        },
+        {
+          "word": "Supply closet",
+          "meaning": "خزانة المستلزمات",
+          "pronunciation": "سبلاي كلوزِت"
+        }
+      ]
+    },
+    {
+      "id": "meetings_presentations",
+      "title": "الاجتماعات والعروض التقديمية",
+      "emoji": "🗣️",
+      "words": [
+        {
+          "word": "Conference call",
+          "meaning": "مكالمة جماعية",
+          "pronunciation": "كونفرنس كول"
+        },
+        {
+          "word": "Video conference",
+          "meaning": "مؤتمر عبر الفيديو",
+          "pronunciation": "فيديو كونفرنس"
+        },
+        {
+          "word": "Briefing",
+          "meaning": "إحاطة موجزة",
+          "pronunciation": "بريفنج"
+        },
+        {
+          "word": "Meeting minutes",
+          "meaning": "محضر الاجتماع",
+          "pronunciation": "ميتينج مينِتس"
+        },
+        {
+          "word": "Attendee",
+          "meaning": "مشارك في الاجتماع",
+          "pronunciation": "أتيندي"
+        },
+        {
+          "word": "Facilitator",
+          "meaning": "ميسّر الاجتماع",
+          "pronunciation": "فَسيليتيتر"
+        },
+        {
+          "word": "Moderator",
+          "meaning": "مدير النقاش",
+          "pronunciation": "مودِريتَر"
+        },
+        {
+          "word": "Keynote speech",
+          "meaning": "كلمة رئيسية",
+          "pronunciation": "كي نوت سبيتش"
+        },
+        {
+          "word": "Slide deck",
+          "meaning": "مجموعة شرائح العرض",
+          "pronunciation": "سلايد ديك"
+        },
+        {
+          "word": "Handout",
+          "meaning": "ورقة توزيع",
+          "pronunciation": "هاند آوت"
+        },
+        {
+          "word": "Laser pointer",
+          "meaning": "مؤشر ليزر",
+          "pronunciation": "ليزر بوينتر"
+        },
+        {
+          "word": "Question-and-answer session",
+          "meaning": "جلسة أسئلة وأجوبة",
+          "pronunciation": "كويستشن أند آنسر سيشن"
+        },
+        {
+          "word": "Action item",
+          "meaning": "مهمة مطلوب تنفيذها",
+          "pronunciation": "أكشن آيتِم"
+        },
+        {
+          "word": "Follow-up email",
+          "meaning": "رسالة متابعة",
+          "pronunciation": "فولو أب إيميل"
+        },
+        {
+          "word": "Consensus",
+          "meaning": "إجماع",
+          "pronunciation": "كونسِنْسَس"
+        },
+        {
+          "word": "Objection",
+          "meaning": "اعتراض",
+          "pronunciation": "أبجِكشن"
+        },
+        {
+          "word": "Breakout room",
+          "meaning": "غرفة نقاش فرعية",
+          "pronunciation": "بريك آوت روم"
+        },
+        {
+          "word": "Panel discussion",
+          "meaning": "نقاش جماعي على منصة",
+          "pronunciation": "بانِل ديسكشن"
+        },
+        {
+          "word": "Presentation outline",
+          "meaning": "مخطط العرض التقديمي",
+          "pronunciation": "بريزنتيشن آوتلاين"
+        },
+        {
+          "word": "Speaking slot",
+          "meaning": "مدة مخصصة للمتحدث",
+          "pronunciation": "سبيكنج سلوت"
+        }
+      ]
+    },
+    {
+      "id": "computing_programming",
+      "title": "البرمجة وتطوير البرمجيات",
+      "emoji": "💻",
+      "words": [
+        {
+          "word": "Source code",
+          "meaning": "الشيفرة المصدرية",
+          "pronunciation": "سورس كود"
+        },
+        {
+          "word": "Algorithm",
+          "meaning": "خوارزمية",
+          "pronunciation": "ألغوريثِم"
+        },
+        {
+          "word": "Loop",
+          "meaning": "حلقة تكرار برمجية",
+          "pronunciation": "لوب"
+        },
+        {
+          "word": "Function",
+          "meaning": "دالة برمجية",
+          "pronunciation": "فانكشن"
+        },
+        {
+          "word": "Parameter",
+          "meaning": "مُعامل للدالة",
+          "pronunciation": "باراميتر"
+        },
+        {
+          "word": "Database schema",
+          "meaning": "مخطط قاعدة البيانات",
+          "pronunciation": "داتابيس سكيما"
+        },
+        {
+          "word": "Database query",
+          "meaning": "استعلام قاعدة بيانات",
+          "pronunciation": "داتابيس كويري"
+        },
+        {
+          "word": "Compiler",
+          "meaning": "مترجم برمجي",
+          "pronunciation": "كمبايلر"
+        },
+        {
+          "word": "Interpreter",
+          "meaning": "مفسر برمجي",
+          "pronunciation": "إنتربريتر"
+        },
+        {
+          "word": "Debugger",
+          "meaning": "أداة تنقيح الأخطاء",
+          "pronunciation": "ديباجر"
+        },
+        {
+          "word": "Software patch",
+          "meaning": "تحديث لإصلاح مشكلة",
+          "pronunciation": "سوفتوير باتش"
+        },
+        {
+          "word": "Version control",
+          "meaning": "التحكم في إصدارات الملفات",
+          "pronunciation": "ڤيرجن كنترول"
+        },
+        {
+          "word": "Code repository",
+          "meaning": "مستودع الشيفرة",
+          "pronunciation": "كود ريبوزيتوري"
+        },
+        {
+          "word": "Merge request",
+          "meaning": "طلب دمج التغييرات",
+          "pronunciation": "ميرج ريكوست"
+        },
+        {
+          "word": "Command line",
+          "meaning": "سطر الأوامر",
+          "pronunciation": "كوماند لاين"
+        },
+        {
+          "word": "Terminal emulator",
+          "meaning": "محاكي الطرفية",
+          "pronunciation": "تيرمينال إميوليتر"
+        },
+        {
+          "word": "Application programming interface",
+          "meaning": "واجهة برمجة التطبيقات",
+          "pronunciation": "أبليكيشن بروجرامينج إنترفيس"
+        },
+        {
+          "word": "Framework",
+          "meaning": "إطار عمل برمجي",
+          "pronunciation": "فريم وورك"
+        },
+        {
+          "word": "Library dependency",
+          "meaning": "مكتبة يعتمد عليها البرنامج",
+          "pronunciation": "لايبريري ديبندِنسي"
+        },
+        {
+          "word": "Runtime environment",
+          "meaning": "بيئة التشغيل",
+          "pronunciation": "ران تايم إنفايرونمنت"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity_privacy",
+      "title": "الأمن السيبراني والخصوصية",
+      "emoji": "🔐",
+      "words": [
+        {
+          "word": "Encryption",
+          "meaning": "تشفير",
+          "pronunciation": "إنكريبشن"
+        },
+        {
+          "word": "Decryption",
+          "meaning": "فك التشفير",
+          "pronunciation": "ديكريبشن"
+        },
+        {
+          "word": "Firewall",
+          "meaning": "جدار حماية",
+          "pronunciation": "فايروول"
+        },
+        {
+          "word": "Authentication",
+          "meaning": "التحقق من الهوية",
+          "pronunciation": "أوثينتيكيشن"
+        },
+        {
+          "word": "Authorization",
+          "meaning": "منح الصلاحيات",
+          "pronunciation": "أوثورايزيشن"
+        },
+        {
+          "word": "Multi-factor authentication",
+          "meaning": "التحقق متعدد العوامل",
+          "pronunciation": "مالتي فاكتور أوثينتيكيشن"
+        },
+        {
+          "word": "Passphrase",
+          "meaning": "عبارة مرور",
+          "pronunciation": "باس فريز"
+        },
+        {
+          "word": "Phishing",
+          "meaning": "التصيد الاحتيالي",
+          "pronunciation": "فيشينج"
+        },
+        {
+          "word": "Malware",
+          "meaning": "برمجيات خبيثة",
+          "pronunciation": "مالوير"
+        },
+        {
+          "word": "Ransomware",
+          "meaning": "برمجيات الفدية",
+          "pronunciation": "رانسوم وير"
+        },
+        {
+          "word": "Data breach",
+          "meaning": "اختراق بيانات",
+          "pronunciation": "داتا بريتش"
+        },
+        {
+          "word": "Security vulnerability",
+          "meaning": "ثغرة أمنية",
+          "pronunciation": "سيكيوريتي ڤولنرابيليتي"
+        },
+        {
+          "word": "Security audit",
+          "meaning": "مراجعة أمنية",
+          "pronunciation": "سيكيوريتي أوديت"
+        },
+        {
+          "word": "Access control",
+          "meaning": "التحكم في الوصول",
+          "pronunciation": "أكسِس كنترول"
+        },
+        {
+          "word": "Recovery key",
+          "meaning": "مفتاح استعادة",
+          "pronunciation": "ريكڤري كي"
+        },
+        {
+          "word": "Digital certificate",
+          "meaning": "شهادة رقمية",
+          "pronunciation": "ديجيتال سيرتيفيكِت"
+        },
+        {
+          "word": "Intrusion detection",
+          "meaning": "كشف التسلل",
+          "pronunciation": "إنتروجن ديتكشن"
+        },
+        {
+          "word": "Privacy policy",
+          "meaning": "سياسة الخصوصية",
+          "pronunciation": "برايفسي بوليسي"
+        },
+        {
+          "word": "Secure connection",
+          "meaning": "اتصال آمن",
+          "pronunciation": "سيكيور كونكشن"
+        },
+        {
+          "word": "Identity verification",
+          "meaning": "التحقق من الهوية",
+          "pronunciation": "آيدينتيتي ڤيريفيكيشن"
+        }
+      ]
+    },
+    {
+      "id": "economics_trade",
+      "title": "الاقتصاد والتجارة الدولية",
+      "emoji": "🌐",
+      "words": [
+        {
+          "word": "Gross domestic product",
+          "meaning": "الناتج المحلي الإجمالي",
+          "pronunciation": "جروس دومِستِك برودَكت"
+        },
+        {
+          "word": "Inflation rate",
+          "meaning": "معدل التضخم",
+          "pronunciation": "إنفليشن ريت"
+        },
+        {
+          "word": "Interest rate",
+          "meaning": "سعر الفائدة",
+          "pronunciation": "إنترست ريت"
+        },
+        {
+          "word": "Trade balance",
+          "meaning": "الميزان التجاري",
+          "pronunciation": "تريد بالانس"
+        },
+        {
+          "word": "Commodity",
+          "meaning": "سلعة أساسية",
+          "pronunciation": "كَمادِتي"
+        },
+        {
+          "word": "Tariff",
+          "meaning": "تعريفة جمركية",
+          "pronunciation": "تارِف"
+        },
+        {
+          "word": "Subsidy",
+          "meaning": "إعانة حكومية",
+          "pronunciation": "سابسِدي"
+        },
+        {
+          "word": "Budget deficit",
+          "meaning": "عجز الموازنة",
+          "pronunciation": "بَجِت ديفِسِت"
+        },
+        {
+          "word": "Budget surplus",
+          "meaning": "فائض الموازنة",
+          "pronunciation": "بَجِت سِربلَس"
+        },
+        {
+          "word": "Recession",
+          "meaning": "ركود اقتصادي",
+          "pronunciation": "ريسِشن"
+        },
+        {
+          "word": "Consumer price index",
+          "meaning": "مؤشر أسعار المستهلك",
+          "pronunciation": "كونسيومر برايس إندِكس"
+        },
+        {
+          "word": "Purchasing power",
+          "meaning": "القوة الشرائية",
+          "pronunciation": "بيرتشَسنج باور"
+        },
+        {
+          "word": "Import quota",
+          "meaning": "حصة الاستيراد",
+          "pronunciation": "إمبورت كوتا"
+        },
+        {
+          "word": "Export license",
+          "meaning": "ترخيص تصدير",
+          "pronunciation": "إكسبورت لايسنس"
+        },
+        {
+          "word": "Trade agreement",
+          "meaning": "اتفاقية تجارية",
+          "pronunciation": "تريد أجريمِنت"
+        },
+        {
+          "word": "Fiscal policy",
+          "meaning": "السياسة المالية الحكومية",
+          "pronunciation": "فِسكَل بوليسي"
+        },
+        {
+          "word": "Monetary policy",
+          "meaning": "السياسة النقدية",
+          "pronunciation": "مانيتري بوليسي"
+        },
+        {
+          "word": "Capital expenditure",
+          "meaning": "نفقات رأسمالية",
+          "pronunciation": "كابيتَل إكسبيندِتشر"
+        },
+        {
+          "word": "Operating cost",
+          "meaning": "تكلفة التشغيل",
+          "pronunciation": "أوبِريتنج كوست"
+        },
+        {
+          "word": "Foreign investment",
+          "meaning": "استثمار أجنبي",
+          "pronunciation": "فورِن إنڤِستمِنت"
+        }
+      ]
+    },
+    {
+      "id": "journalism_publishing",
+      "title": "الصحافة والنشر",
+      "emoji": "📰",
+      "words": [
+        {
+          "word": "Byline",
+          "meaning": "اسم كاتب المقال",
+          "pronunciation": "باي لاين"
+        },
+        {
+          "word": "Editorial",
+          "meaning": "مقال افتتاحي",
+          "pronunciation": "إديتوريال"
+        },
+        {
+          "word": "Press release",
+          "meaning": "بيان صحفي",
+          "pronunciation": "برس ريليس"
+        },
+        {
+          "word": "News desk",
+          "meaning": "قسم الأخبار",
+          "pronunciation": "نيوز ديسك"
+        },
+        {
+          "word": "Correspondent",
+          "meaning": "مراسل صحفي",
+          "pronunciation": "كوريسبوندَنت"
+        },
+        {
+          "word": "Investigative report",
+          "meaning": "تحقيق صحفي",
+          "pronunciation": "إنڤيستيجيتِڤ ريبورت"
+        },
+        {
+          "word": "Fact-checking",
+          "meaning": "التحقق من الحقائق",
+          "pronunciation": "فاكت تشيكينج"
+        },
+        {
+          "word": "Source attribution",
+          "meaning": "نسبة المعلومة إلى مصدرها",
+          "pronunciation": "سورس أتريبيوشن"
+        },
+        {
+          "word": "Breaking news",
+          "meaning": "خبر عاجل",
+          "pronunciation": "بريكينج نيوز"
+        },
+        {
+          "word": "Opinion piece",
+          "meaning": "مقال رأي",
+          "pronunciation": "أبينْيَن بيس"
+        },
+        {
+          "word": "Columnist",
+          "meaning": "كاتب عمود صحفي",
+          "pronunciation": "كولومْنِست"
+        },
+        {
+          "word": "Transcript",
+          "meaning": "نص مكتوب لتسجيل",
+          "pronunciation": "ترانسكريبت"
+        },
+        {
+          "word": "Publication date",
+          "meaning": "تاريخ النشر",
+          "pronunciation": "بابليكيشن ديت"
+        },
+        {
+          "word": "Circulation",
+          "meaning": "توزيع الصحيفة",
+          "pronunciation": "سيركيوليشن"
+        },
+        {
+          "word": "Readership",
+          "meaning": "عدد القراء",
+          "pronunciation": "ريدَرشِب"
+        },
+        {
+          "word": "News embargo",
+          "meaning": "حظر نشر مؤقت",
+          "pronunciation": "نيوز إمبارجو"
+        },
+        {
+          "word": "Newsroom",
+          "meaning": "غرفة الأخبار",
+          "pronunciation": "نيوز روم"
+        },
+        {
+          "word": "Scoop",
+          "meaning": "سبق صحفي",
+          "pronunciation": "سكوب"
+        },
+        {
+          "word": "Obituary",
+          "meaning": "نعي",
+          "pronunciation": "أبيتشواري"
+        },
+        {
+          "word": "Correction notice",
+          "meaning": "إشعار تصحيح",
+          "pronunciation": "كوركشن نوتِس"
+        }
+      ]
+    },
+    {
+      "id": "public_services",
+      "title": "الخدمات والمرافق العامة",
+      "emoji": "🏛️",
+      "words": [
+        {
+          "word": "Municipal council",
+          "meaning": "المجلس البلدي",
+          "pronunciation": "ميونيسيبَل كاونسل"
+        },
+        {
+          "word": "Town hall",
+          "meaning": "مبنى البلدية",
+          "pronunciation": "تاون هول"
+        },
+        {
+          "word": "Civic center",
+          "meaning": "مركز خدمات مجتمعية",
+          "pronunciation": "سيڤِك سنتر"
+        },
+        {
+          "word": "Civil registry",
+          "meaning": "السجل المدني",
+          "pronunciation": "سيڤِل ريجِستري"
+        },
+        {
+          "word": "Registry office",
+          "meaning": "مكتب التسجيل الرسمي",
+          "pronunciation": "ريجِستري أوفِس"
+        },
+        {
+          "word": "Polling station",
+          "meaning": "مركز اقتراع",
+          "pronunciation": "بولينج ستيشن"
+        },
+        {
+          "word": "Ballot paper",
+          "meaning": "ورقة اقتراع",
+          "pronunciation": "بالَت بيبر"
+        },
+        {
+          "word": "Voter registration",
+          "meaning": "تسجيل الناخبين",
+          "pronunciation": "ڤوتر ريجِستريشن"
+        },
+        {
+          "word": "Census",
+          "meaning": "تعداد سكاني",
+          "pronunciation": "سِنسَس"
+        },
+        {
+          "word": "Waste collection",
+          "meaning": "جمع النفايات",
+          "pronunciation": "ويست كولِكشن"
+        },
+        {
+          "word": "Water treatment plant",
+          "meaning": "محطة معالجة المياه",
+          "pronunciation": "ووتر تريتمنت بلانت"
+        },
+        {
+          "word": "Power substation",
+          "meaning": "محطة كهرباء فرعية",
+          "pronunciation": "باور سَبستيشن"
+        },
+        {
+          "word": "Community center",
+          "meaning": "مركز مجتمعي",
+          "pronunciation": "كميونيتي سنتر"
+        },
+        {
+          "word": "Permit office",
+          "meaning": "مكتب التصاريح",
+          "pronunciation": "بيرمِت أوفِس"
+        },
+        {
+          "word": "Tax office",
+          "meaning": "مكتب الضرائب",
+          "pronunciation": "تاكس أوفِس"
+        },
+        {
+          "word": "Public inquiry",
+          "meaning": "استفسار عام",
+          "pronunciation": "بابليك إنكوايري"
+        },
+        {
+          "word": "Fire hydrant",
+          "meaning": "صنبور مياه الحريق",
+          "pronunciation": "فاير هايدرَنت"
+        },
+        {
+          "word": "Pedestrian crossing",
+          "meaning": "ممر مشاة",
+          "pronunciation": "بِديستريان كروسينج"
+        },
+        {
+          "word": "Street lighting",
+          "meaning": "إنارة الشوارع",
+          "pronunciation": "ستريت لايتينج"
+        },
+        {
+          "word": "Public notice",
+          "meaning": "إعلان عام",
+          "pronunciation": "بابليك نوتِس"
+        }
+      ]
+    },
+    {
+      "id": "natural_hazards",
+      "title": "الكوارث والمخاطر الطبيعية",
+      "emoji": "🌋",
+      "words": [
+        {
+          "word": "Sinkhole",
+          "meaning": "حفرة انهيارية أرضية",
+          "pronunciation": "سينك هول"
+        },
+        {
+          "word": "Dust storm",
+          "meaning": "عاصفة ترابية",
+          "pronunciation": "داست ستورم"
+        },
+        {
+          "word": "Epicenter",
+          "meaning": "مركز الزلزال السطحي",
+          "pronunciation": "إبيسنتر"
+        },
+        {
+          "word": "Lightning strike",
+          "meaning": "ضربة برق",
+          "pronunciation": "لايتنينج سترايك"
+        },
+        {
+          "word": "Coastal inundation",
+          "meaning": "غمر المناطق الساحلية بالمياه",
+          "pronunciation": "كوستَل إندنَيشن"
+        },
+        {
+          "word": "Volcanic eruption",
+          "meaning": "ثوران بركاني",
+          "pronunciation": "ڤولكانيك إربشن"
+        },
+        {
+          "word": "Lava flow",
+          "meaning": "تدفق الحمم البركانية",
+          "pronunciation": "لاڤا فلو"
+        },
+        {
+          "word": "Ash cloud",
+          "meaning": "سحابة رماد",
+          "pronunciation": "آش كلاود"
+        },
+        {
+          "word": "Freezing rain",
+          "meaning": "مطر متجمد",
+          "pronunciation": "فريزينج رين"
+        },
+        {
+          "word": "Mudslide",
+          "meaning": "انزلاق طيني",
+          "pronunciation": "مادسلايد"
+        },
+        {
+          "word": "Tornado warning",
+          "meaning": "تحذير من إعصار قمعي",
+          "pronunciation": "تورنيدو وورنينج"
+        },
+        {
+          "word": "Sandstorm",
+          "meaning": "عاصفة رملية",
+          "pronunciation": "ساند ستورم"
+        },
+        {
+          "word": "Heatwave",
+          "meaning": "موجة حر",
+          "pronunciation": "هيت ويف"
+        },
+        {
+          "word": "Blizzard",
+          "meaning": "عاصفة ثلجية",
+          "pronunciation": "بليزرد"
+        },
+        {
+          "word": "Storm surge",
+          "meaning": "ارتفاع عاصفي لمياه البحر",
+          "pronunciation": "ستورم سيرج"
+        },
+        {
+          "word": "Flash flood",
+          "meaning": "فيضان مفاجئ",
+          "pronunciation": "فلاش فلَد"
+        },
+        {
+          "word": "Volcanic ash",
+          "meaning": "رماد بركاني",
+          "pronunciation": "ڤولكانيك آش"
+        },
+        {
+          "word": "Evacuation zone",
+          "meaning": "منطقة إخلاء",
+          "pronunciation": "إڤاكيوايشن زون"
+        },
+        {
+          "word": "Emergency shelter",
+          "meaning": "مأوى طوارئ",
+          "pronunciation": "إميرجنسي شيلتر"
+        },
+        {
+          "word": "Seismic activity",
+          "meaning": "نشاط زلزالي",
+          "pronunciation": "سايزمِك أكتيفيتي"
+        }
+      ]
+    },
+    {
+      "id": "laboratory_equipment",
+      "title": "أدوات ومعدات المختبر",
+      "emoji": "🧪",
+      "words": [
+        {
+          "word": "Test tube",
+          "meaning": "أنبوب اختبار",
+          "pronunciation": "تيست تيوب"
+        },
+        {
+          "word": "Beaker",
+          "meaning": "كأس مخبري",
+          "pronunciation": "بيكر"
+        },
+        {
+          "word": "Flask",
+          "meaning": "دورق مخبري",
+          "pronunciation": "فلاسك"
+        },
+        {
+          "word": "Petri dish",
+          "meaning": "طبق بتري",
+          "pronunciation": "بيتري ديش"
+        },
+        {
+          "word": "Microscope slide",
+          "meaning": "شريحة مجهرية",
+          "pronunciation": "مايكروسكوب سلايد"
+        },
+        {
+          "word": "Magnifying lens",
+          "meaning": "عدسة مكبرة",
+          "pronunciation": "ماجنيفايينج لينز"
+        },
+        {
+          "word": "Centrifuge",
+          "meaning": "جهاز طرد مركزي",
+          "pronunciation": "سنتريفيوج"
+        },
+        {
+          "word": "Pipette",
+          "meaning": "ماصة مخبرية",
+          "pronunciation": "بايبيت"
+        },
+        {
+          "word": "Burette",
+          "meaning": "سحاحة مخبرية",
+          "pronunciation": "بيوريت"
+        },
+        {
+          "word": "Stopwatch",
+          "meaning": "ساعة إيقاف",
+          "pronunciation": "ستوب ووتش"
+        },
+        {
+          "word": "Balance scale",
+          "meaning": "ميزان حساس",
+          "pronunciation": "بالانس سكيل"
+        },
+        {
+          "word": "Specimen jar",
+          "meaning": "وعاء عينة",
+          "pronunciation": "سبيسِمِن جار"
+        },
+        {
+          "word": "Safety goggles",
+          "meaning": "نظارات واقية",
+          "pronunciation": "سيفتي جوجلز"
+        },
+        {
+          "word": "Lab coat",
+          "meaning": "معطف مختبر",
+          "pronunciation": "لاب كوت"
+        },
+        {
+          "word": "Fume hood",
+          "meaning": "خزانة شفط الأبخرة",
+          "pronunciation": "فيوم هود"
+        },
+        {
+          "word": "Reagent bottle",
+          "meaning": "زجاجة كواشف",
+          "pronunciation": "ري إيجنت بوتل"
+        },
+        {
+          "word": "Culture medium",
+          "meaning": "وسط زراعي مخبري",
+          "pronunciation": "كلتشر ميديَم"
+        },
+        {
+          "word": "Control sample",
+          "meaning": "عينة ضابطة",
+          "pronunciation": "كنترول سامبل"
+        },
+        {
+          "word": "Calibration weight",
+          "meaning": "ثقل معايرة",
+          "pronunciation": "كاليبرايشن ويت"
+        },
+        {
+          "word": "Dissection kit",
+          "meaning": "عدة تشريح",
+          "pronunciation": "دايسِكشن كيت"
+        }
+      ]
+    },
+    {
+      "id": "manufacturing_industry",
+      "title": "التصنيع والإنتاج الصناعي",
+      "emoji": "🏭",
+      "words": [
+        {
+          "word": "Assembly line",
+          "meaning": "خط تجميع",
+          "pronunciation": "أسمبلي لاين"
+        },
+        {
+          "word": "Hydraulic press",
+          "meaning": "مكبس هيدروليكي",
+          "pronunciation": "هايدروليك برس"
+        },
+        {
+          "word": "Production batch",
+          "meaning": "دفعة إنتاج",
+          "pronunciation": "برودكشن باتش"
+        },
+        {
+          "word": "Raw material",
+          "meaning": "مادة خام",
+          "pronunciation": "رو ماتيريال"
+        },
+        {
+          "word": "Workpiece",
+          "meaning": "قطعة قيد التشغيل",
+          "pronunciation": "وورك بيس"
+        },
+        {
+          "word": "Machine tool",
+          "meaning": "آلة تشغيل المعادن",
+          "pronunciation": "ماشين تول"
+        },
+        {
+          "word": "Lathe",
+          "meaning": "مخرطة",
+          "pronunciation": "ليذ"
+        },
+        {
+          "word": "Milling machine",
+          "meaning": "آلة تفريز",
+          "pronunciation": "ميلينج ماشين"
+        },
+        {
+          "word": "Drill press",
+          "meaning": "مثقاب عمودي",
+          "pronunciation": "دريل برس"
+        },
+        {
+          "word": "Welding torch",
+          "meaning": "شعلة لحام",
+          "pronunciation": "ويلدينج تورتش"
+        },
+        {
+          "word": "Soldering iron",
+          "meaning": "كاوية لحام إلكترونيات",
+          "pronunciation": "سولدرينج آيرن"
+        },
+        {
+          "word": "Industrial robot",
+          "meaning": "روبوت صناعي",
+          "pronunciation": "إنداستريال روبوت"
+        },
+        {
+          "word": "Quality inspection",
+          "meaning": "فحص الجودة",
+          "pronunciation": "كوالتي إنسبكشن"
+        },
+        {
+          "word": "Tolerance level",
+          "meaning": "حدود السماحية",
+          "pronunciation": "تولرنس ليفل"
+        },
+        {
+          "word": "Defect rate",
+          "meaning": "معدل العيوب",
+          "pronunciation": "ديفِكت ريت"
+        },
+        {
+          "word": "Maintenance schedule",
+          "meaning": "جدول الصيانة",
+          "pronunciation": "مينتِنَنس سكيدجول"
+        },
+        {
+          "word": "Factory floor",
+          "meaning": "أرضية المصنع / منطقة الإنتاج",
+          "pronunciation": "فاكتوري فلور"
+        },
+        {
+          "word": "Packaging line",
+          "meaning": "خط التعبئة والتغليف",
+          "pronunciation": "باكِجينج لاين"
+        },
+        {
+          "word": "Barcode label",
+          "meaning": "ملصق رمز شريطي",
+          "pronunciation": "باركود ليبل"
+        },
+        {
+          "word": "Finished goods",
+          "meaning": "منتجات تامة الصنع",
+          "pronunciation": "فينِشت جودز"
+        }
+      ]
+    }
+  ]
+}

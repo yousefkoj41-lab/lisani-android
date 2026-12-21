@@ -1,0 +1,188 @@
+{
+  "language": "de",
+  "title": "الأيام والشهور والتواريخ",
+  "style": "DD.MM.YYYY",
+  "weekdays": [
+    {
+      "id": 1,
+      "word": "Montag",
+      "meaning": "الاثنين",
+      "pronunciation": "Montag"
+    },
+    {
+      "id": 2,
+      "word": "Dienstag",
+      "meaning": "الثلاثاء",
+      "pronunciation": "Dienstag"
+    },
+    {
+      "id": 3,
+      "word": "Mittwoch",
+      "meaning": "الأربعاء",
+      "pronunciation": "Mittwoch"
+    },
+    {
+      "id": 4,
+      "word": "Donnerstag",
+      "meaning": "الخميس",
+      "pronunciation": "Donnerstag"
+    },
+    {
+      "id": 5,
+      "word": "Freitag",
+      "meaning": "الجمعة",
+      "pronunciation": "Freitag"
+    },
+    {
+      "id": 6,
+      "word": "Samstag",
+      "meaning": "السبت",
+      "pronunciation": "Samstag"
+    },
+    {
+      "id": 7,
+      "word": "Sonntag",
+      "meaning": "الأحد",
+      "pronunciation": "Sonntag"
+    }
+  ],
+  "months": [
+    {
+      "id": 1,
+      "word": "Januar",
+      "meaning": "يناير",
+      "pronunciation": "Januar"
+    },
+    {
+      "id": 2,
+      "word": "Februar",
+      "meaning": "فبراير",
+      "pronunciation": "Februar"
+    },
+    {
+      "id": 3,
+      "word": "März",
+      "meaning": "مارس",
+      "pronunciation": "März"
+    },
+    {
+      "id": 4,
+      "word": "April",
+      "meaning": "أبريل",
+      "pronunciation": "April"
+    },
+    {
+      "id": 5,
+      "word": "Mai",
+      "meaning": "مايو",
+      "pronunciation": "Mai"
+    },
+    {
+      "id": 6,
+      "word": "Juni",
+      "meaning": "يونيو",
+      "pronunciation": "Juni"
+    },
+    {
+      "id": 7,
+      "word": "Juli",
+      "meaning": "يوليو",
+      "pronunciation": "Juli"
+    },
+    {
+      "id": 8,
+      "word": "August",
+      "meaning": "أغسطس",
+      "pronunciation": "August"
+    },
+    {
+      "id": 9,
+      "word": "September",
+      "meaning": "سبتمبر",
+      "pronunciation": "September"
+    },
+    {
+      "id": 10,
+      "word": "Oktober",
+      "meaning": "أكتوبر",
+      "pronunciation": "Oktober"
+    },
+    {
+      "id": 11,
+      "word": "November",
+      "meaning": "نوفمبر",
+      "pronunciation": "November"
+    },
+    {
+      "id": 12,
+      "word": "Dezember",
+      "meaning": "ديسمبر",
+      "pronunciation": "Dezember"
+    }
+  ],
+  "seasons": [
+    {
+      "word": "Frühling",
+      "meaning": "الربيع",
+      "pronunciation": "Frühling"
+    },
+    {
+      "word": "Sommer",
+      "meaning": "الصيف",
+      "pronunciation": "Sommer"
+    },
+    {
+      "word": "Herbst",
+      "meaning": "الخريف",
+      "pronunciation": "Herbst"
+    },
+    {
+      "word": "Winter",
+      "meaning": "الشتاء",
+      "pronunciation": "Winter"
+    }
+  ],
+  "parts_of_day": [
+    {
+      "word": "Morgen",
+      "meaning": "الصباح",
+      "pronunciation": "Morgen"
+    },
+    {
+      "word": "Nachmittag",
+      "meaning": "بعد الظهر",
+      "pronunciation": "Nachmittag"
+    },
+    {
+      "word": "Abend",
+      "meaning": "المساء",
+      "pronunciation": "Abend"
+    },
+    {
+      "word": "Nacht",
+      "meaning": "الليل",
+      "pronunciation": "Nacht"
+    }
+  ],
+  "date_vocabulary": [
+    {
+      "word": "heute",
+      "meaning": "اليوم",
+      "pronunciation": "heute"
+    },
+    {
+      "word": "morgen",
+      "meaning": "غدًا",
+      "pronunciation": "morgen"
+    },
+    {
+      "word": "gestern",
+      "meaning": "أمس",
+      "pronunciation": "gestern"
+    }
+  ],
+  "ordinal_dates": [],
+  "date_format": "DD.MM.YYYY",
+  "time_vocabulary": [],
+  "examples": []
+}

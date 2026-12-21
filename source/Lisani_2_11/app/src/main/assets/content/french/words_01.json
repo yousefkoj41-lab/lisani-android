@@ -1,0 +1,478 @@
+{
+  "language": "fr",
+  "title": "مفردات أساسية للمبتدئين",
+  "batch": 1,
+  "word_count": 80,
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "التحيات",
+      "emoji": "👋",
+      "words": [
+        {
+          "word": "bonjour",
+          "meaning": "مرحبًا",
+          "pronunciation": "بونجور"
+        },
+        {
+          "word": "bonsoir",
+          "meaning": "مساء الخير",
+          "pronunciation": "بونسوار"
+        },
+        {
+          "word": "salut",
+          "meaning": "أهلًا",
+          "pronunciation": "سالو"
+        },
+        {
+          "word": "merci",
+          "meaning": "شكرًا",
+          "pronunciation": "ميرسي"
+        },
+        {
+          "word": "s’il vous plaît",
+          "meaning": "من فضلك",
+          "pronunciation": "سيل فو بليه"
+        },
+        {
+          "word": "pardon",
+          "meaning": "عذرًا",
+          "pronunciation": "باردون"
+        },
+        {
+          "word": "oui",
+          "meaning": "نعم",
+          "pronunciation": "وي"
+        },
+        {
+          "word": "non",
+          "meaning": "لا",
+          "pronunciation": "نون"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "العائلة",
+      "emoji": "👨‍👩‍👧",
+      "words": [
+        {
+          "word": "la famille",
+          "meaning": "العائلة",
+          "pronunciation": "لا فامي"
+        },
+        {
+          "word": "le père",
+          "meaning": "الأب",
+          "pronunciation": "لو بير"
+        },
+        {
+          "word": "la mère",
+          "meaning": "الأم",
+          "pronunciation": "لا مير"
+        },
+        {
+          "word": "le frère",
+          "meaning": "الأخ",
+          "pronunciation": "لو فرير"
+        },
+        {
+          "word": "la sœur",
+          "meaning": "الأخت",
+          "pronunciation": "لا سور"
+        },
+        {
+          "word": "le fils",
+          "meaning": "الابن",
+          "pronunciation": "لو فيس"
+        },
+        {
+          "word": "la fille",
+          "meaning": "الابنة",
+          "pronunciation": "لا في"
+        },
+        {
+          "word": "les parents",
+          "meaning": "الوالدان",
+          "pronunciation": "ليه باران"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "الطعام",
+      "emoji": "🍎",
+      "words": [
+        {
+          "word": "le pain",
+          "meaning": "الخبز",
+          "pronunciation": "لو بان"
+        },
+        {
+          "word": "l’eau",
+          "meaning": "الماء",
+          "pronunciation": "لو"
+        },
+        {
+          "word": "le lait",
+          "meaning": "الحليب",
+          "pronunciation": "لو لي"
+        },
+        {
+          "word": "le fromage",
+          "meaning": "الجبن",
+          "pronunciation": "لو فروماج"
+        },
+        {
+          "word": "la pomme",
+          "meaning": "التفاحة",
+          "pronunciation": "لا بوم"
+        },
+        {
+          "word": "la banane",
+          "meaning": "الموزة",
+          "pronunciation": "لا بانان"
+        },
+        {
+          "word": "le riz",
+          "meaning": "الأرز",
+          "pronunciation": "لو ري"
+        },
+        {
+          "word": "le poulet",
+          "meaning": "الدجاج",
+          "pronunciation": "لو بوليه"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "المنزل",
+      "emoji": "🏠",
+      "words": [
+        {
+          "word": "la maison",
+          "meaning": "المنزل",
+          "pronunciation": "لا ميزون"
+        },
+        {
+          "word": "la porte",
+          "meaning": "الباب",
+          "pronunciation": "لا بورت"
+        },
+        {
+          "word": "la fenêtre",
+          "meaning": "النافذة",
+          "pronunciation": "لا فونيتر"
+        },
+        {
+          "word": "la chambre",
+          "meaning": "الغرفة",
+          "pronunciation": "لا شامبر"
+        },
+        {
+          "word": "la cuisine",
+          "meaning": "المطبخ",
+          "pronunciation": "لا كويزين"
+        },
+        {
+          "word": "la table",
+          "meaning": "الطاولة",
+          "pronunciation": "لا تابل"
+        },
+        {
+          "word": "la chaise",
+          "meaning": "الكرسي",
+          "pronunciation": "لا شيز"
+        },
+        {
+          "word": "le lit",
+          "meaning": "السرير",
+          "pronunciation": "لو لي"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "title": "المدرسة",
+      "emoji": "🎓",
+      "words": [
+        {
+          "word": "école",
+          "meaning": "مدرسة",
+          "pronunciation": "إيكول"
+        },
+        {
+          "word": "livre",
+          "meaning": "كتاب",
+          "pronunciation": "ليفر"
+        },
+        {
+          "word": "stylo",
+          "meaning": "قلم",
+          "pronunciation": "ستيلو"
+        },
+        {
+          "word": "crayon",
+          "meaning": "قلم رصاص",
+          "pronunciation": "كرايون"
+        },
+        {
+          "word": "cahier",
+          "meaning": "كراسة",
+          "pronunciation": "كاييه"
+        },
+        {
+          "word": "professeur",
+          "meaning": "معلّم",
+          "pronunciation": "بروفسور"
+        },
+        {
+          "word": "élève",
+          "meaning": "طالب",
+          "pronunciation": "إليف"
+        },
+        {
+          "word": "classe",
+          "meaning": "فصل دراسي",
+          "pronunciation": "كلاس"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "السفر",
+      "emoji": "✈️",
+      "words": [
+        {
+          "word": "voyage",
+          "meaning": "رحلة",
+          "pronunciation": "فواياج"
+        },
+        {
+          "word": "aéroport",
+          "meaning": "مطار",
+          "pronunciation": "إيروبور"
+        },
+        {
+          "word": "gare",
+          "meaning": "محطة قطار",
+          "pronunciation": "جار"
+        },
+        {
+          "word": "train",
+          "meaning": "قطار",
+          "pronunciation": "تران"
+        },
+        {
+          "word": "billet",
+          "meaning": "تذكرة",
+          "pronunciation": "بييه"
+        },
+        {
+          "word": "hôtel",
+          "meaning": "فندق",
+          "pronunciation": "أوتيل"
+        },
+        {
+          "word": "passeport",
+          "meaning": "جواز سفر",
+          "pronunciation": "باسبورت"
+        },
+        {
+          "word": "valise",
+          "meaning": "حقيبة سفر",
+          "pronunciation": "فاليز"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "الألوان",
+      "emoji": "🎨",
+      "words": [
+        {
+          "word": "rouge",
+          "meaning": "أحمر",
+          "pronunciation": "روج"
+        },
+        {
+          "word": "bleu",
+          "meaning": "أزرق",
+          "pronunciation": "بلو"
+        },
+        {
+          "word": "vert",
+          "meaning": "أخضر",
+          "pronunciation": "فير"
+        },
+        {
+          "word": "jaune",
+          "meaning": "أصفر",
+          "pronunciation": "جون"
+        },
+        {
+          "word": "noir",
+          "meaning": "أسود",
+          "pronunciation": "نوار"
+        },
+        {
+          "word": "blanc",
+          "meaning": "أبيض",
+          "pronunciation": "بلان"
+        },
+        {
+          "word": "rose",
+          "meaning": "وردي",
+          "pronunciation": "روز"
+        },
+        {
+          "word": "orange",
+          "meaning": "برتقالي",
+          "pronunciation": "أورانج"
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "الأفعال",
+      "emoji": "⚡",
+      "words": [
+        {
+          "word": "être",
+          "meaning": "يكون",
+          "pronunciation": "إيتر"
+        },
+        {
+          "word": "avoir",
+          "meaning": "يملك",
+          "pronunciation": "أفوار"
+        },
+        {
+          "word": "aller",
+          "meaning": "يذهب",
+          "pronunciation": "أليه"
+        },
+        {
+          "word": "faire",
+          "meaning": "يفعل",
+          "pronunciation": "فير"
+        },
+        {
+          "word": "parler",
+          "meaning": "يتحدث",
+          "pronunciation": "بارليه"
+        },
+        {
+          "word": "aimer",
+          "meaning": "يحب",
+          "pronunciation": "إيميه"
+        },
+        {
+          "word": "manger",
+          "meaning": "يأكل",
+          "pronunciation": "مانجيه"
+        },
+        {
+          "word": "boire",
+          "meaning": "يشرب",
+          "pronunciation": "بوار"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "جسم الإنسان",
+      "emoji": "🧍",
+      "words": [
+        {
+          "word": "tête",
+          "meaning": "رأس",
+          "pronunciation": "تيت"
+        },
+        {
+          "word": "œil",
+          "meaning": "عين",
+          "pronunciation": "أوي"
+        },
+        {
+          "word": "oreille",
+          "meaning": "أذن",
+          "pronunciation": "أوري"
+        },
+        {
+          "word": "nez",
+          "meaning": "أنف",
+          "pronunciation": "نيه"
+        },
+        {
+          "word": "bouche",
+          "meaning": "فم",
+          "pronunciation": "بوش"
+        },
+        {
+          "word": "main",
+          "meaning": "يد",
+          "pronunciation": "مان"
+        },
+        {
+          "word": "bras",
+          "meaning": "ذراع",
+          "pronunciation": "برا"
+        },
+        {
+          "word": "pied",
+          "meaning": "قدم",
+          "pronunciation": "بييه"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "الوقت",
+      "emoji": "⏰",
+      "words": [
+        {
+          "word": "aujourd’hui",
+          "meaning": "اليوم",
+          "pronunciation": "أوجوردوي"
+        },
+        {
+          "word": "demain",
+          "meaning": "غدًا",
+          "pronunciation": "دومان"
+        },
+        {
+          "word": "hier",
+          "meaning": "أمس",
+          "pronunciation": "يير"
+        },
+        {
+          "word": "matin",
+          "meaning": "الصباح",
+          "pronunciation": "ماتان"
+        },
+        {
+          "word": "après-midi",
+          "meaning": "بعد الظهر",
+          "pronunciation": "أبري ميدي"
+        },
+        {
+          "word": "soir",
+          "meaning": "المساء",
+          "pronunciation": "سوار"
+        },
+        {
+          "word": "semaine",
+          "meaning": "أسبوع",
+          "pronunciation": "سمين"
+        },
+        {
+          "word": "année",
+          "meaning": "سنة",
+          "pronunciation": "أنيه"
+        }
+      ]
+    }
+  ]
+}

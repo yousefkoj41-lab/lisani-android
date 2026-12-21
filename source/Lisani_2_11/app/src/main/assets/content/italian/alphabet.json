@@ -1,0 +1,210 @@
+[
+  {
+    "letter": "A",
+    "uppercase": "A",
+    "lowercase": "a",
+    "name": "آ",
+    "example": "albero",
+    "meaning": "شجرة"
+  },
+  {
+    "letter": "B",
+    "uppercase": "B",
+    "lowercase": "b",
+    "name": "بي",
+    "example": "barca",
+    "meaning": "قارب"
+  },
+  {
+    "letter": "C",
+    "uppercase": "C",
+    "lowercase": "c",
+    "name": "تشي",
+    "example": "casa",
+    "meaning": "منزل"
+  },
+  {
+    "letter": "D",
+    "uppercase": "D",
+    "lowercase": "d",
+    "name": "دي",
+    "example": "dado",
+    "meaning": "نرد"
+  },
+  {
+    "letter": "E",
+    "uppercase": "E",
+    "lowercase": "e",
+    "name": "إيه",
+    "example": "elefante",
+    "meaning": "فيل"
+  },
+  {
+    "letter": "F",
+    "uppercase": "F",
+    "lowercase": "f",
+    "name": "إفّه",
+    "example": "fiore",
+    "meaning": "زهرة"
+  },
+  {
+    "letter": "G",
+    "uppercase": "G",
+    "lowercase": "g",
+    "name": "جي",
+    "example": "gatto",
+    "meaning": "قطة"
+  },
+  {
+    "letter": "H",
+    "uppercase": "H",
+    "lowercase": "h",
+    "name": "آكّا",
+    "example": "hotel",
+    "meaning": "فندق"
+  },
+  {
+    "letter": "I",
+    "uppercase": "I",
+    "lowercase": "i",
+    "name": "إي",
+    "example": "isola",
+    "meaning": "جزيرة"
+  },
+  {
+    "letter": "L",
+    "uppercase": "L",
+    "lowercase": "l",
+    "name": "إلّه",
+    "example": "luna",
+    "meaning": "قمر"
+  },
+  {
+    "letter": "M",
+    "uppercase": "M",
+    "lowercase": "m",
+    "name": "إمّه",
+    "example": "mano",
+    "meaning": "يد"
+  },
+  {
+    "letter": "N",
+    "uppercase": "N",
+    "lowercase": "n",
+    "name": "إنّه",
+    "example": "nave",
+    "meaning": "سفينة"
+  },
+  {
+    "letter": "O",
+    "uppercase": "O",
+    "lowercase": "o",
+    "name": "أو",
+    "example": "orso",
+    "meaning": "دب"
+  },
+  {
+    "letter": "P",
+    "uppercase": "P",
+    "lowercase": "p",
+    "name": "بي",
+    "example": "pane",
+    "meaning": "خبز"
+  },
+  {
+    "letter": "Q",
+    "uppercase": "Q",
+    "lowercase": "q",
+    "name": "كو",
+    "example": "quadro",
+    "meaning": "لوحة"
+  },
+  {
+    "letter": "R",
+    "uppercase": "R",
+    "lowercase": "r",
+    "name": "إرّه",
+    "example": "rosa",
+    "meaning": "وردة"
+  },
+  {
+    "letter": "S",
+    "uppercase": "S",
+    "lowercase": "s",
+    "name": "إسّه",
+    "example": "sole",
+    "meaning": "شمس"
+  },
+  {
+    "letter": "T",
+    "uppercase": "T",
+    "lowercase": "t",
+    "name": "تي",
+    "example": "tavolo",
+    "meaning": "طاولة"
+  },
+  {
+    "letter": "U",
+    "uppercase": "U",
+    "lowercase": "u",
+    "name": "أو",
+    "example": "uva",
+    "meaning": "عنب"
+  },
+  {
+    "letter": "V",
+    "uppercase": "V",
+    "lowercase": "v",
+    "name": "فو",
+    "example": "vaso",
+    "meaning": "مزهرية"
+  },
+  {
+    "letter": "Z",
+    "uppercase": "Z",
+    "lowercase": "z",
+    "name": "تسيتا",
+    "example": "zaino",
+    "meaning": "حقيبة ظهر"
+  },
+  {
+    "letter": "J",
+    "uppercase": "J",
+    "lowercase": "j",
+    "name": "إي لونجا",
+    "example": "jeans",
+    "meaning": "jeans — حرف يظهر غالبًا في الكلمات الدخيلة: جينز"
+  },
+  {
+    "letter": "K",
+    "uppercase": "K",
+    "lowercase": "k",
+    "name": "كابّا",
+    "example": "kiwi",
+    "meaning": "kiwi — حرف يظهر غالبًا في الكلمات الدخيلة: كيوي"
+  },
+  {
+    "letter": "W",
+    "uppercase": "W",
+    "lowercase": "w",
+    "name": "دوبّيا فو",
+    "example": "weekend",
+    "meaning": "weekend — حرف يظهر غالبًا في الكلمات الدخيلة: عطلة نهاية الأسبوع"
+  },
+  {
+    "letter": "X",
+    "uppercase": "X",
+    "lowercase": "x",
+    "name": "إكس",
+    "example": "xilofono",
+    "meaning": "xilofono — حرف يظهر غالبًا في الكلمات الدخيلة: إكسليفون"
+  },
+  {
+    "letter": "Y",
+    "uppercase": "Y",
+    "lowercase": "y",
+    "name": "إيبسيلون",
+    "example": "yogurt",
+    "meaning": "yogurt — حرف يظهر غالبًا في الكلمات الدخيلة: زبادي"
+  }
+]

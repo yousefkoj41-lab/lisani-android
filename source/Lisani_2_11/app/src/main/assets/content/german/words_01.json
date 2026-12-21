@@ -1,0 +1,478 @@
+{
+  "language": "de",
+  "title": "مفردات أساسية للمبتدئين",
+  "batch": 1,
+  "word_count": 80,
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "التحيات",
+      "emoji": "👋",
+      "words": [
+        {
+          "word": "hallo",
+          "meaning": "مرحبًا",
+          "pronunciation": "هالو"
+        },
+        {
+          "word": "guten Morgen",
+          "meaning": "صباح الخير",
+          "pronunciation": "جوتن مورجن"
+        },
+        {
+          "word": "guten Abend",
+          "meaning": "مساء الخير",
+          "pronunciation": "جوتن آبنت"
+        },
+        {
+          "word": "tschüss",
+          "meaning": "وداعًا",
+          "pronunciation": "تشوس"
+        },
+        {
+          "word": "danke",
+          "meaning": "شكرًا",
+          "pronunciation": "دانكه"
+        },
+        {
+          "word": "bitte",
+          "meaning": "من فضلك / تفضل",
+          "pronunciation": "بيته"
+        },
+        {
+          "word": "ja",
+          "meaning": "نعم",
+          "pronunciation": "يا"
+        },
+        {
+          "word": "nein",
+          "meaning": "لا",
+          "pronunciation": "ناين"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "title": "العائلة",
+      "emoji": "👨‍👩‍👧",
+      "words": [
+        {
+          "word": "die Familie",
+          "meaning": "العائلة",
+          "pronunciation": "دي فاميليه"
+        },
+        {
+          "word": "der Vater",
+          "meaning": "الأب",
+          "pronunciation": "دير فاتر"
+        },
+        {
+          "word": "die Mutter",
+          "meaning": "الأم",
+          "pronunciation": "دي موتر"
+        },
+        {
+          "word": "der Bruder",
+          "meaning": "الأخ",
+          "pronunciation": "دير برودر"
+        },
+        {
+          "word": "die Schwester",
+          "meaning": "الأخت",
+          "pronunciation": "دي شفستر"
+        },
+        {
+          "word": "der Sohn",
+          "meaning": "الابن",
+          "pronunciation": "دير زون"
+        },
+        {
+          "word": "die Tochter",
+          "meaning": "الابنة",
+          "pronunciation": "دي توختر"
+        },
+        {
+          "word": "die Eltern",
+          "meaning": "الوالدان",
+          "pronunciation": "دي إلترن"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "الطعام",
+      "emoji": "🍎",
+      "words": [
+        {
+          "word": "das Brot",
+          "meaning": "الخبز",
+          "pronunciation": "داس بروت"
+        },
+        {
+          "word": "das Wasser",
+          "meaning": "الماء",
+          "pronunciation": "داس فاسر"
+        },
+        {
+          "word": "die Milch",
+          "meaning": "الحليب",
+          "pronunciation": "دي ميلش"
+        },
+        {
+          "word": "der Käse",
+          "meaning": "الجبن",
+          "pronunciation": "دير كيزه"
+        },
+        {
+          "word": "der Apfel",
+          "meaning": "التفاح",
+          "pronunciation": "دير أبفل"
+        },
+        {
+          "word": "die Banane",
+          "meaning": "الموز",
+          "pronunciation": "دي بانانه"
+        },
+        {
+          "word": "der Reis",
+          "meaning": "الأرز",
+          "pronunciation": "دير رايس"
+        },
+        {
+          "word": "das Hähnchen",
+          "meaning": "الدجاج",
+          "pronunciation": "داس هينشن"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "المنزل",
+      "emoji": "🏠",
+      "words": [
+        {
+          "word": "das Haus",
+          "meaning": "المنزل",
+          "pronunciation": "داس هاوس"
+        },
+        {
+          "word": "die Tür",
+          "meaning": "الباب",
+          "pronunciation": "دي تور"
+        },
+        {
+          "word": "das Fenster",
+          "meaning": "النافذة",
+          "pronunciation": "داس فنستر"
+        },
+        {
+          "word": "das Zimmer",
+          "meaning": "الغرفة",
+          "pronunciation": "داس تسيمر"
+        },
+        {
+          "word": "die Küche",
+          "meaning": "المطبخ",
+          "pronunciation": "دي كويخه"
+        },
+        {
+          "word": "der Tisch",
+          "meaning": "الطاولة",
+          "pronunciation": "دير تيش"
+        },
+        {
+          "word": "der Stuhl",
+          "meaning": "الكرسي",
+          "pronunciation": "دير شتول"
+        },
+        {
+          "word": "das Bett",
+          "meaning": "السرير",
+          "pronunciation": "داس بيت"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "title": "المدرسة",
+      "emoji": "🎓",
+      "words": [
+        {
+          "word": "die Schule",
+          "meaning": "مدرسة",
+          "pronunciation": "دي شوله"
+        },
+        {
+          "word": "das Buch",
+          "meaning": "كتاب",
+          "pronunciation": "داس بوخ"
+        },
+        {
+          "word": "der Stift",
+          "meaning": "قلم",
+          "pronunciation": "دير شتفت"
+        },
+        {
+          "word": "der Bleistift",
+          "meaning": "قلم رصاص",
+          "pronunciation": "دير بلاي شتفت"
+        },
+        {
+          "word": "das Heft",
+          "meaning": "كراسة",
+          "pronunciation": "داس هفت"
+        },
+        {
+          "word": "der Lehrer",
+          "meaning": "معلّم",
+          "pronunciation": "دير ليرر"
+        },
+        {
+          "word": "der Schüler",
+          "meaning": "طالب",
+          "pronunciation": "دير شولر"
+        },
+        {
+          "word": "die Klasse",
+          "meaning": "فصل",
+          "pronunciation": "دي كلاسه"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "السفر",
+      "emoji": "✈️",
+      "words": [
+        {
+          "word": "die Reise",
+          "meaning": "رحلة",
+          "pronunciation": "دي رايزه"
+        },
+        {
+          "word": "der Flughafen",
+          "meaning": "مطار",
+          "pronunciation": "دير فلوغهافن"
+        },
+        {
+          "word": "der Bahnhof",
+          "meaning": "محطة قطار",
+          "pronunciation": "دير بانهوف"
+        },
+        {
+          "word": "der Zug",
+          "meaning": "قطار",
+          "pronunciation": "دير تسوج"
+        },
+        {
+          "word": "die Fahrkarte",
+          "meaning": "تذكرة",
+          "pronunciation": "دي فاركارته"
+        },
+        {
+          "word": "das Hotel",
+          "meaning": "فندق",
+          "pronunciation": "داس هوتيل"
+        },
+        {
+          "word": "der Pass",
+          "meaning": "جواز سفر",
+          "pronunciation": "دير باس"
+        },
+        {
+          "word": "der Koffer",
+          "meaning": "حقيبة سفر",
+          "pronunciation": "دير كوفر"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "الألوان",
+      "emoji": "🎨",
+      "words": [
+        {
+          "word": "rot",
+          "meaning": "أحمر",
+          "pronunciation": "روت"
+        },
+        {
+          "word": "blau",
+          "meaning": "أزرق",
+          "pronunciation": "بلاو"
+        },
+        {
+          "word": "grün",
+          "meaning": "أخضر",
+          "pronunciation": "جرون"
+        },
+        {
+          "word": "gelb",
+          "meaning": "أصفر",
+          "pronunciation": "جيلب"
+        },
+        {
+          "word": "schwarz",
+          "meaning": "أسود",
+          "pronunciation": "شفارتس"
+        },
+        {
+          "word": "weiß",
+          "meaning": "أبيض",
+          "pronunciation": "فايس"
+        },
+        {
+          "word": "rosa",
+          "meaning": "وردي",
+          "pronunciation": "روزا"
+        },
+        {
+          "word": "orange",
+          "meaning": "برتقالي",
+          "pronunciation": "أورانج"
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "الأفعال",
+      "emoji": "⚡",
+      "words": [
+        {
+          "word": "sein",
+          "meaning": "يكون",
+          "pronunciation": "زاين"
+        },
+        {
+          "word": "haben",
+          "meaning": "يملك",
+          "pronunciation": "هابن"
+        },
+        {
+          "word": "gehen",
+          "meaning": "يذهب",
+          "pronunciation": "جيهن"
+        },
+        {
+          "word": "machen",
+          "meaning": "يفعل",
+          "pronunciation": "ماخن"
+        },
+        {
+          "word": "sprechen",
+          "meaning": "يتحدث",
+          "pronunciation": "شبريخن"
+        },
+        {
+          "word": "lieben",
+          "meaning": "يحب",
+          "pronunciation": "ليبن"
+        },
+        {
+          "word": "essen",
+          "meaning": "يأكل",
+          "pronunciation": "إسن"
+        },
+        {
+          "word": "trinken",
+          "meaning": "يشرب",
+          "pronunciation": "ترينكن"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "جسم الإنسان",
+      "emoji": "🧍",
+      "words": [
+        {
+          "word": "der Kopf",
+          "meaning": "رأس",
+          "pronunciation": "دير كوبف"
+        },
+        {
+          "word": "das Auge",
+          "meaning": "عين",
+          "pronunciation": "داس آوجه"
+        },
+        {
+          "word": "das Ohr",
+          "meaning": "أذن",
+          "pronunciation": "داس أور"
+        },
+        {
+          "word": "die Nase",
+          "meaning": "أنف",
+          "pronunciation": "دي نازه"
+        },
+        {
+          "word": "der Mund",
+          "meaning": "فم",
+          "pronunciation": "دير مونت"
+        },
+        {
+          "word": "die Hand",
+          "meaning": "يد",
+          "pronunciation": "دي هانت"
+        },
+        {
+          "word": "der Arm",
+          "meaning": "ذراع",
+          "pronunciation": "دير آرم"
+        },
+        {
+          "word": "der Fuß",
+          "meaning": "قدم",
+          "pronunciation": "دير فوس"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "title": "الوقت",
+      "emoji": "⏰",
+      "words": [
+        {
+          "word": "heute",
+          "meaning": "اليوم",
+          "pronunciation": "هويته"
+        },
+        {
+          "word": "morgen",
+          "meaning": "غدًا",
+          "pronunciation": "مورجن"
+        },
+        {
+          "word": "gestern",
+          "meaning": "أمس",
+          "pronunciation": "جيسترن"
+        },
+        {
+          "word": "der Morgen",
+          "meaning": "الصباح",
+          "pronunciation": "دير مورجن"
+        },
+        {
+          "word": "der Nachmittag",
+          "meaning": "بعد الظهر",
+          "pronunciation": "دير ناخميتاج"
+        },
+        {
+          "word": "der Abend",
+          "meaning": "المساء",
+          "pronunciation": "دير آبنت"
+        },
+        {
+          "word": "die Woche",
+          "meaning": "أسبوع",
+          "pronunciation": "دي فوخه"
+        },
+        {
+          "word": "das Jahr",
+          "meaning": "سنة",
+          "pronunciation": "داس يار"
+        }
+      ]
+    }
+  ]
+}

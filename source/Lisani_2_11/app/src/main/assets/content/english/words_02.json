@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "English Vocabulary - Additional Words Batch 02",
+  "batch": 2,
+  "word_count": 200,
+  "categories": [
+    {
+      "id": "weather_climate",
+      "title": "الطقس والمناخ",
+      "emoji": "🌦️",
+      "words": [
+        {
+          "word": "Weather",
+          "meaning": "الطقس",
+          "pronunciation": "ويذَر"
+        },
+        {
+          "word": "Temperature",
+          "meaning": "درجة الحرارة",
+          "pronunciation": "تمبرَتشر"
+        },
+        {
+          "word": "Forecast",
+          "meaning": "توقعات الطقس",
+          "pronunciation": "فوركاست"
+        },
+        {
+          "word": "Sunny",
+          "meaning": "مشمس",
+          "pronunciation": "سَني"
+        },
+        {
+          "word": "Cloudy",
+          "meaning": "غائم",
+          "pronunciation": "كلاودي"
+        },
+        {
+          "word": "Rainy",
+          "meaning": "ممطر",
+          "pronunciation": "ريني"
+        },
+        {
+          "word": "Windy",
+          "meaning": "عاصف بالرياح",
+          "pronunciation": "ويندي"
+        },
+        {
+          "word": "Storm",
+          "meaning": "عاصفة",
+          "pronunciation": "ستورم"
+        },
+        {
+          "word": "Thunder",
+          "meaning": "رعد",
+          "pronunciation": "ثَندر"
+        },
+        {
+          "word": "Lightning",
+          "meaning": "برق",
+          "pronunciation": "لايتنينج"
+        },
+        {
+          "word": "Snow",
+          "meaning": "ثلج",
+          "pronunciation": "سنو"
+        },
+        {
+          "word": "Fog",
+          "meaning": "ضباب",
+          "pronunciation": "فوج"
+        },
+        {
+          "word": "Humidity",
+          "meaning": "رطوبة",
+          "pronunciation": "هيوميديتي"
+        },
+        {
+          "word": "Celsius",
+          "meaning": "درجة مئوية",
+          "pronunciation": "سيلسيوس"
+        },
+        {
+          "word": "Climate",
+          "meaning": "مناخ",
+          "pronunciation": "كلايمت"
+        },
+        {
+          "word": "Breeze",
+          "meaning": "نسيم",
+          "pronunciation": "بريز"
+        },
+        {
+          "word": "Hurricane",
+          "meaning": "إعصار",
+          "pronunciation": "هَريكين"
+        },
+        {
+          "word": "Drought",
+          "meaning": "جفاف",
+          "pronunciation": "دراوت"
+        },
+        {
+          "word": "Flood",
+          "meaning": "فيضان",
+          "pronunciation": "فلَد"
+        },
+        {
+          "word": "Hail",
+          "meaning": "بَرَد",
+          "pronunciation": "هيل"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "البيئة والطاقة",
+      "emoji": "🌍",
+      "words": [
+        {
+          "word": "Environment",
+          "meaning": "البيئة",
+          "pronunciation": "إنفايرونمنت"
+        },
+        {
+          "word": "Pollution",
+          "meaning": "تلوث",
+          "pronunciation": "بولوشن"
+        },
+        {
+          "word": "Recycling",
+          "meaning": "إعادة التدوير",
+          "pronunciation": "ريسايكلينج"
+        },
+        {
+          "word": "Waste",
+          "meaning": "نفايات",
+          "pronunciation": "ويست"
+        },
+        {
+          "word": "Litter",
+          "meaning": "قمامة ملقاة",
+          "pronunciation": "ليتر"
+        },
+        {
+          "word": "Plastic",
+          "meaning": "بلاستيك",
+          "pronunciation": "بلاستيك"
+        },
+        {
+          "word": "Paper",
+          "meaning": "ورق",
+          "pronunciation": "بيبر"
+        },
+        {
+          "word": "Glass",
+          "meaning": "زجاج",
+          "pronunciation": "جلاس"
+        },
+        {
+          "word": "Metal",
+          "meaning": "معدن",
+          "pronunciation": "ميتل"
+        },
+        {
+          "word": "Energy",
+          "meaning": "طاقة",
+          "pronunciation": "إنرجي"
+        },
+        {
+          "word": "Electricity",
+          "meaning": "كهرباء",
+          "pronunciation": "إلكتريسِتي"
+        },
+        {
+          "word": "Solar power",
+          "meaning": "طاقة شمسية",
+          "pronunciation": "سولَر باور"
+        },
+        {
+          "word": "Wind power",
+          "meaning": "طاقة الرياح",
+          "pronunciation": "ويند باور"
+        },
+        {
+          "word": "Fuel",
+          "meaning": "وقود",
+          "pronunciation": "فيول"
+        },
+        {
+          "word": "Smoke",
+          "meaning": "دخان",
+          "pronunciation": "سموك"
+        },
+        {
+          "word": "Oxygen",
+          "meaning": "أكسجين",
+          "pronunciation": "أوكسِجن"
+        },
+        {
+          "word": "Carbon dioxide",
+          "meaning": "ثاني أكسيد الكربون",
+          "pronunciation": "كاربُن داي أوكسايد"
+        },
+        {
+          "word": "Wildlife",
+          "meaning": "الحياة البرية",
+          "pronunciation": "وايلد لايف"
+        },
+        {
+          "word": "Forest",
+          "meaning": "غابة",
+          "pronunciation": "فورست"
+        },
+        {
+          "word": "Conservation",
+          "meaning": "حماية الموارد الطبيعية",
+          "pronunciation": "كونسِرفيشن"
+        }
+      ]
+    },
+    {
+      "id": "health_care",
+      "title": "الصحة والرعاية الطبية",
+      "emoji": "🩺",
+      "words": [
+        {
+          "word": "Health",
+          "meaning": "الصحة",
+          "pronunciation": "هيلث"
+        },
+        {
+          "word": "Illness",
+          "meaning": "اعتلال أو مرض",
+          "pronunciation": "إلنس"
+        },
+        {
+          "word": "Disease",
+          "meaning": "مرض",
+          "pronunciation": "ديزيز"
+        },
+        {
+          "word": "Fever",
+          "meaning": "حمّى",
+          "pronunciation": "فيفَر"
+        },
+        {
+          "word": "Cough",
+          "meaning": "سعال",
+          "pronunciation": "كوف"
+        },
+        {
+          "word": "Headache",
+          "meaning": "صداع",
+          "pronunciation": "هيد إيك"
+        },
+        {
+          "word": "Toothache",
+          "meaning": "ألم الأسنان",
+          "pronunciation": "توث إيك"
+        },
+        {
+          "word": "Pain",
+          "meaning": "ألم",
+          "pronunciation": "بين"
+        },
+        {
+          "word": "Symptom",
+          "meaning": "عَرَض مرضي",
+          "pronunciation": "سيمبتَم"
+        },
+        {
+          "word": "Treatment",
+          "meaning": "علاج",
+          "pronunciation": "تريتمنت"
+        },
+        {
+          "word": "Appointment",
+          "meaning": "موعد",
+          "pronunciation": "أبوينتمنت"
+        },
+        {
+          "word": "Clinic",
+          "meaning": "عيادة",
+          "pronunciation": "كلينيك"
+        },
+        {
+          "word": "Emergency",
+          "meaning": "حالة طارئة",
+          "pronunciation": "إميرجنسي"
+        },
+        {
+          "word": "Ambulance",
+          "meaning": "سيارة إسعاف",
+          "pronunciation": "أمبيولانس"
+        },
+        {
+          "word": "Nausea",
+          "meaning": "غثيان",
+          "pronunciation": "نوزيا"
+        },
+        {
+          "word": "Surgeon",
+          "meaning": "جرّاح",
+          "pronunciation": "سيرجن"
+        },
+        {
+          "word": "Dentist",
+          "meaning": "طبيب أسنان",
+          "pronunciation": "دينتست"
+        },
+        {
+          "word": "Prescription",
+          "meaning": "روشتة طبية",
+          "pronunciation": "بريسْكريبشن"
+        },
+        {
+          "word": "Bandage",
+          "meaning": "ضمادة",
+          "pronunciation": "باندج"
+        },
+        {
+          "word": "Recovery",
+          "meaning": "التعافي",
+          "pronunciation": "ريكَفَري"
+        }
+      ]
+    },
+    {
+      "id": "finance_banking",
+      "title": "البنوك والمال",
+      "emoji": "🏦",
+      "words": [
+        {
+          "word": "Account",
+          "meaning": "حساب",
+          "pronunciation": "أكاونت"
+        },
+        {
+          "word": "Account balance",
+          "meaning": "رصيد الحساب",
+          "pronunciation": "أكاونت بالانس"
+        },
+        {
+          "word": "Deposit",
+          "meaning": "إيداع",
+          "pronunciation": "ديبوزيت"
+        },
+        {
+          "word": "Withdrawal",
+          "meaning": "سحب نقدي",
+          "pronunciation": "ويذدرول"
+        },
+        {
+          "word": "Transfer",
+          "meaning": "تحويل",
+          "pronunciation": "ترانسفِر"
+        },
+        {
+          "word": "Loan",
+          "meaning": "قرض",
+          "pronunciation": "لون"
+        },
+        {
+          "word": "Debt",
+          "meaning": "دَيْن",
+          "pronunciation": "ديت"
+        },
+        {
+          "word": "Interest",
+          "meaning": "فائدة مالية",
+          "pronunciation": "إنترست"
+        },
+        {
+          "word": "Budget",
+          "meaning": "ميزانية",
+          "pronunciation": "بَجِت"
+        },
+        {
+          "word": "Expense",
+          "meaning": "مصروف",
+          "pronunciation": "إكسبِنس"
+        },
+        {
+          "word": "Income",
+          "meaning": "دخل",
+          "pronunciation": "إنكَم"
+        },
+        {
+          "word": "Savings",
+          "meaning": "مدخرات",
+          "pronunciation": "سيفينجز"
+        },
+        {
+          "word": "Credit card",
+          "meaning": "بطاقة ائتمان",
+          "pronunciation": "كريدت كارد"
+        },
+        {
+          "word": "Debit card",
+          "meaning": "بطاقة خصم مباشر",
+          "pronunciation": "ديبت كارد"
+        },
+        {
+          "word": "ATM",
+          "meaning": "ماكينة صراف آلي",
+          "pronunciation": "إيه تي إم"
+        },
+        {
+          "word": "Exchange rate",
+          "meaning": "سعر الصرف",
+          "pronunciation": "إكسشينج ريت"
+        },
+        {
+          "word": "Currency",
+          "meaning": "عملة",
+          "pronunciation": "كارنسي"
+        },
+        {
+          "word": "Tax",
+          "meaning": "ضريبة",
+          "pronunciation": "تاكس"
+        },
+        {
+          "word": "Invoice",
+          "meaning": "فاتورة",
+          "pronunciation": "إنفويس"
+        },
+        {
+          "word": "Mortgage",
+          "meaning": "قرض عقاري",
+          "pronunciation": "مورتجِج"
+        }
+      ]
+    },
+    {
+      "id": "education_learning",
+      "title": "التعليم والدراسة",
+      "emoji": "🎓",
+      "words": [
+        {
+          "word": "University",
+          "meaning": "جامعة",
+          "pronunciation": "يونيفيرسيتي"
+        },
+        {
+          "word": "College",
+          "meaning": "كلية",
+          "pronunciation": "كولِج"
+        },
+        {
+          "word": "Degree",
+          "meaning": "درجة علمية",
+          "pronunciation": "دجري"
+        },
+        {
+          "word": "Subject",
+          "meaning": "مادة دراسية",
+          "pronunciation": "سَبجِكت"
+        },
+        {
+          "word": "Course",
+          "meaning": "مقرر أو دورة",
+          "pronunciation": "كورس"
+        },
+        {
+          "word": "Semester",
+          "meaning": "فصل دراسي",
+          "pronunciation": "سِمِستر"
+        },
+        {
+          "word": "Lecture",
+          "meaning": "محاضرة",
+          "pronunciation": "ليكشر"
+        },
+        {
+          "word": "Assignment",
+          "meaning": "واجب دراسي",
+          "pronunciation": "أساينمنت"
+        },
+        {
+          "word": "Exam",
+          "meaning": "امتحان",
+          "pronunciation": "إجزام"
+        },
+        {
+          "word": "Grade",
+          "meaning": "درجة أو تقدير",
+          "pronunciation": "جريد"
+        },
+        {
+          "word": "Certificate",
+          "meaning": "شهادة",
+          "pronunciation": "سيرتيفيكيت"
+        },
+        {
+          "word": "Scholarship",
+          "meaning": "منحة دراسية",
+          "pronunciation": "سكولَرشيب"
+        },
+        {
+          "word": "Tuition fee",
+          "meaning": "رسوم الدراسة",
+          "pronunciation": "تيويشن في"
+        },
+        {
+          "word": "Research",
+          "meaning": "بحث علمي",
+          "pronunciation": "ريسيرتش"
+        },
+        {
+          "word": "Laboratory",
+          "meaning": "معمل",
+          "pronunciation": "لابوراتوري"
+        },
+        {
+          "word": "Experiment",
+          "meaning": "تجربة",
+          "pronunciation": "إكسبيريمينت"
+        },
+        {
+          "word": "Theory",
+          "meaning": "نظرية",
+          "pronunciation": "ثيوري"
+        },
+        {
+          "word": "Knowledge",
+          "meaning": "معرفة",
+          "pronunciation": "نولِج"
+        },
+        {
+          "word": "Attendance",
+          "meaning": "حضور",
+          "pronunciation": "أتيندَنس"
+        },
+        {
+          "word": "Graduation",
+          "meaning": "تخرّج",
+          "pronunciation": "جرادجويشن"
+        }
+      ]
+    },
+    {
+      "id": "arts_culture",
+      "title": "الفنون والثقافة",
+      "emoji": "🎭",
+      "words": [
+        {
+          "word": "Art",
+          "meaning": "فن",
+          "pronunciation": "آرت"
+        },
+        {
+          "word": "Painting",
+          "meaning": "لوحة فنية أو رسم",
+          "pronunciation": "بينتينج"
+        },
+        {
+          "word": "Sculpture",
+          "meaning": "نحت أو تمثال",
+          "pronunciation": "سكَلبتشر"
+        },
+        {
+          "word": "Exhibition",
+          "meaning": "معرض",
+          "pronunciation": "إكزيبيشن"
+        },
+        {
+          "word": "Gallery",
+          "meaning": "قاعة عرض فني",
+          "pronunciation": "جالَري"
+        },
+        {
+          "word": "Portrait",
+          "meaning": "صورة شخصية مرسومة",
+          "pronunciation": "بورترِت"
+        },
+        {
+          "word": "Landscape",
+          "meaning": "منظر طبيعي",
+          "pronunciation": "لاندسكيب"
+        },
+        {
+          "word": "Actor",
+          "meaning": "ممثل",
+          "pronunciation": "آكتور"
+        },
+        {
+          "word": "Actress",
+          "meaning": "ممثلة",
+          "pronunciation": "أكتْرِس"
+        },
+        {
+          "word": "Director",
+          "meaning": "مخرج",
+          "pronunciation": "دايركتور"
+        },
+        {
+          "word": "Audience",
+          "meaning": "جمهور",
+          "pronunciation": "أودينس"
+        },
+        {
+          "word": "Performance",
+          "meaning": "عرض أو أداء",
+          "pronunciation": "بيرفورمنس"
+        },
+        {
+          "word": "Concert",
+          "meaning": "حفل موسيقي",
+          "pronunciation": "كونسيرت"
+        },
+        {
+          "word": "Orchestra",
+          "meaning": "فرقة موسيقية",
+          "pronunciation": "أوركسترا"
+        },
+        {
+          "word": "Instrument",
+          "meaning": "آلة موسيقية",
+          "pronunciation": "إنسترومنت"
+        },
+        {
+          "word": "Guitar",
+          "meaning": "جيتار",
+          "pronunciation": "جيتار"
+        },
+        {
+          "word": "Violin",
+          "meaning": "كمان",
+          "pronunciation": "فايلِن"
+        },
+        {
+          "word": "Piano",
+          "meaning": "بيانو",
+          "pronunciation": "بيانو"
+        },
+        {
+          "word": "Melody",
+          "meaning": "لحن",
+          "pronunciation": "ميلودي"
+        },
+        {
+          "word": "Rhythm",
+          "meaning": "إيقاع",
+          "pronunciation": "ريذَم"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "العلوم والاكتشاف",
+      "emoji": "🔬",
+      "words": [
+        {
+          "word": "Science",
+          "meaning": "علم",
+          "pronunciation": "ساينس"
+        },
+        {
+          "word": "Physics",
+          "meaning": "فيزياء",
+          "pronunciation": "فيزكس"
+        },
+        {
+          "word": "Chemistry",
+          "meaning": "كيمياء",
+          "pronunciation": "كيمستري"
+        },
+        {
+          "word": "Biology",
+          "meaning": "علم الأحياء",
+          "pronunciation": "بايولوجي"
+        },
+        {
+          "word": "Astronomy",
+          "meaning": "علم الفلك",
+          "pronunciation": "أسترونَمي"
+        },
+        {
+          "word": "Planet",
+          "meaning": "كوكب",
+          "pronunciation": "بلانِت"
+        },
+        {
+          "word": "Galaxy",
+          "meaning": "مجرة",
+          "pronunciation": "جالاكسي"
+        },
+        {
+          "word": "Universe",
+          "meaning": "الكون",
+          "pronunciation": "يونيفيرس"
+        },
+        {
+          "word": "Atom",
+          "meaning": "ذرة",
+          "pronunciation": "آتَم"
+        },
+        {
+          "word": "Molecule",
+          "meaning": "جزيء",
+          "pronunciation": "موليكيول"
+        },
+        {
+          "word": "Gravity",
+          "meaning": "جاذبية",
+          "pronunciation": "جرافِتي"
+        },
+        {
+          "word": "Force",
+          "meaning": "قوة",
+          "pronunciation": "فورس"
+        },
+        {
+          "word": "Motion",
+          "meaning": "حركة",
+          "pronunciation": "موشن"
+        },
+        {
+          "word": "Matter",
+          "meaning": "مادة",
+          "pronunciation": "ماتر"
+        },
+        {
+          "word": "Cell",
+          "meaning": "خلية",
+          "pronunciation": "سيل"
+        },
+        {
+          "word": "Organism",
+          "meaning": "كائن حي",
+          "pronunciation": "أورجَنِزم"
+        },
+        {
+          "word": "Evolution",
+          "meaning": "تطور",
+          "pronunciation": "إيفولوشن"
+        },
+        {
+          "word": "Microscope",
+          "meaning": "مجهر",
+          "pronunciation": "مايكروسكوب"
+        },
+        {
+          "word": "Telescope",
+          "meaning": "تلسكوب",
+          "pronunciation": "تيلسكوب"
+        },
+        {
+          "word": "Satellite",
+          "meaning": "قمر صناعي",
+          "pronunciation": "ساتلايت"
+        }
+      ]
+    },
+    {
+      "id": "digital_life",
+      "title": "الحياة الرقمية",
+      "emoji": "📱",
+      "words": [
+        {
+          "word": "Software",
+          "meaning": "برمجيات",
+          "pronunciation": "سوفت وير"
+        },
+        {
+          "word": "Hardware",
+          "meaning": "مكونات الحاسوب المادية",
+          "pronunciation": "هارد وير"
+        },
+        {
+          "word": "Program",
+          "meaning": "برنامج",
+          "pronunciation": "بروجرام"
+        },
+        {
+          "word": "Code",
+          "meaning": "شفرة برمجية",
+          "pronunciation": "كود"
+        },
+        {
+          "word": "Database",
+          "meaning": "قاعدة بيانات",
+          "pronunciation": "داتابيس"
+        },
+        {
+          "word": "File",
+          "meaning": "ملف",
+          "pronunciation": "فايل"
+        },
+        {
+          "word": "Folder",
+          "meaning": "مجلد",
+          "pronunciation": "فولدر"
+        },
+        {
+          "word": "Settings",
+          "meaning": "إعدادات",
+          "pronunciation": "سيتينجز"
+        },
+        {
+          "word": "Update",
+          "meaning": "تحديث",
+          "pronunciation": "أبديت"
+        },
+        {
+          "word": "Version",
+          "meaning": "إصدار أو نسخة",
+          "pronunciation": "فيرجن"
+        },
+        {
+          "word": "Network",
+          "meaning": "شبكة",
+          "pronunciation": "نتوورك"
+        },
+        {
+          "word": "Wi-Fi",
+          "meaning": "واي فاي",
+          "pronunciation": "واي فاي"
+        },
+        {
+          "word": "Bluetooth",
+          "meaning": "بلوتوث",
+          "pronunciation": "بلوتوث"
+        },
+        {
+          "word": "Notification",
+          "meaning": "إشعار",
+          "pronunciation": "نوتيفيكيشن"
+        },
+        {
+          "word": "Privacy",
+          "meaning": "خصوصية",
+          "pronunciation": "برايفسي"
+        },
+        {
+          "word": "Security",
+          "meaning": "أمان",
+          "pronunciation": "سيكيوريتي"
+        },
+        {
+          "word": "Backup",
+          "meaning": "نسخة احتياطية",
+          "pronunciation": "باك أب"
+        },
+        {
+          "word": "Storage",
+          "meaning": "مساحة تخزين",
+          "pronunciation": "ستورِج"
+        },
+        {
+          "word": "Smartphone",
+          "meaning": "هاتف ذكي",
+          "pronunciation": "سمارت فون"
+        },
+        {
+          "word": "Browser",
+          "meaning": "متصفح إنترنت",
+          "pronunciation": "براوزر"
+        }
+      ]
+    },
+    {
+      "id": "social_relationships",
+      "title": "العلاقات والتواصل الاجتماعي",
+      "emoji": "🤝",
+      "words": [
+        {
+          "word": "Neighbor",
+          "meaning": "جار",
+          "pronunciation": "نيبَر"
+        },
+        {
+          "word": "Stranger",
+          "meaning": "شخص غريب",
+          "pronunciation": "سترينجر"
+        },
+        {
+          "word": "Guest",
+          "meaning": "ضيف",
+          "pronunciation": "جيست"
+        },
+        {
+          "word": "Host",
+          "meaning": "مضيف",
+          "pronunciation": "هوست"
+        },
+        {
+          "word": "Invitation",
+          "meaning": "دعوة",
+          "pronunciation": "إنفيتيشن"
+        },
+        {
+          "word": "Party",
+          "meaning": "حفلة",
+          "pronunciation": "بارتي"
+        },
+        {
+          "word": "Wedding",
+          "meaning": "حفل زفاف",
+          "pronunciation": "ويدينج"
+        },
+        {
+          "word": "Marriage",
+          "meaning": "زواج",
+          "pronunciation": "مارِج"
+        },
+        {
+          "word": "Friendship",
+          "meaning": "صداقة",
+          "pronunciation": "فريندشيب"
+        },
+        {
+          "word": "Relationship",
+          "meaning": "علاقة",
+          "pronunciation": "ريليشنشيب"
+        },
+        {
+          "word": "Conversation",
+          "meaning": "محادثة",
+          "pronunciation": "كونفرسيشن"
+        },
+        {
+          "word": "Greeting",
+          "meaning": "تحية",
+          "pronunciation": "جريتنج"
+        },
+        {
+          "word": "Compliment",
+          "meaning": "مجاملة",
+          "pronunciation": "كومبليمنت"
+        },
+        {
+          "word": "Advice",
+          "meaning": "نصيحة",
+          "pronunciation": "أدفايس"
+        },
+        {
+          "word": "Promise",
+          "meaning": "وعد",
+          "pronunciation": "برومِس"
+        },
+        {
+          "word": "Secret",
+          "meaning": "سر",
+          "pronunciation": "سيكرت"
+        },
+        {
+          "word": "Argument",
+          "meaning": "جدال",
+          "pronunciation": "أرجومنت"
+        },
+        {
+          "word": "Apology",
+          "meaning": "اعتذار",
+          "pronunciation": "أبولوجي"
+        },
+        {
+          "word": "Respect",
+          "meaning": "احترام",
+          "pronunciation": "ريسبِكت"
+        },
+        {
+          "word": "Trust",
+          "meaning": "ثقة",
+          "pronunciation": "ترست"
+        }
+      ]
+    },
+    {
+      "id": "useful_verbs",
+      "title": "أفعال مفيدة",
+      "emoji": "⚡",
+      "words": [
+        {
+          "word": "Accept",
+          "meaning": "يقبل",
+          "pronunciation": "أكسِبت"
+        },
+        {
+          "word": "Agree",
+          "meaning": "يوافق",
+          "pronunciation": "أجري"
+        },
+        {
+          "word": "Allow",
+          "meaning": "يسمح",
+          "pronunciation": "ألاو"
+        },
+        {
+          "word": "Avoid",
+          "meaning": "يتجنب",
+          "pronunciation": "أفويد"
+        },
+        {
+          "word": "Borrow",
+          "meaning": "يستعير",
+          "pronunciation": "بارو"
+        },
+        {
+          "word": "Lend",
+          "meaning": "يُقرض أو يُعير",
+          "pronunciation": "لِند"
+        },
+        {
+          "word": "Build",
+          "meaning": "يبني",
+          "pronunciation": "بيلد"
+        },
+        {
+          "word": "Create",
+          "meaning": "ينشئ أو يبتكر",
+          "pronunciation": "كرييت"
+        },
+        {
+          "word": "Discover",
+          "meaning": "يكتشف",
+          "pronunciation": "ديسكَفَر"
+        },
+        {
+          "word": "Explain",
+          "meaning": "يشرح",
+          "pronunciation": "إكسبلين"
+        },
+        {
+          "word": "Improve",
+          "meaning": "يحسّن",
+          "pronunciation": "إمبروف"
+        },
+        {
+          "word": "Increase",
+          "meaning": "يزيد",
+          "pronunciation": "إنكريس"
+        },
+        {
+          "word": "Reduce",
+          "meaning": "يقلل",
+          "pronunciation": "ريديوس"
+        },
+        {
+          "word": "Repair",
+          "meaning": "يصلح",
+          "pronunciation": "ريبير"
+        },
+        {
+          "word": "Solve",
+          "meaning": "يحل",
+          "pronunciation": "سولف"
+        },
+        {
+          "word": "Suggest",
+          "meaning": "يقترح",
+          "pronunciation": "سَجِست"
+        },
+        {
+          "word": "Support",
+          "meaning": "يدعم",
+          "pronunciation": "سابورت"
+        },
+        {
+          "word": "Protect",
+          "meaning": "يحمي",
+          "pronunciation": "بروتِكت"
+        },
+        {
+          "word": "Deliver",
+          "meaning": "يوصل أو يسلّم",
+          "pronunciation": "ديليفَر"
+        },
+        {
+          "word": "Develop",
+          "meaning": "يطوّر",
+          "pronunciation": "ديفيلوب"
+        }
+      ]
+    }
+  ],
+  "note_ar": "النطق المكتوب بالعربية تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الإنجليزي داخل التطبيق لسماع النطق الأصلي."
+}

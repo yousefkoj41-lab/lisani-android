@@ -1,0 +1,153 @@
+
+{
+  "language": "fr",
+  "title": "الأرقام الفرنسية",
+  "number_system": "decimal",
+  "style": "French from France",
+  "zero": {
+    "number": 0,
+    "word": "Zéro",
+    "meaning": "صفر",
+    "pronunciation": "زيرو"
+  },
+  "units": [
+    {"number": 1, "word": "Un", "meaning": "واحد", "pronunciation": "آن"},
+    {"number": 2, "word": "Deux", "meaning": "اثنان", "pronunciation": "دو"},
+    {"number": 3, "word": "Trois", "meaning": "ثلاثة", "pronunciation": "تروا"},
+    {"number": 4, "word": "Quatre", "meaning": "أربعة", "pronunciation": "كاتر"},
+    {"number": 5, "word": "Cinq", "meaning": "خمسة", "pronunciation": "سانك"},
+    {"number": 6, "word": "Six", "meaning": "ستة", "pronunciation": "سيس"},
+    {"number": 7, "word": "Sept", "meaning": "سبعة", "pronunciation": "سيت"},
+    {"number": 8, "word": "Huit", "meaning": "ثمانية", "pronunciation": "ويت"},
+    {"number": 9, "word": "Neuf", "meaning": "تسعة", "pronunciation": "نوف"}
+  ],
+  "teens": [
+    {"number": 10, "word": "Dix", "meaning": "عشرة", "pronunciation": "ديس"},
+    {"number": 11, "word": "Onze", "meaning": "أحد عشر", "pronunciation": "أونز"},
+    {"number": 12, "word": "Douze", "meaning": "اثنا عشر", "pronunciation": "دوز"},
+    {"number": 13, "word": "Treize", "meaning": "ثلاثة عشر", "pronunciation": "تريز"},
+    {"number": 14, "word": "Quatorze", "meaning": "أربعة عشر", "pronunciation": "كاتورز"},
+    {"number": 15, "word": "Quinze", "meaning": "خمسة عشر", "pronunciation": "كانز"},
+    {"number": 16, "word": "Seize", "meaning": "ستة عشر", "pronunciation": "سيز"},
+    {"number": 17, "word": "Dix-sept", "meaning": "سبعة عشر", "pronunciation": "ديس سيت"},
+    {"number": 18, "word": "Dix-huit", "meaning": "ثمانية عشر", "pronunciation": "ديز ويت"},
+    {"number": 19, "word": "Dix-neuf", "meaning": "تسعة عشر", "pronunciation": "ديز نوف"}
+  ],
+  "tens": [
+    {"number": 20, "word": "Vingt", "meaning": "عشرون", "pronunciation": "فان"},
+    {"number": 30, "word": "Trente", "meaning": "ثلاثون", "pronunciation": "ترونت"},
+    {"number": 40, "word": "Quarante", "meaning": "أربعون", "pronunciation": "كارونت"},
+    {"number": 50, "word": "Cinquante", "meaning": "خمسون", "pronunciation": "سانكونت"},
+    {"number": 60, "word": "Soixante", "meaning": "ستون", "pronunciation": "سواسونت"},
+    {"number": 70, "word": "Soixante-dix", "meaning": "سبعون", "pronunciation": "سواسونت ديس"},
+    {"number": 80, "word": "Quatre-vingts", "meaning": "ثمانون", "pronunciation": "كاتر فان"},
+    {"number": 90, "word": "Quatre-vingt-dix", "meaning": "تسعون", "pronunciation": "كاتر فان ديس"}
+  ],
+  "hundred": {
+    "number": 100,
+    "word": "Cent",
+    "meaning": "مائة",
+    "pronunciation": "سون"
+  },
+  "thousand": {
+    "number": 1000,
+    "word": "Mille",
+    "meaning": "ألف",
+    "pronunciation": "ميل"
+  },
+  "composition_rules": {
+    "style": "French from France",
+    "description_ar": "الأعداد من 70 إلى 79 تتكون من Soixante مع الأعداد من 10 إلى 19. والأعداد من 80 إلى 99 تعتمد على Quatre-vingt. العدد 71 يكتب Soixante et onze، والعدد 81 يكتب Quatre-vingt-un. تتغير قواعد cent وvingt عند التركيب والجمع.",
+    "special_cases": [
+      {
+        "number": 71,
+        "word": "Soixante et onze",
+        "meaning": "واحد وسبعون"
+      },
+      {
+        "number": 80,
+        "word": "Quatre-vingts",
+        "meaning": "ثمانون"
+      },
+      {
+        "number": 81,
+        "word": "Quatre-vingt-un",
+        "meaning": "واحد وثمانون"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "number": 21,
+      "word": "Vingt et un",
+      "meaning": "واحد وعشرون",
+      "pronunciation": "فان إيه آن"
+    },
+    {
+      "number": 35,
+      "word": "Trente-cinq",
+      "meaning": "خمسة وثلاثون",
+      "pronunciation": "ترونت سانك"
+    },
+    {
+      "number": 71,
+      "word": "Soixante et onze",
+      "meaning": "واحد وسبعون",
+      "pronunciation": "سواسونت إيه أونز"
+    },
+    {
+      "number": 75,
+      "word": "Soixante-quinze",
+      "meaning": "خمسة وسبعون",
+      "pronunciation": "سواسونت كانز"
+    },
+    {
+      "number": 80,
+      "word": "Quatre-vingts",
+      "meaning": "ثمانون",
+      "pronunciation": "كاتر فان"
+    },
+    {
+      "number": 81,
+      "word": "Quatre-vingt-un",
+      "meaning": "واحد وثمانون",
+      "pronunciation": "كاتر فان آن"
+    },
+    {
+      "number": 95,
+      "word": "Quatre-vingt-quinze",
+      "meaning": "خمسة وتسعون",
+      "pronunciation": "كاتر فان كانز"
+    },
+    {
+      "number": 100,
+      "word": "Cent",
+      "meaning": "مائة",
+      "pronunciation": "سون"
+    },
+    {
+      "number": 200,
+      "word": "Deux cents",
+      "meaning": "مائتان",
+      "pronunciation": "دو سون"
+    },
+    {
+      "number": 201,
+      "word": "Deux cent un",
+      "meaning": "مائتان وواحد",
+      "pronunciation": "دو سون آن"
+    },
+    {
+      "number": 999,
+      "word": "Neuf cent quatre-vingt-dix-neuf",
+      "meaning": "تسعمائة وتسعة وتسعون",
+      "pronunciation": "نوف سون كاتر فان ديز نوف"
+    },
+    {
+      "number": 1000,
+      "word": "Mille",
+      "meaning": "ألف",
+      "pronunciation": "ميل"
+    }
+  ]
+}

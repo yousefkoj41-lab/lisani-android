@@ -1,0 +1,476 @@
+{
+  "language": "de",
+  "sections": [
+    {
+      "id": "alphabet",
+      "title": "Das Alphabet",
+      "emoji": "🔤",
+      "items": [
+        {
+          "term": "A a",
+          "meaning": "Apfel — تفاحة",
+          "pronunciation": "آه"
+        },
+        {
+          "term": "B b",
+          "meaning": "Buch — كتاب",
+          "pronunciation": "بيه"
+        },
+        {
+          "term": "C c",
+          "meaning": "Computer — حاسوب",
+          "pronunciation": "تسيه"
+        },
+        {
+          "term": "D d",
+          "meaning": "Dach — سقف",
+          "pronunciation": "ديه"
+        },
+        {
+          "term": "E e",
+          "meaning": "Elefant — فيل",
+          "pronunciation": "إيه"
+        },
+        {
+          "term": "F f",
+          "meaning": "Fisch — سمكة",
+          "pronunciation": "إف"
+        },
+        {
+          "term": "G g",
+          "meaning": "Garten — حديقة",
+          "pronunciation": "جيه"
+        },
+        {
+          "term": "H h",
+          "meaning": "Haus — منزل",
+          "pronunciation": "ها"
+        },
+        {
+          "term": "I i",
+          "meaning": "Insel — جزيرة",
+          "pronunciation": "إي"
+        },
+        {
+          "term": "J j",
+          "meaning": "Jacke — سترة",
+          "pronunciation": "يوت"
+        },
+        {
+          "term": "K k",
+          "meaning": "Katze — قطة",
+          "pronunciation": "كا"
+        },
+        {
+          "term": "L l",
+          "meaning": "Lampe — مصباح",
+          "pronunciation": "إل"
+        },
+        {
+          "term": "M m",
+          "meaning": "Mutter — أم",
+          "pronunciation": "إم"
+        },
+        {
+          "term": "N n",
+          "meaning": "Nase — أنف",
+          "pronunciation": "إن"
+        },
+        {
+          "term": "O o",
+          "meaning": "Orange — برتقالة",
+          "pronunciation": "أوه"
+        },
+        {
+          "term": "P p",
+          "meaning": "Pferd — حصان",
+          "pronunciation": "بيه"
+        },
+        {
+          "term": "Q q",
+          "meaning": "Quelle — نبع",
+          "pronunciation": "كو"
+        },
+        {
+          "term": "R r",
+          "meaning": "Rose — وردة",
+          "pronunciation": "إر"
+        },
+        {
+          "term": "S s",
+          "meaning": "Sonne — شمس",
+          "pronunciation": "إس"
+        },
+        {
+          "term": "T t",
+          "meaning": "Tisch — طاولة",
+          "pronunciation": "تيه"
+        },
+        {
+          "term": "U u",
+          "meaning": "Uhr — ساعة",
+          "pronunciation": "أو"
+        },
+        {
+          "term": "V v",
+          "meaning": "Vogel — طائر",
+          "pronunciation": "فاو"
+        },
+        {
+          "term": "W w",
+          "meaning": "Wasser — ماء",
+          "pronunciation": "فيه"
+        },
+        {
+          "term": "X x",
+          "meaning": "Xylophon — إكسليفون",
+          "pronunciation": "إكس"
+        },
+        {
+          "term": "Y y",
+          "meaning": "Yoga — يوجا",
+          "pronunciation": "إبسيلون"
+        },
+        {
+          "term": "Z z",
+          "meaning": "Zebra — حمار وحشي",
+          "pronunciation": "تسيت"
+        },
+        {
+          "term": "Ä ä",
+          "meaning": "Äpfel — Äpfel — مثال على استخدام الرمز: تفاحات",
+          "pronunciation": "إيه"
+        },
+        {
+          "term": "Ö ö",
+          "meaning": "Öl — Öl — مثال على استخدام الرمز: زيت",
+          "pronunciation": "أوه"
+        },
+        {
+          "term": "Ü ü",
+          "meaning": "Über — Über — مثال على استخدام الرمز: فوق",
+          "pronunciation": "أو"
+        },
+        {
+          "term": "ß ß",
+          "meaning": "Straße — Straße — مثال على استخدام الرمز: شارع",
+          "pronunciation": "إس تسيت"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Die Zahlen",
+      "emoji": "🔢",
+      "items": [
+        {
+          "term": "0 — null",
+          "meaning": "صفر",
+          "pronunciation": "null"
+        },
+        {
+          "term": "1 — eins",
+          "meaning": "واحد",
+          "pronunciation": "eins"
+        },
+        {
+          "term": "2 — zwei",
+          "meaning": "اثنان",
+          "pronunciation": "zwei"
+        },
+        {
+          "term": "3 — drei",
+          "meaning": "ثلاثة",
+          "pronunciation": "drei"
+        },
+        {
+          "term": "4 — vier",
+          "meaning": "أربعة",
+          "pronunciation": "vier"
+        },
+        {
+          "term": "5 — fünf",
+          "meaning": "خمسة",
+          "pronunciation": "fünf"
+        },
+        {
+          "term": "6 — sechs",
+          "meaning": "ستة",
+          "pronunciation": "sechs"
+        },
+        {
+          "term": "7 — sieben",
+          "meaning": "سبعة",
+          "pronunciation": "sieben"
+        },
+        {
+          "term": "8 — acht",
+          "meaning": "ثمانية",
+          "pronunciation": "acht"
+        },
+        {
+          "term": "9 — neun",
+          "meaning": "تسعة",
+          "pronunciation": "neun"
+        },
+        {
+          "term": "10 — zehn",
+          "meaning": "عشرة",
+          "pronunciation": "zehn"
+        },
+        {
+          "term": "11 — elf",
+          "meaning": "أحد عشر",
+          "pronunciation": "elf"
+        },
+        {
+          "term": "12 — zwölf",
+          "meaning": "اثنا عشر",
+          "pronunciation": "zwölf"
+        },
+        {
+          "term": "13 — dreizehn",
+          "meaning": "ثلاثة عشر",
+          "pronunciation": "dreizehn"
+        },
+        {
+          "term": "14 — vierzehn",
+          "meaning": "أربعة عشر",
+          "pronunciation": "vierzehn"
+        },
+        {
+          "term": "15 — fünfzehn",
+          "meaning": "خمسة عشر",
+          "pronunciation": "fünfzehn"
+        },
+        {
+          "term": "16 — sechzehn",
+          "meaning": "ستة عشر",
+          "pronunciation": "sechzehn"
+        },
+        {
+          "term": "17 — siebzehn",
+          "meaning": "سبعة عشر",
+          "pronunciation": "siebzehn"
+        },
+        {
+          "term": "18 — achtzehn",
+          "meaning": "ثمانية عشر",
+          "pronunciation": "achtzehn"
+        },
+        {
+          "term": "19 — neunzehn",
+          "meaning": "تسعة عشر",
+          "pronunciation": "neunzehn"
+        },
+        {
+          "term": "20 — zwanzig",
+          "meaning": "عشرون",
+          "pronunciation": "zwanzig"
+        },
+        {
+          "term": "30 — dreißig",
+          "meaning": "ثلاثون",
+          "pronunciation": "dreißig"
+        },
+        {
+          "term": "40 — vierzig",
+          "meaning": "أربعون",
+          "pronunciation": "vierzig"
+        },
+        {
+          "term": "50 — fünfzig",
+          "meaning": "خمسون",
+          "pronunciation": "fünfzig"
+        },
+        {
+          "term": "60 — sechzig",
+          "meaning": "ستون",
+          "pronunciation": "sechzig"
+        },
+        {
+          "term": "70 — siebzig",
+          "meaning": "سبعون",
+          "pronunciation": "siebzig"
+        },
+        {
+          "term": "80 — achtzig",
+          "meaning": "ثمانون",
+          "pronunciation": "achtzig"
+        },
+        {
+          "term": "90 — neunzig",
+          "meaning": "تسعون",
+          "pronunciation": "neunzig"
+        },
+        {
+          "term": "100 — einhundert",
+          "meaning": "مائة",
+          "pronunciation": "einhundert"
+        },
+        {
+          "term": "1000 — eintausend",
+          "meaning": "ألف",
+          "pronunciation": "eintausend"
+        }
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "Wochentage und Monate",
+      "emoji": "📅",
+      "items": [
+        {
+          "term": "Montag",
+          "meaning": "الاثنين",
+          "pronunciation": "Montag"
+        },
+        {
+          "term": "Dienstag",
+          "meaning": "الثلاثاء",
+          "pronunciation": "Dienstag"
+        },
+        {
+          "term": "Mittwoch",
+          "meaning": "الأربعاء",
+          "pronunciation": "Mittwoch"
+        },
+        {
+          "term": "Donnerstag",
+          "meaning": "الخميس",
+          "pronunciation": "Donnerstag"
+        },
+        {
+          "term": "Freitag",
+          "meaning": "الجمعة",
+          "pronunciation": "Freitag"
+        },
+        {
+          "term": "Samstag",
+          "meaning": "السبت",
+          "pronunciation": "Samstag"
+        },
+        {
+          "term": "Sonntag",
+          "meaning": "الأحد",
+          "pronunciation": "Sonntag"
+        },
+        {
+          "term": "Januar",
+          "meaning": "يناير",
+          "pronunciation": "Januar"
+        },
+        {
+          "term": "Februar",
+          "meaning": "فبراير",
+          "pronunciation": "Februar"
+        },
+        {
+          "term": "März",
+          "meaning": "مارس",
+          "pronunciation": "März"
+        },
+        {
+          "term": "April",
+          "meaning": "أبريل",
+          "pronunciation": "April"
+        },
+        {
+          "term": "Mai",
+          "meaning": "مايو",
+          "pronunciation": "Mai"
+        },
+        {
+          "term": "Juni",
+          "meaning": "يونيو",
+          "pronunciation": "Juni"
+        },
+        {
+          "term": "Juli",
+          "meaning": "يوليو",
+          "pronunciation": "Juli"
+        },
+        {
+          "term": "August",
+          "meaning": "أغسطس",
+          "pronunciation": "August"
+        },
+        {
+          "term": "September",
+          "meaning": "سبتمبر",
+          "pronunciation": "September"
+        },
+        {
+          "term": "Oktober",
+          "meaning": "أكتوبر",
+          "pronunciation": "Oktober"
+        },
+        {
+          "term": "November",
+          "meaning": "نوفمبر",
+          "pronunciation": "November"
+        },
+        {
+          "term": "Dezember",
+          "meaning": "ديسمبر",
+          "pronunciation": "Dezember"
+        },
+        {
+          "term": "Frühling",
+          "meaning": "الربيع",
+          "pronunciation": "Frühling"
+        },
+        {
+          "term": "Sommer",
+          "meaning": "الصيف",
+          "pronunciation": "Sommer"
+        },
+        {
+          "term": "Herbst",
+          "meaning": "الخريف",
+          "pronunciation": "Herbst"
+        },
+        {
+          "term": "Winter",
+          "meaning": "الشتاء",
+          "pronunciation": "Winter"
+        },
+        {
+          "term": "Morgen",
+          "meaning": "الصباح",
+          "pronunciation": "Morgen"
+        },
+        {
+          "term": "Nachmittag",
+          "meaning": "بعد الظهر",
+          "pronunciation": "Nachmittag"
+        },
+        {
+          "term": "Abend",
+          "meaning": "المساء",
+          "pronunciation": "Abend"
+        },
+        {
+          "term": "Nacht",
+          "meaning": "الليل",
+          "pronunciation": "Nacht"
+        },
+        {
+          "term": "heute",
+          "meaning": "اليوم",
+          "pronunciation": "heute"
+        },
+        {
+          "term": "morgen",
+          "meaning": "غدًا",
+          "pronunciation": "morgen"
+        },
+        {
+          "term": "gestern",
+          "meaning": "أمس",
+          "pronunciation": "gestern"
+        }
+      ]
+    }
+  ]
+}

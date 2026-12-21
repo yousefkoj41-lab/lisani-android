@@ -1,0 +1,181 @@
+{
+  "language": "de",
+  "lessons": [
+    {
+      "id": "sein",
+      "title": "الفعل sein",
+      "title_en": "The verb sein",
+      "rule": "الفعل sein يعني يكون. تصريفه: ich bin، du bist، er/sie ist، wir sind، ihr seid، sie sind.",
+      "rule_en": "Sein means “to be”: ich bin, du bist, er/sie ist, wir sind, ihr seid, sie sind.",
+      "examples": [
+        {
+          "sentence": "Ich bin müde.",
+          "meaning": "أنا متعب.",
+          "meaning_en": "I am tired."
+        }
+      ],
+      "question": "اختر التصريف الصحيح: Ich ___ müde.",
+      "answer": "Ich bin müde.",
+      "options": [
+        "Ich bist müde.",
+        "Ich bin müde.",
+        "Ich sind müde."
+      ],
+      "question_en": "Choose the correct form: Ich ___ müde."
+    },
+    {
+      "id": "articles",
+      "title": "أدوات التعريف der / die / das",
+      "title_en": "Definite articles",
+      "rule": "في الألمانية للاسم جنس نحوي: der للمذكر، die للمؤنث، das للمحايد في حالة الرفع.",
+      "rule_en": "German nouns have grammatical gender: der masculine, die feminine, das neuter in the nominative case.",
+      "examples": [
+        {
+          "sentence": "Das Kind spielt.",
+          "meaning": "الطفل يلعب.",
+          "meaning_en": "The child is playing."
+        }
+      ],
+      "question": "اختر أداة التعريف المحايدة في حالة الرفع.",
+      "answer": "Das Kind spielt.",
+      "options": [
+        "Der Kind spielt.",
+        "Die Kind spielt.",
+        "Das Kind spielt."
+      ],
+      "question_en": "Choose the neuter definite article in the nominative."
+    },
+    {
+      "id": "pronouns",
+      "title": "ضمائر الفاعل",
+      "title_en": "Subject pronouns",
+      "rule": "من الضمائر الأساسية: ich، du، er، sie، es، wir، ihr، sie، Sie.",
+      "rule_en": "Core German subject pronouns include ich, du, er, sie, es, wir, ihr, sie, and formal Sie.",
+      "examples": [
+        {
+          "sentence": "Wir lernen Deutsch.",
+          "meaning": "نحن نتعلم الألمانية.",
+          "meaning_en": "We are learning German."
+        }
+      ],
+      "question": "اختر ضمير الفاعل الذي يعني نحن.",
+      "answer": "Wir lernen Deutsch.",
+      "options": [
+        "Wir lernt Deutsch.",
+        "Wir lernen Deutsch.",
+        "Wir lerne Deutsch."
+      ],
+      "question_en": "Choose the subject pronoun meaning we."
+    },
+    {
+      "id": "present",
+      "title": "تصريف الأفعال المنتظمة",
+      "title_en": "Present tense regular verbs",
+      "rule": "في المضارع تُحذف -en غالبًا من المصدر وتضاف النهايات بحسب الضمير مثل -e و -st و -t و -en.",
+      "rule_en": "For many regular verbs, remove -en from the infinitive and add endings such as -e, -st, -t, and -en.",
+      "examples": [
+        {
+          "sentence": "Du lernst schnell.",
+          "meaning": "أنت تتعلم بسرعة.",
+          "meaning_en": "You learn quickly."
+        }
+      ],
+      "question": "أكمل الفعل lernen مع du.",
+      "answer": "Du lernst schnell.",
+      "options": [
+        "Du lerne schnell.",
+        "Du lernst schnell.",
+        "Du lernen schnell."
+      ],
+      "question_en": "Complete the verb lernen with du."
+    },
+    {
+      "id": "word-order",
+      "title": "ترتيب الفعل في الجملة",
+      "title_en": "Verb position",
+      "rule": "في الجملة الخبرية الرئيسية يأتي الفعل المصرف عادة في الموقع الثاني.",
+      "rule_en": "In a main declarative clause, the conjugated verb usually occupies the second position.",
+      "examples": [
+        {
+          "sentence": "Heute lerne ich Deutsch.",
+          "meaning": "اليوم أتعلم الألمانية.",
+          "meaning_en": "Today I am learning German."
+        }
+      ],
+      "question": "اختر ترتيب الفعل الصحيح في الجملة الرئيسية.",
+      "answer": "Heute lerne ich Deutsch.",
+      "options": [
+        "Heute ich lerne Deutsch.",
+        "Heute lerne ich Deutsch.",
+        "Heute Deutsch ich lerne."
+      ],
+      "question_en": "Choose the correct verb position in a main clause."
+    },
+    {
+      "id": "negation",
+      "title": "النفي nicht و kein",
+      "title_en": "Negation: nicht and kein",
+      "rule": "تستخدم nicht لنفي الفعل أو الصفة أو العبارة، و kein لنفي اسم نكرة غالبًا.",
+      "rule_en": "Use nicht to negate verbs, adjectives, or phrases; kein commonly negates an indefinite noun.",
+      "examples": [
+        {
+          "sentence": "Ich habe kein Auto.",
+          "meaning": "ليس لدي سيارة.",
+          "meaning_en": "I do not have a car."
+        }
+      ],
+      "question": "اختر أداة النفي المناسبة قبل Auto.",
+      "answer": "Ich habe kein Auto.",
+      "options": [
+        "Ich habe nicht Auto.",
+        "Ich habe kein Auto.",
+        "Ich kein habe Auto."
+      ],
+      "question_en": "Choose the correct negation for Auto."
+    },
+    {
+      "id": "cases",
+      "title": "حالة النصب Akkusativ",
+      "title_en": "The accusative case",
+      "rule": "يتغير شكل بعض أدوات التعريف في المفعول المباشر؛ der يصبح den للمذكر في حالة النصب.",
+      "rule_en": "Some articles change for a direct object; masculine der becomes den in the accusative.",
+      "examples": [
+        {
+          "sentence": "Ich sehe den Mann.",
+          "meaning": "أنا أرى الرجل.",
+          "meaning_en": "I see the man."
+        }
+      ],
+      "question": "اختر أداة النصب للمذكر قبل Mann.",
+      "answer": "Ich sehe den Mann.",
+      "options": [
+        "Ich sehe der Mann.",
+        "Ich sehe den Mann.",
+        "Ich sieht den Mann."
+      ],
+      "question_en": "Choose the accusative masculine article before Mann."
+    },
+    {
+      "id": "plural",
+      "title": "جمع الأسماء",
+      "title_en": "German plurals",
+      "rule": "للأسماء الألمانية صيغ جمع متعددة، لذلك يُفضّل تعلم الجمع مع الاسم وعدم الاعتماد على قاعدة واحدة.",
+      "rule_en": "German nouns form plurals in several ways, so learn each noun together with its plural form.",
+      "examples": [
+        {
+          "sentence": "Die Kinder spielen.",
+          "meaning": "الأطفال يلعبون.",
+          "meaning_en": "The children are playing."
+        }
+      ],
+      "question": "اختر جمع كلمة Kind.",
+      "answer": "Die Kinder spielen.",
+      "options": [
+        "Die Kind spielen.",
+        "Die Kinder spielen.",
+        "Das Kinder spielt."
+      ],
+      "question_en": "Choose the plural of Kind."
+    }
+  ]
+}

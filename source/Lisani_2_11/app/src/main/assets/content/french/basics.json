@@ -1,0 +1,516 @@
+{
+  "language": "fr",
+  "sections": [
+    {
+      "id": "alphabet",
+      "title": "L’alphabet",
+      "emoji": "🔤",
+      "items": [
+        {
+          "term": "A a",
+          "meaning": "Arbre — شجرة",
+          "pronunciation": "آ"
+        },
+        {
+          "term": "B b",
+          "meaning": "Ballon — كرة",
+          "pronunciation": "بيه"
+        },
+        {
+          "term": "C c",
+          "meaning": "Chat — قطة",
+          "pronunciation": "سيه"
+        },
+        {
+          "term": "D d",
+          "meaning": "Danse — رقص",
+          "pronunciation": "ديه"
+        },
+        {
+          "term": "E e",
+          "meaning": "École — مدرسة",
+          "pronunciation": "أُه"
+        },
+        {
+          "term": "F f",
+          "meaning": "Fleur — زهرة",
+          "pronunciation": "إف"
+        },
+        {
+          "term": "G g",
+          "meaning": "Gâteau — كعكة",
+          "pronunciation": "جيه"
+        },
+        {
+          "term": "H h",
+          "meaning": "Hôtel — فندق",
+          "pronunciation": "آش"
+        },
+        {
+          "term": "I i",
+          "meaning": "Image — صورة",
+          "pronunciation": "إي"
+        },
+        {
+          "term": "J j",
+          "meaning": "Jardin — حديقة",
+          "pronunciation": "جي"
+        },
+        {
+          "term": "K k",
+          "meaning": "Kilo — كيلوجرام",
+          "pronunciation": "كا"
+        },
+        {
+          "term": "L l",
+          "meaning": "Livre — كتاب",
+          "pronunciation": "إل"
+        },
+        {
+          "term": "M m",
+          "meaning": "Maison — منزل",
+          "pronunciation": "إم"
+        },
+        {
+          "term": "N n",
+          "meaning": "Nez — أنف",
+          "pronunciation": "إن"
+        },
+        {
+          "term": "O o",
+          "meaning": "Orange — برتقال",
+          "pronunciation": "أو"
+        },
+        {
+          "term": "P p",
+          "meaning": "Pomme — تفاحة",
+          "pronunciation": "پيه"
+        },
+        {
+          "term": "Q q",
+          "meaning": "Quatre — أربعة",
+          "pronunciation": "كيو"
+        },
+        {
+          "term": "R r",
+          "meaning": "Rouge — أحمر",
+          "pronunciation": "إغ"
+        },
+        {
+          "term": "S s",
+          "meaning": "Soleil — شمس",
+          "pronunciation": "إس"
+        },
+        {
+          "term": "T t",
+          "meaning": "Table — طاولة",
+          "pronunciation": "تيه"
+        },
+        {
+          "term": "U u",
+          "meaning": "Usine — مصنع",
+          "pronunciation": "يُ مع تدوير الشفتين"
+        },
+        {
+          "term": "V v",
+          "meaning": "Voiture — سيارة",
+          "pronunciation": "ڤيه"
+        },
+        {
+          "term": "W w",
+          "meaning": "Wagon — عربة قطار",
+          "pronunciation": "دوبل ڤيه"
+        },
+        {
+          "term": "X x",
+          "meaning": "Xylophone — إكسيليفون",
+          "pronunciation": "إيكس"
+        },
+        {
+          "term": "Y y",
+          "meaning": "Yaourt — زبادي",
+          "pronunciation": "إي جريك"
+        },
+        {
+          "term": "Z z",
+          "meaning": "Zéro — صفر",
+          "pronunciation": "زيد"
+        },
+        {
+          "term": "É",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "É"
+        },
+        {
+          "term": "È",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "È"
+        },
+        {
+          "term": "Ê",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Ê"
+        },
+        {
+          "term": "Ë",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Ë"
+        },
+        {
+          "term": "À",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "À"
+        },
+        {
+          "term": "Â",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Â"
+        },
+        {
+          "term": "Ç",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Ç"
+        },
+        {
+          "term": "Ù",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Ù"
+        },
+        {
+          "term": "Û",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Û"
+        },
+        {
+          "term": "Î",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Î"
+        },
+        {
+          "term": "Ï",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Ï"
+        },
+        {
+          "term": "Ô",
+          "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+          "pronunciation": "Ô"
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Les nombres",
+      "emoji": "🔢",
+      "items": [
+        {
+          "term": "0 — zéro",
+          "meaning": "صفر",
+          "pronunciation": "zéro"
+        },
+        {
+          "term": "1 — un",
+          "meaning": "واحد",
+          "pronunciation": "un"
+        },
+        {
+          "term": "2 — deux",
+          "meaning": "اثنان",
+          "pronunciation": "deux"
+        },
+        {
+          "term": "3 — trois",
+          "meaning": "ثلاثة",
+          "pronunciation": "trois"
+        },
+        {
+          "term": "4 — quatre",
+          "meaning": "أربعة",
+          "pronunciation": "quatre"
+        },
+        {
+          "term": "5 — cinq",
+          "meaning": "خمسة",
+          "pronunciation": "cinq"
+        },
+        {
+          "term": "6 — six",
+          "meaning": "ستة",
+          "pronunciation": "six"
+        },
+        {
+          "term": "7 — sept",
+          "meaning": "سبعة",
+          "pronunciation": "sept"
+        },
+        {
+          "term": "8 — huit",
+          "meaning": "ثمانية",
+          "pronunciation": "huit"
+        },
+        {
+          "term": "9 — neuf",
+          "meaning": "تسعة",
+          "pronunciation": "neuf"
+        },
+        {
+          "term": "10 — dix",
+          "meaning": "عشرة",
+          "pronunciation": "dix"
+        },
+        {
+          "term": "11 — onze",
+          "meaning": "أحد عشر",
+          "pronunciation": "onze"
+        },
+        {
+          "term": "12 — douze",
+          "meaning": "اثنا عشر",
+          "pronunciation": "douze"
+        },
+        {
+          "term": "13 — treize",
+          "meaning": "ثلاثة عشر",
+          "pronunciation": "treize"
+        },
+        {
+          "term": "14 — quatorze",
+          "meaning": "أربعة عشر",
+          "pronunciation": "quatorze"
+        },
+        {
+          "term": "15 — quinze",
+          "meaning": "خمسة عشر",
+          "pronunciation": "quinze"
+        },
+        {
+          "term": "16 — seize",
+          "meaning": "ستة عشر",
+          "pronunciation": "seize"
+        },
+        {
+          "term": "17 — dix-sept",
+          "meaning": "سبعة عشر",
+          "pronunciation": "dix-sept"
+        },
+        {
+          "term": "18 — dix-huit",
+          "meaning": "ثمانية عشر",
+          "pronunciation": "dix-huit"
+        },
+        {
+          "term": "19 — dix-neuf",
+          "meaning": "تسعة عشر",
+          "pronunciation": "dix-neuf"
+        },
+        {
+          "term": "20 — vingt",
+          "meaning": "عشرون",
+          "pronunciation": "vingt"
+        },
+        {
+          "term": "30 — trente",
+          "meaning": "ثلاثون",
+          "pronunciation": "trente"
+        },
+        {
+          "term": "40 — quarante",
+          "meaning": "أربعون",
+          "pronunciation": "quarante"
+        },
+        {
+          "term": "50 — cinquante",
+          "meaning": "خمسون",
+          "pronunciation": "cinquante"
+        },
+        {
+          "term": "60 — soixante",
+          "meaning": "ستون",
+          "pronunciation": "soixante"
+        },
+        {
+          "term": "70 — soixante-dix",
+          "meaning": "سبعون",
+          "pronunciation": "soixante-dix"
+        },
+        {
+          "term": "80 — quatre-vingts",
+          "meaning": "ثمانون",
+          "pronunciation": "quatre-vingts"
+        },
+        {
+          "term": "90 — quatre-vingt-dix",
+          "meaning": "تسعون",
+          "pronunciation": "quatre-vingt-dix"
+        },
+        {
+          "term": "100 — cent",
+          "meaning": "مائة",
+          "pronunciation": "cent"
+        },
+        {
+          "term": "1000 — mille",
+          "meaning": "ألف",
+          "pronunciation": "mille"
+        }
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "Les jours et les mois",
+      "emoji": "📅",
+      "items": [
+        {
+          "term": "lundi",
+          "meaning": "الاثنين",
+          "pronunciation": "lundi"
+        },
+        {
+          "term": "mardi",
+          "meaning": "الثلاثاء",
+          "pronunciation": "mardi"
+        },
+        {
+          "term": "mercredi",
+          "meaning": "الأربعاء",
+          "pronunciation": "mercredi"
+        },
+        {
+          "term": "jeudi",
+          "meaning": "الخميس",
+          "pronunciation": "jeudi"
+        },
+        {
+          "term": "vendredi",
+          "meaning": "الجمعة",
+          "pronunciation": "vendredi"
+        },
+        {
+          "term": "samedi",
+          "meaning": "السبت",
+          "pronunciation": "samedi"
+        },
+        {
+          "term": "dimanche",
+          "meaning": "الأحد",
+          "pronunciation": "dimanche"
+        },
+        {
+          "term": "janvier",
+          "meaning": "يناير",
+          "pronunciation": "janvier"
+        },
+        {
+          "term": "février",
+          "meaning": "فبراير",
+          "pronunciation": "février"
+        },
+        {
+          "term": "mars",
+          "meaning": "مارس",
+          "pronunciation": "mars"
+        },
+        {
+          "term": "avril",
+          "meaning": "أبريل",
+          "pronunciation": "avril"
+        },
+        {
+          "term": "mai",
+          "meaning": "مايو",
+          "pronunciation": "mai"
+        },
+        {
+          "term": "juin",
+          "meaning": "يونيو",
+          "pronunciation": "juin"
+        },
+        {
+          "term": "juillet",
+          "meaning": "يوليو",
+          "pronunciation": "juillet"
+        },
+        {
+          "term": "août",
+          "meaning": "أغسطس",
+          "pronunciation": "août"
+        },
+        {
+          "term": "septembre",
+          "meaning": "سبتمبر",
+          "pronunciation": "septembre"
+        },
+        {
+          "term": "octobre",
+          "meaning": "أكتوبر",
+          "pronunciation": "octobre"
+        },
+        {
+          "term": "novembre",
+          "meaning": "نوفمبر",
+          "pronunciation": "novembre"
+        },
+        {
+          "term": "décembre",
+          "meaning": "ديسمبر",
+          "pronunciation": "décembre"
+        },
+        {
+          "term": "printemps",
+          "meaning": "الربيع",
+          "pronunciation": "printemps"
+        },
+        {
+          "term": "été",
+          "meaning": "الصيف",
+          "pronunciation": "été"
+        },
+        {
+          "term": "automne",
+          "meaning": "الخريف",
+          "pronunciation": "automne"
+        },
+        {
+          "term": "hiver",
+          "meaning": "الشتاء",
+          "pronunciation": "hiver"
+        },
+        {
+          "term": "matin",
+          "meaning": "الصباح",
+          "pronunciation": "matin"
+        },
+        {
+          "term": "après-midi",
+          "meaning": "بعد الظهر",
+          "pronunciation": "après-midi"
+        },
+        {
+          "term": "soir",
+          "meaning": "المساء",
+          "pronunciation": "soir"
+        },
+        {
+          "term": "nuit",
+          "meaning": "الليل",
+          "pronunciation": "nuit"
+        },
+        {
+          "term": "aujourd’hui",
+          "meaning": "اليوم",
+          "pronunciation": "aujourd’hui"
+        },
+        {
+          "term": "demain",
+          "meaning": "غدًا",
+          "pronunciation": "demain"
+        },
+        {
+          "term": "hier",
+          "meaning": "أمس",
+          "pronunciation": "hier"
+        }
+      ]
+    }
+  ]
+}

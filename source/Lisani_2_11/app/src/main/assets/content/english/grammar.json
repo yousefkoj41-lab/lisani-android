@@ -1,0 +1,181 @@
+{
+  "language": "en",
+  "lessons": [
+    {
+      "id": "be",
+      "title": "فعل be (am / is / are)",
+      "title_en": "The verb be: am, is, are",
+      "rule": "نستخدم am مع I، و is مع he/she/it، و are مع you/we/they.",
+      "rule_en": "Use am with I, is with he/she/it, and are with you/we/they.",
+      "examples": [
+        {
+          "sentence": "I am ready.",
+          "meaning": "أنا مستعد.",
+          "meaning_en": "I am prepared."
+        }
+      ],
+      "question": "أكمل الجملة: I ___ ready.",
+      "answer": "I am ready.",
+      "options": [
+        "I am ready.",
+        "I is ready.",
+        "I are ready."
+      ],
+      "question_en": "Complete the sentence: I ___ ready."
+    },
+    {
+      "id": "articles",
+      "title": "أداتا a و an",
+      "title_en": "Articles a and an",
+      "rule": "نستخدم a قبل صوت ساكن و an قبل صوت متحرك، عند الحديث عن شيء مفرد غير محدد.",
+      "rule_en": "Use a before a consonant sound and an before a vowel sound for a singular, non-specific noun.",
+      "examples": [
+        {
+          "sentence": "I have an apple.",
+          "meaning": "لدي تفاحة.",
+          "meaning_en": "I own an apple."
+        }
+      ],
+      "question": "اختر أداة النكرة المناسبة: I have ___ apple.",
+      "answer": "I have an apple.",
+      "options": [
+        "I have a apple.",
+        "I have an apple.",
+        "I has an apple."
+      ],
+      "question_en": "Choose the correct article: I have ___ apple."
+    },
+    {
+      "id": "plural",
+      "title": "الجمع بإضافة s",
+      "title_en": "Regular plural nouns",
+      "rule": "غالبًا نضيف s للاسم المفرد لتكوين الجمع، مع وجود صيغ غير منتظمة.",
+      "rule_en": "Most regular nouns form the plural by adding s, though some nouns are irregular.",
+      "examples": [
+        {
+          "sentence": "Two books are here.",
+          "meaning": "يوجد كتابان هنا.",
+          "meaning_en": "Two books are here."
+        }
+      ],
+      "question": "اختر صيغة الجمع الصحيحة: two ___.",
+      "answer": "Two books are here.",
+      "options": [
+        "Two book are here.",
+        "Two books are here.",
+        "Two bookes are here."
+      ],
+      "question_en": "Choose the correct plural: two ___."
+    },
+    {
+      "id": "present",
+      "title": "المضارع البسيط",
+      "title_en": "Present simple",
+      "rule": "نستخدم المضارع البسيط للعادات والحقائق. نضيف s أو es مع he/she/it في الإثبات.",
+      "rule_en": "Use the present simple for habits and facts. Add s or es with he/she/it in affirmative sentences.",
+      "examples": [
+        {
+          "sentence": "She works every day.",
+          "meaning": "هي تعمل كل يوم.",
+          "meaning_en": "She works every day."
+        }
+      ],
+      "question": "اختر الفعل الصحيح: She ___ every day.",
+      "answer": "She works every day.",
+      "options": [
+        "She work every day.",
+        "She working every day.",
+        "She works every day."
+      ],
+      "question_en": "Choose the correct verb: She ___ every day."
+    },
+    {
+      "id": "pronouns",
+      "title": "ضمائر الفاعل",
+      "title_en": "Subject pronouns",
+      "rule": "تحل ضمائر الفاعل محل الاسم الذي يقوم بالفعل: I, you, he, she, it, we, they.",
+      "rule_en": "Subject pronouns replace the person or thing doing the action: I, you, he, she, it, we, they.",
+      "examples": [
+        {
+          "sentence": "They live in Cairo.",
+          "meaning": "هم يعيشون في القاهرة.",
+          "meaning_en": "They live in Cairo."
+        }
+      ],
+      "question": "اختر ضمير الفاعل المناسب: ___ live in Cairo.",
+      "answer": "They live in Cairo.",
+      "options": [
+        "Them live in Cairo.",
+        "They lives in Cairo.",
+        "They live in Cairo."
+      ],
+      "question_en": "Choose the subject pronoun: ___ live in Cairo."
+    },
+    {
+      "id": "negative",
+      "title": "النفي باستخدام do و does",
+      "title_en": "Negatives with do and does",
+      "rule": "نستخدم do not مع I/you/we/they و does not مع he/she/it، ثم الفعل في صورته الأساسية.",
+      "rule_en": "Use do not with I/you/we/they and does not with he/she/it, followed by the base verb.",
+      "examples": [
+        {
+          "sentence": "He does not like tea.",
+          "meaning": "هو لا يحب الشاي.",
+          "meaning_en": "He does not like tea."
+        }
+      ],
+      "question": "اختر صيغة النفي الصحيحة: He ___ like tea.",
+      "answer": "He does not like tea.",
+      "options": [
+        "He do not likes tea.",
+        "He does not like tea.",
+        "He does not likes tea."
+      ],
+      "question_en": "Choose the correct negative form: He ___ like tea."
+    },
+    {
+      "id": "prepositions",
+      "title": "حروف الجر in / on / at",
+      "title_en": "Prepositions: in, on, at",
+      "rule": "غالبًا نستخدم in للفترات والأماكن الواسعة، on للأيام والأسطح، و at للأوقات المحددة والنقاط.",
+      "rule_en": "Commonly use in for longer periods and larger places, on for days and surfaces, and at for specific times and points.",
+      "examples": [
+        {
+          "sentence": "The class starts at nine.",
+          "meaning": "يبدأ الدرس في التاسعة.",
+          "meaning_en": "The class begins at nine."
+        }
+      ],
+      "question": "اختر حرف الجر المناسب: The class starts ___ nine.",
+      "answer": "The class starts at nine.",
+      "options": [
+        "The class starts in nine.",
+        "The class starts on nine.",
+        "The class starts at nine."
+      ],
+      "question_en": "Choose the correct preposition: The class starts ___ nine."
+    },
+    {
+      "id": "word-order",
+      "title": "ترتيب الجملة",
+      "title_en": "Basic sentence order",
+      "rule": "الترتيب الأساسي في الجملة الخبرية الإنجليزية هو الفاعل ثم الفعل ثم المفعول أو التكملة.",
+      "rule_en": "The basic English statement order is subject, verb, then object or complement.",
+      "examples": [
+        {
+          "sentence": "Mona reads a book.",
+          "meaning": "منى تقرأ كتابًا.",
+          "meaning_en": "Mona reads a book."
+        }
+      ],
+      "question": "اختر ترتيب الكلمات الصحيح لتكوين جملة.",
+      "answer": "Mona reads a book.",
+      "options": [
+        "Reads Mona a book.",
+        "Mona reads a book.",
+        "A book Mona reads."
+      ],
+      "question_en": "Choose the correct word order to make a sentence."
+    }
+  ]
+}

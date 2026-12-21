@@ -1,0 +1,188 @@
+{
+  "language": "it",
+  "title": "الأيام والشهور والتواريخ",
+  "style": "DD/MM/YYYY",
+  "weekdays": [
+    {
+      "id": 1,
+      "word": "lunedì",
+      "meaning": "الاثنين",
+      "pronunciation": "lunedì"
+    },
+    {
+      "id": 2,
+      "word": "martedì",
+      "meaning": "الثلاثاء",
+      "pronunciation": "martedì"
+    },
+    {
+      "id": 3,
+      "word": "mercoledì",
+      "meaning": "الأربعاء",
+      "pronunciation": "mercoledì"
+    },
+    {
+      "id": 4,
+      "word": "giovedì",
+      "meaning": "الخميس",
+      "pronunciation": "giovedì"
+    },
+    {
+      "id": 5,
+      "word": "venerdì",
+      "meaning": "الجمعة",
+      "pronunciation": "venerdì"
+    },
+    {
+      "id": 6,
+      "word": "sabato",
+      "meaning": "السبت",
+      "pronunciation": "sabato"
+    },
+    {
+      "id": 7,
+      "word": "domenica",
+      "meaning": "الأحد",
+      "pronunciation": "domenica"
+    }
+  ],
+  "months": [
+    {
+      "id": 1,
+      "word": "gennaio",
+      "meaning": "يناير",
+      "pronunciation": "gennaio"
+    },
+    {
+      "id": 2,
+      "word": "febbraio",
+      "meaning": "فبراير",
+      "pronunciation": "febbraio"
+    },
+    {
+      "id": 3,
+      "word": "marzo",
+      "meaning": "مارس",
+      "pronunciation": "marzo"
+    },
+    {
+      "id": 4,
+      "word": "aprile",
+      "meaning": "أبريل",
+      "pronunciation": "aprile"
+    },
+    {
+      "id": 5,
+      "word": "maggio",
+      "meaning": "مايو",
+      "pronunciation": "maggio"
+    },
+    {
+      "id": 6,
+      "word": "giugno",
+      "meaning": "يونيو",
+      "pronunciation": "giugno"
+    },
+    {
+      "id": 7,
+      "word": "luglio",
+      "meaning": "يوليو",
+      "pronunciation": "luglio"
+    },
+    {
+      "id": 8,
+      "word": "agosto",
+      "meaning": "أغسطس",
+      "pronunciation": "agosto"
+    },
+    {
+      "id": 9,
+      "word": "settembre",
+      "meaning": "سبتمبر",
+      "pronunciation": "settembre"
+    },
+    {
+      "id": 10,
+      "word": "ottobre",
+      "meaning": "أكتوبر",
+      "pronunciation": "ottobre"
+    },
+    {
+      "id": 11,
+      "word": "novembre",
+      "meaning": "نوفمبر",
+      "pronunciation": "novembre"
+    },
+    {
+      "id": 12,
+      "word": "dicembre",
+      "meaning": "ديسمبر",
+      "pronunciation": "dicembre"
+    }
+  ],
+  "seasons": [
+    {
+      "word": "primavera",
+      "meaning": "الربيع",
+      "pronunciation": "primavera"
+    },
+    {
+      "word": "estate",
+      "meaning": "الصيف",
+      "pronunciation": "estate"
+    },
+    {
+      "word": "autunno",
+      "meaning": "الخريف",
+      "pronunciation": "autunno"
+    },
+    {
+      "word": "inverno",
+      "meaning": "الشتاء",
+      "pronunciation": "inverno"
+    }
+  ],
+  "parts_of_day": [
+    {
+      "word": "mattina",
+      "meaning": "الصباح",
+      "pronunciation": "mattina"
+    },
+    {
+      "word": "pomeriggio",
+      "meaning": "بعد الظهر",
+      "pronunciation": "pomeriggio"
+    },
+    {
+      "word": "sera",
+      "meaning": "المساء",
+      "pronunciation": "sera"
+    },
+    {
+      "word": "notte",
+      "meaning": "الليل",
+      "pronunciation": "notte"
+    }
+  ],
+  "date_vocabulary": [
+    {
+      "word": "oggi",
+      "meaning": "اليوم",
+      "pronunciation": "oggi"
+    },
+    {
+      "word": "domani",
+      "meaning": "غدًا",
+      "pronunciation": "domani"
+    },
+    {
+      "word": "ieri",
+      "meaning": "أمس",
+      "pronunciation": "ieri"
+    }
+  ],
+  "ordinal_dates": [],
+  "date_format": "DD/MM/YYYY",
+  "time_vocabulary": [],
+  "examples": []
+}

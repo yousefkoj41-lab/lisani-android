@@ -1,0 +1,118 @@
+
+{
+  "language": "en",
+  "title": "الأيام والشهور والتواريخ الإنجليزية",
+  "style": "British English",
+  "weekdays": [
+    {"id": 1, "word": "Monday", "meaning": "الاثنين", "pronunciation": "مانداي"},
+    {"id": 2, "word": "Tuesday", "meaning": "الثلاثاء", "pronunciation": "تيوزداي"},
+    {"id": 3, "word": "Wednesday", "meaning": "الأربعاء", "pronunciation": "وينزداي"},
+    {"id": 4, "word": "Thursday", "meaning": "الخميس", "pronunciation": "ثيرزداي"},
+    {"id": 5, "word": "Friday", "meaning": "الجمعة", "pronunciation": "فرايداي"},
+    {"id": 6, "word": "Saturday", "meaning": "السبت", "pronunciation": "ساترداي"},
+    {"id": 7, "word": "Sunday", "meaning": "الأحد", "pronunciation": "سانداي"}
+  ],
+  "months": [
+    {"id": 1, "word": "January", "meaning": "يناير", "pronunciation": "جانيواري"},
+    {"id": 2, "word": "February", "meaning": "فبراير", "pronunciation": "فِبرواري"},
+    {"id": 3, "word": "March", "meaning": "مارس", "pronunciation": "مارتش"},
+    {"id": 4, "word": "April", "meaning": "أبريل", "pronunciation": "إيبريل"},
+    {"id": 5, "word": "May", "meaning": "مايو", "pronunciation": "ماي"},
+    {"id": 6, "word": "June", "meaning": "يونيو", "pronunciation": "جون"},
+    {"id": 7, "word": "July", "meaning": "يوليو", "pronunciation": "جولاي"},
+    {"id": 8, "word": "August", "meaning": "أغسطس", "pronunciation": "أوجست"},
+    {"id": 9, "word": "September", "meaning": "سبتمبر", "pronunciation": "سبتمبر"},
+    {"id": 10, "word": "October", "meaning": "أكتوبر", "pronunciation": "أكتوبر"},
+    {"id": 11, "word": "November", "meaning": "نوفمبر", "pronunciation": "نوفيمبر"},
+    {"id": 12, "word": "December", "meaning": "ديسمبر", "pronunciation": "ديسيمبر"}
+  ],
+  "seasons": [
+    {"word": "Spring", "meaning": "الربيع", "pronunciation": "سبرينج"},
+    {"word": "Summer", "meaning": "الصيف", "pronunciation": "سامر"},
+    {"word": "Autumn", "meaning": "الخريف", "pronunciation": "أوتم"},
+    {"word": "Winter", "meaning": "الشتاء", "pronunciation": "وينتر"}
+  ],
+  "parts_of_day": [
+    {"word": "Morning", "meaning": "الصباح", "pronunciation": "مورنينج"},
+    {"word": "Afternoon", "meaning": "بعد الظهر", "pronunciation": "أفترنون"},
+    {"word": "Evening", "meaning": "المساء", "pronunciation": "إيفنينج"},
+    {"word": "Night", "meaning": "الليل", "pronunciation": "نايت"},
+    {"word": "Midnight", "meaning": "منتصف الليل", "pronunciation": "ميدنايت"},
+    {"word": "Noon", "meaning": "الظهيرة", "pronunciation": "نون"}
+  ],
+  "date_vocabulary": [
+    {"word": "Today", "meaning": "اليوم", "pronunciation": "توداي"},
+    {"word": "Tomorrow", "meaning": "غدًا", "pronunciation": "تومورو"},
+    {"word": "Yesterday", "meaning": "أمس", "pronunciation": "يسترداي"},
+    {"word": "Day", "meaning": "يوم", "pronunciation": "داي"},
+    {"word": "Week", "meaning": "أسبوع", "pronunciation": "ويك"},
+    {"word": "Month", "meaning": "شهر", "pronunciation": "مانث"},
+    {"word": "Year", "meaning": "سنة", "pronunciation": "يير"},
+    {"word": "Date", "meaning": "تاريخ", "pronunciation": "ديت"},
+    {"word": "Calendar", "meaning": "تقويم", "pronunciation": "كاليندر"},
+    {"word": "Birthday", "meaning": "عيد ميلاد", "pronunciation": "بيرثداي"},
+    {"word": "Holiday", "meaning": "عطلة", "pronunciation": "هوليداي"}
+  ],
+  "ordinal_dates": [
+    {"number": 1, "word": "First", "meaning": "الأول"},
+    {"number": 2, "word": "Second", "meaning": "الثاني"},
+    {"number": 3, "word": "Third", "meaning": "الثالث"},
+    {"number": 4, "word": "Fourth", "meaning": "الرابع"},
+    {"number": 5, "word": "Fifth", "meaning": "الخامس"},
+    {"number": 6, "word": "Sixth", "meaning": "السادس"},
+    {"number": 7, "word": "Seventh", "meaning": "السابع"},
+    {"number": 8, "word": "Eighth", "meaning": "الثامن"},
+    {"number": 9, "word": "Ninth", "meaning": "التاسع"},
+    {"number": 10, "word": "Tenth", "meaning": "العاشر"},
+    {"number": 11, "word": "Eleventh", "meaning": "الحادي عشر"},
+    {"number": 12, "word": "Twelfth", "meaning": "الثاني عشر"},
+    {"number": 13, "word": "Thirteenth", "meaning": "الثالث عشر"},
+    {"number": 20, "word": "Twentieth", "meaning": "العشرون"},
+    {"number": 21, "word": "Twenty-first", "meaning": "الحادي والعشرون"},
+    {"number": 30, "word": "Thirtieth", "meaning": "الثلاثون"},
+    {"number": 31, "word": "Thirty-first", "meaning": "الحادي والثلاثون"}
+  ],
+  "date_format": {
+    "region": "United Kingdom",
+    "order": "DD/MM/YYYY",
+    "description_ar": "في النظام البريطاني نكتب اليوم ثم الشهر ثم السنة.",
+    "example_numeric": "27/11/2026",
+    "example_written": "27 November 2026"
+  },
+  "time_vocabulary": [
+    {"word": "Hour", "meaning": "ساعة", "pronunciation": "آور"},
+    {"word": "Minute", "meaning": "دقيقة", "pronunciation": "مينيت"},
+    {"word": "Second", "meaning": "ثانية", "pronunciation": "سيكند"},
+    {"word": "Clock", "meaning": "ساعة", "pronunciation": "كلوك"},
+    {"word": "O'clock", "meaning": "تمام الساعة", "pronunciation": "أوكلوك"},
+    {"word": "Half past", "meaning": "الساعة والنصف", "pronunciation": "هاف باست"},
+    {"word": "Quarter past", "meaning": "الساعة والربع", "pronunciation": "كوورتر باست"},
+    {"word": "Quarter to", "meaning": "إلا ربع", "pronunciation": "كوورتر تو"}
+  ],
+  "examples": [
+    {
+      "english": "Today is Monday.",
+      "meaning": "اليوم هو الاثنين."
+    },
+    {
+      "english": "My birthday is in May.",
+      "meaning": "عيد ميلادي في مايو."
+    },
+    {
+      "english": "Tomorrow is Friday.",
+      "meaning": "غدًا يوم الجمعة."
+    },
+    {
+      "english": "The date is 27 November 2026.",
+      "meaning": "التاريخ هو 27 نوفمبر 2026."
+    },
+    {
+      "english": "It is three o'clock.",
+      "meaning": "الساعة الثالثة تمامًا."
+    },
+    {
+      "english": "It is half past five.",
+      "meaning": "الساعة الخامسة والنصف."
+    }
+  ]
+}

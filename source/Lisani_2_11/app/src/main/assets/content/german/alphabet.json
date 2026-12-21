@@ -1,0 +1,242 @@
+[
+  {
+    "letter": "A",
+    "uppercase": "A",
+    "lowercase": "a",
+    "name": "آه",
+    "example": "Apfel",
+    "meaning": "تفاحة"
+  },
+  {
+    "letter": "B",
+    "uppercase": "B",
+    "lowercase": "b",
+    "name": "بيه",
+    "example": "Buch",
+    "meaning": "كتاب"
+  },
+  {
+    "letter": "C",
+    "uppercase": "C",
+    "lowercase": "c",
+    "name": "تسيه",
+    "example": "Computer",
+    "meaning": "حاسوب"
+  },
+  {
+    "letter": "D",
+    "uppercase": "D",
+    "lowercase": "d",
+    "name": "ديه",
+    "example": "Dach",
+    "meaning": "سقف"
+  },
+  {
+    "letter": "E",
+    "uppercase": "E",
+    "lowercase": "e",
+    "name": "إيه",
+    "example": "Elefant",
+    "meaning": "فيل"
+  },
+  {
+    "letter": "F",
+    "uppercase": "F",
+    "lowercase": "f",
+    "name": "إف",
+    "example": "Fisch",
+    "meaning": "سمكة"
+  },
+  {
+    "letter": "G",
+    "uppercase": "G",
+    "lowercase": "g",
+    "name": "جيه",
+    "example": "Garten",
+    "meaning": "حديقة"
+  },
+  {
+    "letter": "H",
+    "uppercase": "H",
+    "lowercase": "h",
+    "name": "ها",
+    "example": "Haus",
+    "meaning": "منزل"
+  },
+  {
+    "letter": "I",
+    "uppercase": "I",
+    "lowercase": "i",
+    "name": "إي",
+    "example": "Insel",
+    "meaning": "جزيرة"
+  },
+  {
+    "letter": "J",
+    "uppercase": "J",
+    "lowercase": "j",
+    "name": "يوت",
+    "example": "Jacke",
+    "meaning": "سترة"
+  },
+  {
+    "letter": "K",
+    "uppercase": "K",
+    "lowercase": "k",
+    "name": "كا",
+    "example": "Katze",
+    "meaning": "قطة"
+  },
+  {
+    "letter": "L",
+    "uppercase": "L",
+    "lowercase": "l",
+    "name": "إل",
+    "example": "Lampe",
+    "meaning": "مصباح"
+  },
+  {
+    "letter": "M",
+    "uppercase": "M",
+    "lowercase": "m",
+    "name": "إم",
+    "example": "Mutter",
+    "meaning": "أم"
+  },
+  {
+    "letter": "N",
+    "uppercase": "N",
+    "lowercase": "n",
+    "name": "إن",
+    "example": "Nase",
+    "meaning": "أنف"
+  },
+  {
+    "letter": "O",
+    "uppercase": "O",
+    "lowercase": "o",
+    "name": "أوه",
+    "example": "Orange",
+    "meaning": "برتقالة"
+  },
+  {
+    "letter": "P",
+    "uppercase": "P",
+    "lowercase": "p",
+    "name": "بيه",
+    "example": "Pferd",
+    "meaning": "حصان"
+  },
+  {
+    "letter": "Q",
+    "uppercase": "Q",
+    "lowercase": "q",
+    "name": "كو",
+    "example": "Quelle",
+    "meaning": "نبع"
+  },
+  {
+    "letter": "R",
+    "uppercase": "R",
+    "lowercase": "r",
+    "name": "إر",
+    "example": "Rose",
+    "meaning": "وردة"
+  },
+  {
+    "letter": "S",
+    "uppercase": "S",
+    "lowercase": "s",
+    "name": "إس",
+    "example": "Sonne",
+    "meaning": "شمس"
+  },
+  {
+    "letter": "T",
+    "uppercase": "T",
+    "lowercase": "t",
+    "name": "تيه",
+    "example": "Tisch",
+    "meaning": "طاولة"
+  },
+  {
+    "letter": "U",
+    "uppercase": "U",
+    "lowercase": "u",
+    "name": "أو",
+    "example": "Uhr",
+    "meaning": "ساعة"
+  },
+  {
+    "letter": "V",
+    "uppercase": "V",
+    "lowercase": "v",
+    "name": "فاو",
+    "example": "Vogel",
+    "meaning": "طائر"
+  },
+  {
+    "letter": "W",
+    "uppercase": "W",
+    "lowercase": "w",
+    "name": "فيه",
+    "example": "Wasser",
+    "meaning": "ماء"
+  },
+  {
+    "letter": "X",
+    "uppercase": "X",
+    "lowercase": "x",
+    "name": "إكس",
+    "example": "Xylophon",
+    "meaning": "إكسليفون"
+  },
+  {
+    "letter": "Y",
+    "uppercase": "Y",
+    "lowercase": "y",
+    "name": "إبسيلون",
+    "example": "Yoga",
+    "meaning": "يوجا"
+  },
+  {
+    "letter": "Z",
+    "uppercase": "Z",
+    "lowercase": "z",
+    "name": "تسيت",
+    "example": "Zebra",
+    "meaning": "حمار وحشي"
+  },
+  {
+    "letter": "Ä",
+    "uppercase": "Ä",
+    "lowercase": "ä",
+    "name": "إيه",
+    "example": "Äpfel",
+    "meaning": "Äpfel — مثال على استخدام الرمز: تفاحات"
+  },
+  {
+    "letter": "Ö",
+    "uppercase": "Ö",
+    "lowercase": "ö",
+    "name": "أوه",
+    "example": "Öl",
+    "meaning": "Öl — مثال على استخدام الرمز: زيت"
+  },
+  {
+    "letter": "Ü",
+    "uppercase": "Ü",
+    "lowercase": "ü",
+    "name": "أو",
+    "example": "Über",
+    "meaning": "Über — مثال على استخدام الرمز: فوق"
+  },
+  {
+    "letter": "ß",
+    "uppercase": "ß",
+    "lowercase": "ß",
+    "name": "إس تسيت",
+    "example": "Straße",
+    "meaning": "Straße — مثال على استخدام الرمز: شارع"
+  }
+]

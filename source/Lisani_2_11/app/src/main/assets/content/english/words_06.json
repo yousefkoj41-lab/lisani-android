@@ -1,0 +1,1079 @@
+{
+  "language": "en",
+  "title": "English Vocabulary - Additional Words Batch 06",
+  "batch": 6,
+  "word_count": 200,
+  "note_ar": "هذه الدفعة تحتوي على 200 مفردة جديدة موزعة على عشرة موضوعات. النطق المكتوب بالعربية تقريبي للتسهيل، ويُفضّل استخدام محرك النطق الإنجليزي داخل التطبيق لسماع النطق الأصلي.",
+  "categories": [
+    {
+      "id": "government_diplomacy",
+      "title": "الحكم والدبلوماسية",
+      "emoji": "🏛️",
+      "words": [
+        {
+          "word": "Democracy",
+          "meaning": "الديمقراطية",
+          "pronunciation": "ديموكراسي"
+        },
+        {
+          "word": "Republic",
+          "meaning": "جمهورية",
+          "pronunciation": "ريبَبلك"
+        },
+        {
+          "word": "Monarchy",
+          "meaning": "ملكية",
+          "pronunciation": "موناركي"
+        },
+        {
+          "word": "Constitution",
+          "meaning": "دستور",
+          "pronunciation": "كونستيتيوشن"
+        },
+        {
+          "word": "Parliament",
+          "meaning": "برلمان",
+          "pronunciation": "بارلمنت"
+        },
+        {
+          "word": "Legislature",
+          "meaning": "السلطة التشريعية",
+          "pronunciation": "ليجسليتشر"
+        },
+        {
+          "word": "Senator",
+          "meaning": "عضو مجلس الشيوخ",
+          "pronunciation": "سيناتر"
+        },
+        {
+          "word": "Cabinet",
+          "meaning": "مجلس الوزراء",
+          "pronunciation": "كابينت"
+        },
+        {
+          "word": "Embassy",
+          "meaning": "سفارة",
+          "pronunciation": "إمباسي"
+        },
+        {
+          "word": "Diplomat",
+          "meaning": "دبلوماسي",
+          "pronunciation": "ديبلومات"
+        },
+        {
+          "word": "Diplomacy",
+          "meaning": "الدبلوماسية",
+          "pronunciation": "ديبلوماسي"
+        },
+        {
+          "word": "Treaty",
+          "meaning": "معاهدة",
+          "pronunciation": "تريتي"
+        },
+        {
+          "word": "Sovereignty",
+          "meaning": "سيادة الدولة",
+          "pronunciation": "سوفيرنتي"
+        },
+        {
+          "word": "Referendum",
+          "meaning": "استفتاء",
+          "pronunciation": "ريفيريندم"
+        },
+        {
+          "word": "Ballot",
+          "meaning": "ورقة اقتراع",
+          "pronunciation": "بالَت"
+        },
+        {
+          "word": "Coalition",
+          "meaning": "ائتلاف",
+          "pronunciation": "كوالِشن"
+        },
+        {
+          "word": "Opposition",
+          "meaning": "المعارضة",
+          "pronunciation": "أوبَزِشن"
+        },
+        {
+          "word": "Manifesto",
+          "meaning": "بيان انتخابي",
+          "pronunciation": "مانيفِستو"
+        },
+        {
+          "word": "Veto",
+          "meaning": "حق النقض",
+          "pronunciation": "فيتو"
+        },
+        {
+          "word": "Inauguration",
+          "meaning": "حفل تنصيب",
+          "pronunciation": "إناوجوريشن"
+        }
+      ]
+    },
+    {
+      "id": "legal_proceedings",
+      "title": "الإجراءات والمصطلحات القانونية",
+      "emoji": "⚖️",
+      "words": [
+        {
+          "word": "Plaintiff",
+          "meaning": "المدّعي",
+          "pronunciation": "بلينتِف"
+        },
+        {
+          "word": "Defendant",
+          "meaning": "المدّعى عليه",
+          "pronunciation": "ديفِندنت"
+        },
+        {
+          "word": "Prosecutor",
+          "meaning": "مدّعٍ عام",
+          "pronunciation": "بروسِكيوتَر"
+        },
+        {
+          "word": "Attorney",
+          "meaning": "محامٍ",
+          "pronunciation": "أتيرني"
+        },
+        {
+          "word": "Barrister",
+          "meaning": "محامٍ مرافع",
+          "pronunciation": "بارِستر"
+        },
+        {
+          "word": "Solicitor",
+          "meaning": "محامٍ ومستشار قانوني",
+          "pronunciation": "سَليسِتر"
+        },
+        {
+          "word": "Litigation",
+          "meaning": "التقاضي",
+          "pronunciation": "ليتيجيشن"
+        },
+        {
+          "word": "Lawsuit",
+          "meaning": "دعوى قضائية",
+          "pronunciation": "لوسوت"
+        },
+        {
+          "word": "Subpoena",
+          "meaning": "أمر استدعاء قضائي",
+          "pronunciation": "سَبينَا"
+        },
+        {
+          "word": "Warrant",
+          "meaning": "مذكرة أو إذن قضائي",
+          "pronunciation": "وورَنت"
+        },
+        {
+          "word": "Affidavit",
+          "meaning": "إفادة مشفوعة بالقسم",
+          "pronunciation": "أفيديفِت"
+        },
+        {
+          "word": "Deposition",
+          "meaning": "شهادة مسجلة تحت القسم",
+          "pronunciation": "ديبَزيشن"
+        },
+        {
+          "word": "Testimony",
+          "meaning": "شهادة أمام المحكمة",
+          "pronunciation": "تِستيموني"
+        },
+        {
+          "word": "Acquittal",
+          "meaning": "تبرئة",
+          "pronunciation": "أكويتَل"
+        },
+        {
+          "word": "Conviction",
+          "meaning": "إدانة",
+          "pronunciation": "كونفيكشن"
+        },
+        {
+          "word": "Parole",
+          "meaning": "إفراج مشروط",
+          "pronunciation": "بارول"
+        },
+        {
+          "word": "Probation",
+          "meaning": "مراقبة قضائية",
+          "pronunciation": "بروبَيشن"
+        },
+        {
+          "word": "Injunction",
+          "meaning": "أمر قضائي بالمنع أو الإلزام",
+          "pronunciation": "إنجانكشن"
+        },
+        {
+          "word": "Arbitration",
+          "meaning": "تحكيم",
+          "pronunciation": "آربيتريشن"
+        },
+        {
+          "word": "Mediation",
+          "meaning": "وساطة",
+          "pronunciation": "ميديَيشن"
+        }
+      ]
+    },
+    {
+      "id": "jewelry_gemstones",
+      "title": "المجوهرات والأحجار الكريمة",
+      "emoji": "💎",
+      "words": [
+        {
+          "word": "Jewel",
+          "meaning": "جوهرة",
+          "pronunciation": "جوول"
+        },
+        {
+          "word": "Jewelry",
+          "meaning": "مجوهرات",
+          "pronunciation": "جويلري"
+        },
+        {
+          "word": "Necklace",
+          "meaning": "قلادة",
+          "pronunciation": "نيكلِس"
+        },
+        {
+          "word": "Bracelet",
+          "meaning": "سوار",
+          "pronunciation": "بريسلت"
+        },
+        {
+          "word": "Earring",
+          "meaning": "قرط",
+          "pronunciation": "إيرينج"
+        },
+        {
+          "word": "Pendant",
+          "meaning": "قلادة متدلية",
+          "pronunciation": "بِندنت"
+        },
+        {
+          "word": "Brooch",
+          "meaning": "دبوس زينة",
+          "pronunciation": "بروش"
+        },
+        {
+          "word": "Gemstone",
+          "meaning": "حجر كريم",
+          "pronunciation": "جيم ستون"
+        },
+        {
+          "word": "Diamond",
+          "meaning": "ألماس",
+          "pronunciation": "دايموند"
+        },
+        {
+          "word": "Ruby",
+          "meaning": "ياقوت أحمر",
+          "pronunciation": "روبي"
+        },
+        {
+          "word": "Emerald",
+          "meaning": "زمرد",
+          "pronunciation": "إمِرَلد"
+        },
+        {
+          "word": "Sapphire",
+          "meaning": "ياقوت أزرق",
+          "pronunciation": "سافاير"
+        },
+        {
+          "word": "Opal",
+          "meaning": "أوبال",
+          "pronunciation": "أوبَل"
+        },
+        {
+          "word": "Pearl",
+          "meaning": "لؤلؤة",
+          "pronunciation": "بيرل"
+        },
+        {
+          "word": "Amber",
+          "meaning": "كهرمان",
+          "pronunciation": "أمبر"
+        },
+        {
+          "word": "Turquoise",
+          "meaning": "فيروز",
+          "pronunciation": "تِركواز"
+        },
+        {
+          "word": "Garnet",
+          "meaning": "عقيق أحمر",
+          "pronunciation": "جارنِت"
+        },
+        {
+          "word": "Amethyst",
+          "meaning": "جمشت",
+          "pronunciation": "أمِثِست"
+        },
+        {
+          "word": "Platinum",
+          "meaning": "بلاتين",
+          "pronunciation": "بلاتِنَم"
+        },
+        {
+          "word": "Goldsmith",
+          "meaning": "صائغ ذهب",
+          "pronunciation": "جولدسميث"
+        }
+      ]
+    },
+    {
+      "id": "maritime_navigation",
+      "title": "الملاحة البحرية والسفن",
+      "emoji": "⚓",
+      "words": [
+        {
+          "word": "Anchor",
+          "meaning": "مرساة",
+          "pronunciation": "آنكر"
+        },
+        {
+          "word": "Harbor",
+          "meaning": "ميناء طبيعي",
+          "pronunciation": "هاربر"
+        },
+        {
+          "word": "Dock",
+          "meaning": "رصيف أو حوض سفن",
+          "pronunciation": "دوك"
+        },
+        {
+          "word": "Buoy",
+          "meaning": "عوامة بحرية",
+          "pronunciation": "بوي"
+        },
+        {
+          "word": "Mast",
+          "meaning": "سارية السفينة",
+          "pronunciation": "ماست"
+        },
+        {
+          "word": "Sail",
+          "meaning": "شراع",
+          "pronunciation": "سيل"
+        },
+        {
+          "word": "Hull",
+          "meaning": "هيكل السفينة",
+          "pronunciation": "هَل"
+        },
+        {
+          "word": "Keel",
+          "meaning": "عارضة أسفل السفينة",
+          "pronunciation": "كيل"
+        },
+        {
+          "word": "Rudder",
+          "meaning": "دفة توجيه",
+          "pronunciation": "رَدَر"
+        },
+        {
+          "word": "Compass",
+          "meaning": "بوصلة",
+          "pronunciation": "كَمبَس"
+        },
+        {
+          "word": "Lighthouse",
+          "meaning": "منارة بحرية",
+          "pronunciation": "لايت هاوس"
+        },
+        {
+          "word": "Pier",
+          "meaning": "رصيف بحري",
+          "pronunciation": "بير"
+        },
+        {
+          "word": "Marina",
+          "meaning": "مرسى يخوت",
+          "pronunciation": "مارينا"
+        },
+        {
+          "word": "Vessel",
+          "meaning": "سفينة أو وعاء بحري",
+          "pronunciation": "فِسِل"
+        },
+        {
+          "word": "Starboard",
+          "meaning": "جهة اليمين في السفينة",
+          "pronunciation": "ستاربورد"
+        },
+        {
+          "word": "Bow",
+          "meaning": "مقدمة السفينة",
+          "pronunciation": "باو"
+        },
+        {
+          "word": "Stern",
+          "meaning": "مؤخرة السفينة",
+          "pronunciation": "ستيرن"
+        },
+        {
+          "word": "Deck",
+          "meaning": "سطح السفينة",
+          "pronunciation": "ديك"
+        },
+        {
+          "word": "Ferry",
+          "meaning": "عبّارة بحرية",
+          "pronunciation": "فيري"
+        },
+        {
+          "word": "Shipyard",
+          "meaning": "حوض بناء السفن",
+          "pronunciation": "شيب يارد"
+        }
+      ]
+    },
+    {
+      "id": "theatre_stagecraft",
+      "title": "المسرح وفنون العرض",
+      "emoji": "🎭",
+      "words": [
+        {
+          "word": "Stage",
+          "meaning": "خشبة المسرح",
+          "pronunciation": "ستيج"
+        },
+        {
+          "word": "Spotlight",
+          "meaning": "ضوء كاشف للممثل",
+          "pronunciation": "سبوت لايت"
+        },
+        {
+          "word": "Backstage",
+          "meaning": "خلف الكواليس",
+          "pronunciation": "باك ستيج"
+        },
+        {
+          "word": "Understudy",
+          "meaning": "ممثل بديل",
+          "pronunciation": "أندرستَدي"
+        },
+        {
+          "word": "Matinee",
+          "meaning": "عرض مسرحي نهاري",
+          "pronunciation": "ماتيني"
+        },
+        {
+          "word": "Playwright",
+          "meaning": "كاتب مسرحي",
+          "pronunciation": "بلايرايت"
+        },
+        {
+          "word": "Stagehand",
+          "meaning": "عامل تجهيز المسرح",
+          "pronunciation": "ستيج هاند"
+        },
+        {
+          "word": "Props",
+          "meaning": "إكسسوارات ومستلزمات العرض",
+          "pronunciation": "بروبز"
+        },
+        {
+          "word": "Set design",
+          "meaning": "تصميم ديكور المسرح",
+          "pronunciation": "سِت ديزاين"
+        },
+        {
+          "word": "Proscenium",
+          "meaning": "إطار فتحة خشبة المسرح",
+          "pronunciation": "بروسينيَم"
+        },
+        {
+          "word": "Intermission",
+          "meaning": "استراحة بين فصول العرض",
+          "pronunciation": "إنترميشن"
+        },
+        {
+          "word": "Monologue",
+          "meaning": "حديث منفرد طويل",
+          "pronunciation": "مونولوج"
+        },
+        {
+          "word": "Soliloquy",
+          "meaning": "حديث الشخصية مع نفسها",
+          "pronunciation": "سُليلوكي"
+        },
+        {
+          "word": "Script",
+          "meaning": "نص العرض",
+          "pronunciation": "سكريبت"
+        },
+        {
+          "word": "Encore",
+          "meaning": "فقرة إضافية بعد انتهاء العرض",
+          "pronunciation": "أونكور"
+        },
+        {
+          "word": "Box office",
+          "meaning": "شباك التذاكر",
+          "pronunciation": "بوكس أوفِس"
+        },
+        {
+          "word": "Dressing room",
+          "meaning": "غرفة تبديل ملابس الممثلين",
+          "pronunciation": "دريسنج روم"
+        },
+        {
+          "word": "Trapdoor",
+          "meaning": "باب أرضي مخفي في المسرح",
+          "pronunciation": "تراب دور"
+        },
+        {
+          "word": "Fly system",
+          "meaning": "نظام رفع الديكورات والإضاءة",
+          "pronunciation": "فلاي سيستم"
+        },
+        {
+          "word": "Cue",
+          "meaning": "إشارة لبدء الحركة أو الكلام",
+          "pronunciation": "كيو"
+        }
+      ]
+    },
+    {
+      "id": "photography_techniques",
+      "title": "التصوير الفوتوغرافي وتقنياته",
+      "emoji": "📷",
+      "words": [
+        {
+          "word": "Lens",
+          "meaning": "عدسة",
+          "pronunciation": "لينز"
+        },
+        {
+          "word": "Aperture",
+          "meaning": "فتحة العدسة",
+          "pronunciation": "أبرتشر"
+        },
+        {
+          "word": "Shutter",
+          "meaning": "غالق الكاميرا",
+          "pronunciation": "شَتَر"
+        },
+        {
+          "word": "Exposure",
+          "meaning": "التعريض الضوئي",
+          "pronunciation": "إكسبوجر"
+        },
+        {
+          "word": "Tripod",
+          "meaning": "حامل ثلاثي",
+          "pronunciation": "ترايبود"
+        },
+        {
+          "word": "Viewfinder",
+          "meaning": "محدد المنظر",
+          "pronunciation": "فيو فايندر"
+        },
+        {
+          "word": "Autofocus",
+          "meaning": "تركيز تلقائي",
+          "pronunciation": "أوتو فوكس"
+        },
+        {
+          "word": "Panorama",
+          "meaning": "صورة بانورامية",
+          "pronunciation": "بانوراما"
+        },
+        {
+          "word": "Negative",
+          "meaning": "نيجاتيف الصورة",
+          "pronunciation": "نيجاتِف"
+        },
+        {
+          "word": "Darkroom",
+          "meaning": "غرفة تحميض الصور",
+          "pronunciation": "دارك روم"
+        },
+        {
+          "word": "Focal length",
+          "meaning": "البعد البؤري",
+          "pronunciation": "فوكَل لينث"
+        },
+        {
+          "word": "Resolution",
+          "meaning": "دقة الصورة",
+          "pronunciation": "ريزولوشن"
+        },
+        {
+          "word": "Pixel",
+          "meaning": "بكسل",
+          "pronunciation": "بيكسل"
+        },
+        {
+          "word": "Retouching",
+          "meaning": "تنقيح الصورة",
+          "pronunciation": "ريتَتشينج"
+        },
+        {
+          "word": "Snapshot",
+          "meaning": "لقطة سريعة",
+          "pronunciation": "سناب شوت"
+        },
+        {
+          "word": "Close-up",
+          "meaning": "لقطة مقرّبة",
+          "pronunciation": "كلوز أب"
+        },
+        {
+          "word": "Telephoto",
+          "meaning": "عدسة مقربة",
+          "pronunciation": "تيليفوتو"
+        },
+        {
+          "word": "Wide-angle",
+          "meaning": "زاوية واسعة",
+          "pronunciation": "وايد أنجل"
+        },
+        {
+          "word": "Depth of field",
+          "meaning": "عمق المجال",
+          "pronunciation": "دِبث أُف فيلد"
+        },
+        {
+          "word": "Image sensor",
+          "meaning": "مستشعر الصورة",
+          "pronunciation": "إيمج سنسر"
+        }
+      ]
+    },
+    {
+      "id": "herbs_spices",
+      "title": "الأعشاب والتوابل",
+      "emoji": "🌿",
+      "words": [
+        {
+          "word": "Basil",
+          "meaning": "ريحان",
+          "pronunciation": "بازِل"
+        },
+        {
+          "word": "Oregano",
+          "meaning": "أوريجانو",
+          "pronunciation": "أوريجانو"
+        },
+        {
+          "word": "Thyme",
+          "meaning": "زعتر",
+          "pronunciation": "تايم"
+        },
+        {
+          "word": "Rosemary",
+          "meaning": "إكليل الجبل",
+          "pronunciation": "روز ماري"
+        },
+        {
+          "word": "Cumin",
+          "meaning": "كمون",
+          "pronunciation": "كيومن"
+        },
+        {
+          "word": "Turmeric",
+          "meaning": "كركم",
+          "pronunciation": "تِرمِرِك"
+        },
+        {
+          "word": "Paprika",
+          "meaning": "بابريكا",
+          "pronunciation": "بابريكا"
+        },
+        {
+          "word": "Coriander",
+          "meaning": "كزبرة",
+          "pronunciation": "كورياندر"
+        },
+        {
+          "word": "Ginger",
+          "meaning": "زنجبيل",
+          "pronunciation": "جينجر"
+        },
+        {
+          "word": "Cloves",
+          "meaning": "قرنفل",
+          "pronunciation": "كلوفز"
+        },
+        {
+          "word": "Nutmeg",
+          "meaning": "جوزة الطيب",
+          "pronunciation": "نَتمِج"
+        },
+        {
+          "word": "Saffron",
+          "meaning": "زعفران",
+          "pronunciation": "سافرون"
+        },
+        {
+          "word": "Dill",
+          "meaning": "شبت",
+          "pronunciation": "ديل"
+        },
+        {
+          "word": "Parsley",
+          "meaning": "بقدونس",
+          "pronunciation": "بارسلي"
+        },
+        {
+          "word": "Mint",
+          "meaning": "نعناع",
+          "pronunciation": "مينت"
+        },
+        {
+          "word": "Sage",
+          "meaning": "مريمية",
+          "pronunciation": "سيج"
+        },
+        {
+          "word": "Chives",
+          "meaning": "ثوم معمر",
+          "pronunciation": "تشايفز"
+        },
+        {
+          "word": "Cardamom",
+          "meaning": "حبهان أو هيل",
+          "pronunciation": "كاردَمَم"
+        },
+        {
+          "word": "Anise",
+          "meaning": "يانسون",
+          "pronunciation": "أنيس"
+        },
+        {
+          "word": "Allspice",
+          "meaning": "بهار حلو",
+          "pronunciation": "أول سبايس"
+        }
+      ]
+    },
+    {
+      "id": "urban_planning_buildings",
+      "title": "تخطيط المدن والمباني",
+      "emoji": "🏙️",
+      "words": [
+        {
+          "word": "Suburb",
+          "meaning": "ضاحية",
+          "pronunciation": "سَبَرب"
+        },
+        {
+          "word": "Boulevard",
+          "meaning": "شارع عريض رئيسي",
+          "pronunciation": "بوليفارد"
+        },
+        {
+          "word": "Roundabout",
+          "meaning": "دوار مروري",
+          "pronunciation": "راوند أباوت"
+        },
+        {
+          "word": "Crossroads",
+          "meaning": "مفترق طرق",
+          "pronunciation": "كروس رودز"
+        },
+        {
+          "word": "Intersection",
+          "meaning": "تقاطع طرق",
+          "pronunciation": "إنترسِكشن"
+        },
+        {
+          "word": "Alleyway",
+          "meaning": "زقاق ضيق",
+          "pronunciation": "ألي واي"
+        },
+        {
+          "word": "Cul-de-sac",
+          "meaning": "شارع مغلق من نهايته",
+          "pronunciation": "كَل دَ ساك"
+        },
+        {
+          "word": "Skyline",
+          "meaning": "خط أفق المدينة",
+          "pronunciation": "سكاي لاين"
+        },
+        {
+          "word": "Skyscraper",
+          "meaning": "ناطحة سحاب",
+          "pronunciation": "سكاي سكريبر"
+        },
+        {
+          "word": "Apartment block",
+          "meaning": "مبنى شقق سكنية",
+          "pronunciation": "أبارتمنت بلوك"
+        },
+        {
+          "word": "Condominium",
+          "meaning": "شقة بنظام الملكية المشتركة",
+          "pronunciation": "كوندومينيَم"
+        },
+        {
+          "word": "Loft",
+          "meaning": "شقة واسعة مفتوحة التصميم",
+          "pronunciation": "لوفت"
+        },
+        {
+          "word": "Penthouse",
+          "meaning": "شقة فاخرة أعلى المبنى",
+          "pronunciation": "بنت هاوس"
+        },
+        {
+          "word": "Lobby",
+          "meaning": "ردهة مدخل المبنى",
+          "pronunciation": "لوبي"
+        },
+        {
+          "word": "Foyer",
+          "meaning": "بهو أو مدخل داخلي",
+          "pronunciation": "فوييه"
+        },
+        {
+          "word": "Corridor",
+          "meaning": "ممر داخلي",
+          "pronunciation": "كوريدور"
+        },
+        {
+          "word": "Staircase",
+          "meaning": "سُلّم",
+          "pronunciation": "ستيركيس"
+        },
+        {
+          "word": "Atrium",
+          "meaning": "فناء داخلي مسقوف",
+          "pronunciation": "أتريَم"
+        },
+        {
+          "word": "Courtyard",
+          "meaning": "فناء داخلي مفتوح",
+          "pronunciation": "كورت يارد"
+        },
+        {
+          "word": "Balcony",
+          "meaning": "شرفة",
+          "pronunciation": "بالكوني"
+        }
+      ]
+    },
+    {
+      "id": "shipping_logistics",
+      "title": "الشحن والخدمات اللوجستية",
+      "emoji": "📦",
+      "words": [
+        {
+          "word": "Warehouse",
+          "meaning": "مستودع",
+          "pronunciation": "ويرهاوس"
+        },
+        {
+          "word": "Inventory",
+          "meaning": "مخزون",
+          "pronunciation": "إنفِنتوري"
+        },
+        {
+          "word": "Shipment",
+          "meaning": "شحنة",
+          "pronunciation": "شيبمنت"
+        },
+        {
+          "word": "Dispatch",
+          "meaning": "إرسال الشحنات",
+          "pronunciation": "ديسباتش"
+        },
+        {
+          "word": "Parcel",
+          "meaning": "طرد بريدي",
+          "pronunciation": "بارسِل"
+        },
+        {
+          "word": "Postage",
+          "meaning": "رسوم البريد",
+          "pronunciation": "بوستِج"
+        },
+        {
+          "word": "Tracking number",
+          "meaning": "رقم تتبع الشحنة",
+          "pronunciation": "تراكنج نمبر"
+        },
+        {
+          "word": "Packaging",
+          "meaning": "تغليف",
+          "pronunciation": "باكِجنج"
+        },
+        {
+          "word": "Pallet",
+          "meaning": "منصة تحميل البضائع",
+          "pronunciation": "بالِت"
+        },
+        {
+          "word": "Forklift",
+          "meaning": "رافعة شوكية",
+          "pronunciation": "فورك ليفت"
+        },
+        {
+          "word": "Loading dock",
+          "meaning": "منطقة تحميل البضائع",
+          "pronunciation": "لودنج دوك"
+        },
+        {
+          "word": "Conveyor belt",
+          "meaning": "سير ناقل",
+          "pronunciation": "كونڤيير بيلت"
+        },
+        {
+          "word": "Distribution center",
+          "meaning": "مركز توزيع",
+          "pronunciation": "ديستريبيوشن سنتر"
+        },
+        {
+          "word": "Supply chain",
+          "meaning": "سلسلة الإمداد",
+          "pronunciation": "سابلاي تشين"
+        },
+        {
+          "word": "Stocktake",
+          "meaning": "جرد المخزون",
+          "pronunciation": "ستوك تيك"
+        },
+        {
+          "word": "Consignment",
+          "meaning": "بضاعة مرسلة للبيع أو النقل",
+          "pronunciation": "كونسايمنت"
+        },
+        {
+          "word": "Waybill",
+          "meaning": "بوليصة شحن",
+          "pronunciation": "واي بيل"
+        },
+        {
+          "word": "Bill of lading",
+          "meaning": "سند شحن بحري",
+          "pronunciation": "بيل أُف ليدنج"
+        },
+        {
+          "word": "Customs clearance",
+          "meaning": "تخليص جمركي",
+          "pronunciation": "كاستمز كليرنس"
+        },
+        {
+          "word": "Barcode",
+          "meaning": "رمز شريطي",
+          "pronunciation": "بار كود"
+        }
+      ]
+    },
+    {
+      "id": "visual_arts_materials",
+      "title": "الفنون البصرية وخامات الرسم",
+      "emoji": "🖌️",
+      "words": [
+        {
+          "word": "Charcoal",
+          "meaning": "فحم للرسم",
+          "pronunciation": "تشار كول"
+        },
+        {
+          "word": "Pastel",
+          "meaning": "ألوان باستيل",
+          "pronunciation": "باستِل"
+        },
+        {
+          "word": "Watercolor",
+          "meaning": "ألوان مائية",
+          "pronunciation": "ووتر كَلَر"
+        },
+        {
+          "word": "Easel",
+          "meaning": "حامل لوحة الرسم",
+          "pronunciation": "إيزِل"
+        },
+        {
+          "word": "Palette",
+          "meaning": "لوحة مزج الألوان",
+          "pronunciation": "بالِت"
+        },
+        {
+          "word": "Sketch",
+          "meaning": "رسم تخطيطي",
+          "pronunciation": "سكتش"
+        },
+        {
+          "word": "Sketchbook",
+          "meaning": "دفتر الرسم",
+          "pronunciation": "سكتش بوك"
+        },
+        {
+          "word": "Calligraphy",
+          "meaning": "فن الخط",
+          "pronunciation": "كالِجرافي"
+        },
+        {
+          "word": "Engraving",
+          "meaning": "الحفر الفني",
+          "pronunciation": "إنجريفنج"
+        },
+        {
+          "word": "Etching",
+          "meaning": "الحفر بالأحماض",
+          "pronunciation": "إتشينج"
+        },
+        {
+          "word": "Lithography",
+          "meaning": "الطباعة الحجرية",
+          "pronunciation": "ليثوجرافي"
+        },
+        {
+          "word": "Printmaking",
+          "meaning": "فن صناعة المطبوعات",
+          "pronunciation": "برنت ميكنج"
+        },
+        {
+          "word": "Mosaic",
+          "meaning": "فسيفساء",
+          "pronunciation": "موزاييك"
+        },
+        {
+          "word": "Ceramics",
+          "meaning": "فن الخزف",
+          "pronunciation": "سيرامِكس"
+        },
+        {
+          "word": "Kiln",
+          "meaning": "فرن حرق الفخار",
+          "pronunciation": "كيلن"
+        },
+        {
+          "word": "Glaze",
+          "meaning": "طلاء زجاجي للخزف",
+          "pronunciation": "جليز"
+        },
+        {
+          "word": "Varnish",
+          "meaning": "ورنيش",
+          "pronunciation": "ڤارنِش"
+        },
+        {
+          "word": "Pigment",
+          "meaning": "صبغة لونية",
+          "pronunciation": "بيجمِنت"
+        },
+        {
+          "word": "Stencil",
+          "meaning": "قالب تفريغ للرسم",
+          "pronunciation": "ستنسِل"
+        },
+        {
+          "word": "Collage",
+          "meaning": "فن تجميع القصاصات",
+          "pronunciation": "كولاج"
+        }
+      ]
+    }
+  ]
+}

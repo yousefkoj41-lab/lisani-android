@@ -1,0 +1,210 @@
+[
+  {
+    "letter": "A",
+    "uppercase": "A",
+    "lowercase": "a",
+    "name": "إيه",
+    "example": "Apple",
+    "meaning": "تفاحة"
+  },
+  {
+    "letter": "B",
+    "uppercase": "B",
+    "lowercase": "b",
+    "name": "بي",
+    "example": "Book",
+    "meaning": "كتاب"
+  },
+  {
+    "letter": "C",
+    "uppercase": "C",
+    "lowercase": "c",
+    "name": "سي",
+    "example": "Cat",
+    "meaning": "قطة"
+  },
+  {
+    "letter": "D",
+    "uppercase": "D",
+    "lowercase": "d",
+    "name": "دي",
+    "example": "Dog",
+    "meaning": "كلب"
+  },
+  {
+    "letter": "E",
+    "uppercase": "E",
+    "lowercase": "e",
+    "name": "إي",
+    "example": "Elephant",
+    "meaning": "فيل"
+  },
+  {
+    "letter": "F",
+    "uppercase": "F",
+    "lowercase": "f",
+    "name": "إف",
+    "example": "Fish",
+    "meaning": "سمكة"
+  },
+  {
+    "letter": "G",
+    "uppercase": "G",
+    "lowercase": "g",
+    "name": "جي",
+    "example": "Girl",
+    "meaning": "فتاة"
+  },
+  {
+    "letter": "H",
+    "uppercase": "H",
+    "lowercase": "h",
+    "name": "إيتش",
+    "example": "House",
+    "meaning": "منزل"
+  },
+  {
+    "letter": "I",
+    "uppercase": "I",
+    "lowercase": "i",
+    "name": "آي",
+    "example": "Ice",
+    "meaning": "ثلج"
+  },
+  {
+    "letter": "J",
+    "uppercase": "J",
+    "lowercase": "j",
+    "name": "جاي",
+    "example": "Juice",
+    "meaning": "عصير"
+  },
+  {
+    "letter": "K",
+    "uppercase": "K",
+    "lowercase": "k",
+    "name": "كاي",
+    "example": "King",
+    "meaning": "ملك"
+  },
+  {
+    "letter": "L",
+    "uppercase": "L",
+    "lowercase": "l",
+    "name": "إل",
+    "example": "Lion",
+    "meaning": "أسد"
+  },
+  {
+    "letter": "M",
+    "uppercase": "M",
+    "lowercase": "m",
+    "name": "إم",
+    "example": "Moon",
+    "meaning": "قمر"
+  },
+  {
+    "letter": "N",
+    "uppercase": "N",
+    "lowercase": "n",
+    "name": "إن",
+    "example": "Nose",
+    "meaning": "أنف"
+  },
+  {
+    "letter": "O",
+    "uppercase": "O",
+    "lowercase": "o",
+    "name": "أو",
+    "example": "Orange",
+    "meaning": "برتقال"
+  },
+  {
+    "letter": "P",
+    "uppercase": "P",
+    "lowercase": "p",
+    "name": "پي",
+    "example": "Pen",
+    "meaning": "قلم"
+  },
+  {
+    "letter": "Q",
+    "uppercase": "Q",
+    "lowercase": "q",
+    "name": "كيو",
+    "example": "Queen",
+    "meaning": "ملكة"
+  },
+  {
+    "letter": "R",
+    "uppercase": "R",
+    "lowercase": "r",
+    "name": "آر",
+    "example": "Rabbit",
+    "meaning": "أرنب"
+  },
+  {
+    "letter": "S",
+    "uppercase": "S",
+    "lowercase": "s",
+    "name": "إس",
+    "example": "Sun",
+    "meaning": "شمس"
+  },
+  {
+    "letter": "T",
+    "uppercase": "T",
+    "lowercase": "t",
+    "name": "تي",
+    "example": "Tiger",
+    "meaning": "نمر"
+  },
+  {
+    "letter": "U",
+    "uppercase": "U",
+    "lowercase": "u",
+    "name": "يو",
+    "example": "Umbrella",
+    "meaning": "مظلة"
+  },
+  {
+    "letter": "V",
+    "uppercase": "V",
+    "lowercase": "v",
+    "name": "ڤي",
+    "example": "Van",
+    "meaning": "شاحنة صغيرة"
+  },
+  {
+    "letter": "W",
+    "uppercase": "W",
+    "lowercase": "w",
+    "name": "دبليو",
+    "example": "Water",
+    "meaning": "ماء"
+  },
+  {
+    "letter": "X",
+    "uppercase": "X",
+    "lowercase": "x",
+    "name": "إكس",
+    "example": "Xylophone",
+    "meaning": "آلة موسيقية خشبية"
+  },
+  {
+    "letter": "Y",
+    "uppercase": "Y",
+    "lowercase": "y",
+    "name": "واي",
+    "example": "Yellow",
+    "meaning": "أصفر"
+  },
+  {
+    "letter": "Z",
+    "uppercase": "Z",
+    "lowercase": "z",
+    "name": "زي",
+    "example": "Zoo",
+    "meaning": "حديقة حيوانات"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "language": "it",
+  "dialogs": [
+    {
+      "id": "1",
+      "title": "Al bar",
+      "meaning": "في المقهى",
+      "lines": [
+        {
+          "speaker": "Cliente",
+          "text": "Buongiorno. Vorrei un caffè."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Certamente. Desidera altro?"
+        },
+        {
+          "speaker": "Cliente",
+          "text": "Un bicchiere d’acqua, per favore."
+        },
+        {
+          "speaker": "Barista",
+          "text": "Ecco a Lei."
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Incontrare un amico",
+      "meaning": "لقاء صديق",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ciao! Come stai?"
+        },
+        {
+          "speaker": "B",
+          "text": "Molto bene, grazie. E tu?"
+        },
+        {
+          "speaker": "A",
+          "text": "Sto bene. È bello vederti."
+        },
+        {
+          "speaker": "B",
+          "text": "Anche per me."
+        }
+      ]
+    }
+  ]
+}

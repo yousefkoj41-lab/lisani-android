@@ -1,0 +1,111 @@
+{
+  "language": "it",
+  "stories": [
+    {
+      "id": "bar-roma",
+      "title": "Al bar",
+      "summary": "Giulia ordina una bevanda a Roma.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Giulia entra in un piccolo bar a Roma.",
+          "translation": "تدخل جوليا مقهى صغيرًا في روما.",
+          "question": "أين تدخل جوليا؟",
+          "options": [
+            "In un bar",
+            "In una scuola",
+            "In una stazione"
+          ],
+          "answer": 0,
+          "explanation": "Un bar تعني مقهى أو بارًا.",
+          "translation_en": "Giulia enters a small café in Rome.",
+          "question_en": "Where does Giulia go?",
+          "explanation_en": "Un bar means a café or bar."
+        },
+        {
+          "text": "Dice: «Un cappuccino, per favore.»",
+          "translation": "تقول: كابتشينو من فضلك.",
+          "question": "ماذا تطلب جوليا؟",
+          "options": [
+            "Un cappuccino",
+            "Un biglietto",
+            "Un libro"
+          ],
+          "answer": 0,
+          "explanation": "Un cappuccino تعني كابتشينو.",
+          "translation_en": "She says: “A cappuccino, please.”",
+          "question_en": "What does Giulia order?",
+          "explanation_en": "Un cappuccino means a cappuccino."
+        },
+        {
+          "text": "Il cappuccino è caldo e buono.",
+          "translation": "الكابتشينو ساخن ولذيذ.",
+          "question": "كيف كان الكابتشينو؟",
+          "options": [
+            "Caldo e buono",
+            "Freddo e caro",
+            "Piccolo e vuoto"
+          ],
+          "answer": 0,
+          "explanation": "Caldo e buono تعني ساخن ولذيذ.",
+          "translation_en": "The cappuccino is hot and good.",
+          "question_en": "How is the cappuccino?",
+          "explanation_en": "Caldo e buono means hot and good."
+        }
+      ]
+    },
+    {
+      "id": "stazione-italia",
+      "title": "Alla stazione",
+      "summary": "Marco compra un biglietto per Firenze.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Marco arriva alla stazione la mattina.",
+          "translation": "يصل ماركو إلى المحطة صباحًا.",
+          "question": "متى يصل ماركو؟",
+          "options": [
+            "La mattina",
+            "La sera",
+            "A mezzanotte"
+          ],
+          "answer": 0,
+          "explanation": "La mattina تعني في الصباح.",
+          "translation_en": "Marco arrives at the station in the morning.",
+          "question_en": "When does Marco arrive?",
+          "explanation_en": "La mattina means in the morning."
+        },
+        {
+          "text": "Chiede un biglietto per Firenze.",
+          "translation": "يطلب تذكرة إلى فلورنسا.",
+          "question": "إلى أين يريد الذهاب؟",
+          "options": [
+            "A Firenze",
+            "A Roma",
+            "A Milano"
+          ],
+          "answer": 0,
+          "explanation": "Per Firenze تعني إلى فلورنسا.",
+          "translation_en": "He asks for a ticket to Florence.",
+          "question_en": "Where does he want to go?",
+          "explanation_en": "Per Firenze means to Florence."
+        },
+        {
+          "text": "Il treno parte alle dieci.",
+          "translation": "يغادر القطار في الساعة العاشرة.",
+          "question": "متى يغادر القطار؟",
+          "options": [
+            "Alle dieci",
+            "Alle otto",
+            "A mezzogiorno"
+          ],
+          "answer": 0,
+          "explanation": "Alle dieci تعني في العاشرة.",
+          "translation_en": "The train leaves at ten.",
+          "question_en": "When does the train leave?",
+          "explanation_en": "Alle dieci means at ten o’clock."
+        }
+      ]
+    }
+  ]
+}

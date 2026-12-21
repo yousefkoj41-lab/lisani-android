@@ -1,0 +1,12 @@
+<resources>
+    <color name="lisani_navy">#102A35</color>
+    <color name="lisani_primary">#0D8F84</color>
+    <color name="lisani_blue">#347383</color>
+    <color name="lisani_amber">#DEB256</color>
+    <color name="lisani_background">#F6F9F7</color>
+    <color name="lisani_muted">#617578</color>
+    <color name="lisani_success">#18846B</color>
+    <color name="lisani_error">#C6535C</color>
+    <color name="lisani_mint">#E5F3EF</color>
+    <color name="lisani_sand">#FBF2DE</color>
+</resources>

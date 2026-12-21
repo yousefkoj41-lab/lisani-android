@@ -1,0 +1,5082 @@
+{
+  "language": "de",
+  "title": "جمل يومية للمبتدئين",
+  "style": "A1",
+  "categories": [
+    {
+      "id": "greetings",
+      "title": "التحيات",
+      "emoji": "👋",
+      "sentences": [
+        {
+          "id": 1,
+          "sentence": "Hallo!",
+          "meaning": "مرحبًا",
+          "pronunciation": "هالو",
+          "level": "A1"
+        },
+        {
+          "id": 2,
+          "sentence": "Guten Morgen.",
+          "meaning": "صباح الخير",
+          "pronunciation": "جوتن مورجن",
+          "level": "A1"
+        },
+        {
+          "id": 3,
+          "sentence": "Guten Abend.",
+          "meaning": "مساء الخير",
+          "pronunciation": "جوتن آبنت",
+          "level": "A1"
+        },
+        {
+          "id": 4,
+          "sentence": "Wie geht es dir?",
+          "meaning": "كيف حالك؟",
+          "pronunciation": "في جيت إس دير",
+          "level": "A1"
+        },
+        {
+          "id": 5,
+          "sentence": "Mir geht es gut, danke.",
+          "meaning": "أنا بخير، شكرًا",
+          "pronunciation": "مير جيت إس جوت دانكه",
+          "level": "A1"
+        },
+        {
+          "id": 6,
+          "sentence": "Bis später.",
+          "meaning": "أراك لاحقًا",
+          "pronunciation": "بيس شبِيتر",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "introductions",
+      "title": "التعارف",
+      "emoji": "🤝",
+      "sentences": [
+        {
+          "id": 7,
+          "sentence": "Wie heißt du?",
+          "meaning": "ما اسمك؟",
+          "pronunciation": "في هايسْت دو",
+          "level": "A1"
+        },
+        {
+          "id": 8,
+          "sentence": "Ich heiße Sara.",
+          "meaning": "اسمي سارة",
+          "pronunciation": "إيش هايسه سارا",
+          "level": "A1"
+        },
+        {
+          "id": 9,
+          "sentence": "Freut mich.",
+          "meaning": "سعيد بلقائك",
+          "pronunciation": "فرويت ميش",
+          "level": "A1"
+        },
+        {
+          "id": 10,
+          "sentence": "Woher kommst du?",
+          "meaning": "من أين أنت؟",
+          "pronunciation": "فوهير كومست دو",
+          "level": "A1"
+        },
+        {
+          "id": 11,
+          "sentence": "Ich komme aus Ägypten.",
+          "meaning": "أنا من مصر",
+          "pronunciation": "إيش كومه أوس إيجيبتن",
+          "level": "A1"
+        },
+        {
+          "id": 12,
+          "sentence": "Ich bin Student.",
+          "meaning": "أنا طالب",
+          "pronunciation": "إيش بن شتودنت",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "عبارات يومية",
+      "emoji": "💬",
+      "sentences": [
+        {
+          "id": 13,
+          "sentence": "Ich verstehe.",
+          "meaning": "أنا أفهم",
+          "pronunciation": "إيش فِرشتِيه",
+          "level": "A1"
+        },
+        {
+          "id": 14,
+          "sentence": "Ich verstehe nicht.",
+          "meaning": "أنا لا أفهم",
+          "pronunciation": "إيش فِرشتِيه نيشت",
+          "level": "A1"
+        },
+        {
+          "id": 15,
+          "sentence": "Bitte sprechen Sie langsam.",
+          "meaning": "تحدث ببطء من فضلك",
+          "pronunciation": "بيته شبريخن زي لانجسام",
+          "level": "A1"
+        },
+        {
+          "id": 16,
+          "sentence": "Können Sie mir helfen?",
+          "meaning": "هل يمكنك مساعدتي؟",
+          "pronunciation": "كونن زي مير هيلفن",
+          "level": "A1"
+        },
+        {
+          "id": 17,
+          "sentence": "Vielen Dank.",
+          "meaning": "شكرًا جزيلًا",
+          "pronunciation": "فيلن دانك",
+          "level": "A1"
+        },
+        {
+          "id": 18,
+          "sentence": "Gern geschehen.",
+          "meaning": "على الرحب والسعة",
+          "pronunciation": "جيرن جشين",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "في المطعم",
+      "emoji": "🍽️",
+      "sentences": [
+        {
+          "id": 19,
+          "sentence": "Einen Tisch für zwei, bitte.",
+          "meaning": "طاولة لشخصين من فضلك",
+          "pronunciation": "آينن تيش فور تسفاي بيته",
+          "level": "A1"
+        },
+        {
+          "id": 20,
+          "sentence": "Kann ich die Speisekarte sehen?",
+          "meaning": "هل يمكنني رؤية القائمة؟",
+          "pronunciation": "كان إيش دي شبايزه كارته زيهين",
+          "level": "A1"
+        },
+        {
+          "id": 21,
+          "sentence": "Ich möchte Wasser.",
+          "meaning": "أريد ماءً",
+          "pronunciation": "إيش موشته فاسر",
+          "level": "A1"
+        },
+        {
+          "id": 22,
+          "sentence": "Das Essen ist lecker.",
+          "meaning": "الطعام لذيذ",
+          "pronunciation": "داس إسن إز ليكر",
+          "level": "A1"
+        },
+        {
+          "id": 23,
+          "sentence": "Die Rechnung, bitte.",
+          "meaning": "الحساب من فضلك",
+          "pronunciation": "دي ريخنونج بيته",
+          "level": "A1"
+        },
+        {
+          "id": 24,
+          "sentence": "Danke für das Essen.",
+          "meaning": "شكرًا على الوجبة",
+          "pronunciation": "دانكه فور داس إسن",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "السفر",
+      "emoji": "✈️",
+      "sentences": [
+        {
+          "id": 25,
+          "sentence": "Wo ist der Bahnhof?",
+          "meaning": "أين المحطة؟",
+          "pronunciation": "فو إزت دير بانهوف",
+          "level": "A1"
+        },
+        {
+          "id": 26,
+          "sentence": "Ich brauche ein Taxi.",
+          "meaning": "أحتاج سيارة أجرة",
+          "pronunciation": "إيش براوخه آين تاكسي",
+          "level": "A1"
+        },
+        {
+          "id": 27,
+          "sentence": "Wie viel kostet die Fahrkarte?",
+          "meaning": "كم سعر التذكرة؟",
+          "pronunciation": "في فيل كوستت دي فاركارته",
+          "level": "A1"
+        },
+        {
+          "id": 28,
+          "sentence": "Ich habe eine Reservierung.",
+          "meaning": "لدي حجز",
+          "pronunciation": "إيش هابه آينه ريزرفيرونج",
+          "level": "A1"
+        },
+        {
+          "id": 29,
+          "sentence": "Wo ist das Hotel?",
+          "meaning": "أين الفندق؟",
+          "pronunciation": "فو إزت داس هوتيل",
+          "level": "A1"
+        },
+        {
+          "id": 30,
+          "sentence": "Gute Reise!",
+          "meaning": "رحلة آمنة",
+          "pronunciation": "جوته رايزه",
+          "level": "A1"
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_01",
+      "title": "طلبات ومواقف يومية",
+      "emoji": "🧭",
+      "sentences": [
+        {
+          "sentence": "Wo ist das Buch?",
+          "meaning": "أين الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11371
+        },
+        {
+          "sentence": "Wo ist die Tasche?",
+          "meaning": "أين الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11372
+        },
+        {
+          "sentence": "Wo ist das Handy?",
+          "meaning": "أين الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11373
+        },
+        {
+          "sentence": "Wo ist die Fahrkarte?",
+          "meaning": "أين التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11374
+        },
+        {
+          "sentence": "Wo ist der Schlüssel?",
+          "meaning": "أين المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11375
+        },
+        {
+          "sentence": "Wo ist die Tasse?",
+          "meaning": "أين الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11376
+        },
+        {
+          "sentence": "Wo ist die Flasche?",
+          "meaning": "أين الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11377
+        },
+        {
+          "sentence": "Wo ist der Stuhl?",
+          "meaning": "أين الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11378
+        },
+        {
+          "sentence": "Wo ist der Tisch?",
+          "meaning": "أين الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11379
+        },
+        {
+          "sentence": "Wo ist der Computer?",
+          "meaning": "أين الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11380
+        },
+        {
+          "sentence": "Wo ist das Heft?",
+          "meaning": "أين الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11381
+        },
+        {
+          "sentence": "Wo ist der Bleistift?",
+          "meaning": "أين قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11382
+        },
+        {
+          "sentence": "Wo ist die Karte?",
+          "meaning": "أين الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11383
+        },
+        {
+          "sentence": "Wo ist die Kamera?",
+          "meaning": "أين الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11384
+        },
+        {
+          "sentence": "Wo ist der Regenschirm?",
+          "meaning": "أين المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11385
+        },
+        {
+          "sentence": "Wo ist die Jacke?",
+          "meaning": "أين السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11386
+        },
+        {
+          "sentence": "Wo ist das Fahrrad?",
+          "meaning": "أين الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11387
+        },
+        {
+          "sentence": "Wo ist das Auto?",
+          "meaning": "أين السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11388
+        },
+        {
+          "sentence": "Wo ist der Koffer?",
+          "meaning": "أين حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11389
+        },
+        {
+          "sentence": "Wo ist der Reisepass?",
+          "meaning": "أين جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11390
+        },
+        {
+          "sentence": "Wo ist das Wörterbuch?",
+          "meaning": "أين القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11391
+        },
+        {
+          "sentence": "Wo ist die Armbanduhr?",
+          "meaning": "أين الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11392
+        },
+        {
+          "sentence": "Wo ist die Lampe?",
+          "meaning": "أين المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11393
+        },
+        {
+          "sentence": "Wo ist das Spielzeug?",
+          "meaning": "أين اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11394
+        },
+        {
+          "sentence": "Wo ist der Ball?",
+          "meaning": "أين الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11395
+        },
+        {
+          "sentence": "Wo ist die Zeitung?",
+          "meaning": "أين الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11396
+        },
+        {
+          "sentence": "Wo ist der Brief?",
+          "meaning": "أين الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11397
+        },
+        {
+          "sentence": "Ich suche das Buch.",
+          "meaning": "أبحث عن الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11398
+        },
+        {
+          "sentence": "Ich suche die Tasche.",
+          "meaning": "أبحث عن الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11399
+        },
+        {
+          "sentence": "Ich suche das Handy.",
+          "meaning": "أبحث عن الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11400
+        },
+        {
+          "sentence": "Ich suche die Fahrkarte.",
+          "meaning": "أبحث عن التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11401
+        },
+        {
+          "sentence": "Ich suche den Schlüssel.",
+          "meaning": "أبحث عن المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11402
+        },
+        {
+          "sentence": "Ich suche die Tasse.",
+          "meaning": "أبحث عن الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11403
+        },
+        {
+          "sentence": "Ich suche die Flasche.",
+          "meaning": "أبحث عن الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11404
+        },
+        {
+          "sentence": "Ich suche den Stuhl.",
+          "meaning": "أبحث عن الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11405
+        },
+        {
+          "sentence": "Ich suche den Tisch.",
+          "meaning": "أبحث عن الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11406
+        },
+        {
+          "sentence": "Ich suche den Computer.",
+          "meaning": "أبحث عن الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11407
+        },
+        {
+          "sentence": "Ich suche das Heft.",
+          "meaning": "أبحث عن الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11408
+        },
+        {
+          "sentence": "Ich suche den Bleistift.",
+          "meaning": "أبحث عن قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11409
+        },
+        {
+          "sentence": "Ich suche die Karte.",
+          "meaning": "أبحث عن الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11410
+        },
+        {
+          "sentence": "Ich suche die Kamera.",
+          "meaning": "أبحث عن الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11411
+        },
+        {
+          "sentence": "Ich suche den Regenschirm.",
+          "meaning": "أبحث عن المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11412
+        },
+        {
+          "sentence": "Ich suche die Jacke.",
+          "meaning": "أبحث عن السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11413
+        },
+        {
+          "sentence": "Ich suche das Fahrrad.",
+          "meaning": "أبحث عن الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11414
+        },
+        {
+          "sentence": "Ich suche das Auto.",
+          "meaning": "أبحث عن السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11415
+        },
+        {
+          "sentence": "Ich suche den Koffer.",
+          "meaning": "أبحث عن حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11416
+        },
+        {
+          "sentence": "Ich suche den Reisepass.",
+          "meaning": "أبحث عن جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11417
+        },
+        {
+          "sentence": "Ich suche das Wörterbuch.",
+          "meaning": "أبحث عن القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11418
+        },
+        {
+          "sentence": "Ich suche die Armbanduhr.",
+          "meaning": "أبحث عن الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11419
+        },
+        {
+          "sentence": "Ich suche die Lampe.",
+          "meaning": "أبحث عن المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11420
+        },
+        {
+          "sentence": "Ich suche das Spielzeug.",
+          "meaning": "أبحث عن اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11421
+        },
+        {
+          "sentence": "Ich suche den Ball.",
+          "meaning": "أبحث عن الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11422
+        },
+        {
+          "sentence": "Ich suche die Zeitung.",
+          "meaning": "أبحث عن الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11423
+        },
+        {
+          "sentence": "Ich suche den Brief.",
+          "meaning": "أبحث عن الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11424
+        },
+        {
+          "sentence": "Ich möchte das Buch kaufen.",
+          "meaning": "أريد شراء الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11425
+        },
+        {
+          "sentence": "Ich möchte die Tasche kaufen.",
+          "meaning": "أريد شراء الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11426
+        },
+        {
+          "sentence": "Ich möchte das Handy kaufen.",
+          "meaning": "أريد شراء الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11427
+        },
+        {
+          "sentence": "Ich möchte die Fahrkarte kaufen.",
+          "meaning": "أريد شراء التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11428
+        },
+        {
+          "sentence": "Ich möchte den Schlüssel kaufen.",
+          "meaning": "أريد شراء المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11429
+        },
+        {
+          "sentence": "Ich möchte die Tasse kaufen.",
+          "meaning": "أريد شراء الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11430
+        },
+        {
+          "sentence": "Ich möchte die Flasche kaufen.",
+          "meaning": "أريد شراء الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11431
+        },
+        {
+          "sentence": "Ich möchte den Stuhl kaufen.",
+          "meaning": "أريد شراء الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11432
+        },
+        {
+          "sentence": "Ich möchte den Tisch kaufen.",
+          "meaning": "أريد شراء الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11433
+        },
+        {
+          "sentence": "Ich möchte den Computer kaufen.",
+          "meaning": "أريد شراء الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11434
+        },
+        {
+          "sentence": "Ich möchte das Heft kaufen.",
+          "meaning": "أريد شراء الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11435
+        },
+        {
+          "sentence": "Ich möchte den Bleistift kaufen.",
+          "meaning": "أريد شراء قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11436
+        },
+        {
+          "sentence": "Ich möchte die Karte kaufen.",
+          "meaning": "أريد شراء الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11437
+        },
+        {
+          "sentence": "Ich möchte die Kamera kaufen.",
+          "meaning": "أريد شراء الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11438
+        },
+        {
+          "sentence": "Ich möchte den Regenschirm kaufen.",
+          "meaning": "أريد شراء المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11439
+        },
+        {
+          "sentence": "Ich möchte die Jacke kaufen.",
+          "meaning": "أريد شراء السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11440
+        },
+        {
+          "sentence": "Ich möchte das Fahrrad kaufen.",
+          "meaning": "أريد شراء الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11441
+        },
+        {
+          "sentence": "Ich möchte das Auto kaufen.",
+          "meaning": "أريد شراء السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11442
+        },
+        {
+          "sentence": "Ich möchte den Koffer kaufen.",
+          "meaning": "أريد شراء حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11443
+        },
+        {
+          "sentence": "Ich möchte den Reisepass kaufen.",
+          "meaning": "أريد شراء جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11444
+        },
+        {
+          "sentence": "Ich möchte das Wörterbuch kaufen.",
+          "meaning": "أريد شراء القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11445
+        },
+        {
+          "sentence": "Ich möchte die Armbanduhr kaufen.",
+          "meaning": "أريد شراء الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11446
+        },
+        {
+          "sentence": "Ich möchte die Lampe kaufen.",
+          "meaning": "أريد شراء المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11447
+        },
+        {
+          "sentence": "Ich möchte das Spielzeug kaufen.",
+          "meaning": "أريد شراء اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11448
+        },
+        {
+          "sentence": "Ich möchte den Ball kaufen.",
+          "meaning": "أريد شراء الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11449
+        },
+        {
+          "sentence": "Ich möchte die Zeitung kaufen.",
+          "meaning": "أريد شراء الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11450
+        },
+        {
+          "sentence": "Ich möchte den Brief kaufen.",
+          "meaning": "أريد شراء الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11451
+        },
+        {
+          "sentence": "Ich habe das Buch hier.",
+          "meaning": "لدي الكتاب هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11452
+        },
+        {
+          "sentence": "Ich habe die Tasche hier.",
+          "meaning": "لدي الحقيبة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11453
+        },
+        {
+          "sentence": "Ich habe das Handy hier.",
+          "meaning": "لدي الهاتف هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11454
+        },
+        {
+          "sentence": "Ich habe die Fahrkarte hier.",
+          "meaning": "لدي التذكرة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11455
+        },
+        {
+          "sentence": "Ich habe den Schlüssel hier.",
+          "meaning": "لدي المفتاح هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11456
+        },
+        {
+          "sentence": "Ich habe die Tasse hier.",
+          "meaning": "لدي الكوب هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11457
+        },
+        {
+          "sentence": "Ich habe die Flasche hier.",
+          "meaning": "لدي الزجاجة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11458
+        },
+        {
+          "sentence": "Ich habe den Stuhl hier.",
+          "meaning": "لدي الكرسي هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11459
+        },
+        {
+          "sentence": "Ich habe den Tisch hier.",
+          "meaning": "لدي الطاولة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11460
+        },
+        {
+          "sentence": "Ich habe den Computer hier.",
+          "meaning": "لدي الحاسوب هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11461
+        },
+        {
+          "sentence": "Ich habe das Heft hier.",
+          "meaning": "لدي الكراسة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11462
+        },
+        {
+          "sentence": "Ich habe den Bleistift hier.",
+          "meaning": "لدي قلم الرصاص هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11463
+        },
+        {
+          "sentence": "Ich habe die Karte hier.",
+          "meaning": "لدي الخريطة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11464
+        },
+        {
+          "sentence": "Ich habe die Kamera hier.",
+          "meaning": "لدي الكاميرا هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11465
+        },
+        {
+          "sentence": "Ich habe den Regenschirm hier.",
+          "meaning": "لدي المظلة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11466
+        },
+        {
+          "sentence": "Ich habe die Jacke hier.",
+          "meaning": "لدي السترة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11467
+        },
+        {
+          "sentence": "Ich habe das Fahrrad hier.",
+          "meaning": "لدي الدراجة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11468
+        },
+        {
+          "sentence": "Ich habe das Auto hier.",
+          "meaning": "لدي السيارة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11469
+        },
+        {
+          "sentence": "Ich habe den Koffer hier.",
+          "meaning": "لدي حقيبة السفر هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11470
+        },
+        {
+          "sentence": "Ich habe den Reisepass hier.",
+          "meaning": "لدي جواز السفر هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11471
+        },
+        {
+          "sentence": "Ich habe das Wörterbuch hier.",
+          "meaning": "لدي القاموس هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11472
+        },
+        {
+          "sentence": "Ich habe die Armbanduhr hier.",
+          "meaning": "لدي الساعة اليدوية هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11473
+        },
+        {
+          "sentence": "Ich habe die Lampe hier.",
+          "meaning": "لدي المصباح هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11474
+        },
+        {
+          "sentence": "Ich habe das Spielzeug hier.",
+          "meaning": "لدي اللعبة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11475
+        },
+        {
+          "sentence": "Ich habe den Ball hier.",
+          "meaning": "لدي الكرة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11476
+        },
+        {
+          "sentence": "Ich habe die Zeitung hier.",
+          "meaning": "لدي الجريدة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11477
+        },
+        {
+          "sentence": "Ich habe den Brief hier.",
+          "meaning": "لدي الرسالة هنا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11478
+        },
+        {
+          "sentence": "Kannst du das Buch bringen?",
+          "meaning": "هل يمكنك إحضار الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11479
+        },
+        {
+          "sentence": "Kannst du die Tasche bringen?",
+          "meaning": "هل يمكنك إحضار الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11480
+        },
+        {
+          "sentence": "Kannst du das Handy bringen?",
+          "meaning": "هل يمكنك إحضار الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11481
+        },
+        {
+          "sentence": "Kannst du die Fahrkarte bringen?",
+          "meaning": "هل يمكنك إحضار التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11482
+        },
+        {
+          "sentence": "Kannst du den Schlüssel bringen?",
+          "meaning": "هل يمكنك إحضار المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11483
+        },
+        {
+          "sentence": "Kannst du die Tasse bringen?",
+          "meaning": "هل يمكنك إحضار الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11484
+        },
+        {
+          "sentence": "Kannst du die Flasche bringen?",
+          "meaning": "هل يمكنك إحضار الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11485
+        },
+        {
+          "sentence": "Kannst du den Stuhl bringen?",
+          "meaning": "هل يمكنك إحضار الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11486
+        },
+        {
+          "sentence": "Kannst du den Tisch bringen?",
+          "meaning": "هل يمكنك إحضار الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11487
+        },
+        {
+          "sentence": "Kannst du den Computer bringen?",
+          "meaning": "هل يمكنك إحضار الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11488
+        },
+        {
+          "sentence": "Kannst du das Heft bringen?",
+          "meaning": "هل يمكنك إحضار الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11489
+        },
+        {
+          "sentence": "Kannst du den Bleistift bringen?",
+          "meaning": "هل يمكنك إحضار قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11490
+        },
+        {
+          "sentence": "Kannst du die Karte bringen?",
+          "meaning": "هل يمكنك إحضار الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11491
+        },
+        {
+          "sentence": "Kannst du die Kamera bringen?",
+          "meaning": "هل يمكنك إحضار الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11492
+        },
+        {
+          "sentence": "Kannst du den Regenschirm bringen?",
+          "meaning": "هل يمكنك إحضار المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11493
+        },
+        {
+          "sentence": "Kannst du die Jacke bringen?",
+          "meaning": "هل يمكنك إحضار السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11494
+        },
+        {
+          "sentence": "Kannst du das Fahrrad bringen?",
+          "meaning": "هل يمكنك إحضار الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11495
+        },
+        {
+          "sentence": "Kannst du das Auto bringen?",
+          "meaning": "هل يمكنك إحضار السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11496
+        },
+        {
+          "sentence": "Kannst du den Koffer bringen?",
+          "meaning": "هل يمكنك إحضار حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11497
+        },
+        {
+          "sentence": "Kannst du den Reisepass bringen?",
+          "meaning": "هل يمكنك إحضار جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11498
+        },
+        {
+          "sentence": "Kannst du das Wörterbuch bringen?",
+          "meaning": "هل يمكنك إحضار القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11499
+        },
+        {
+          "sentence": "Kannst du die Armbanduhr bringen?",
+          "meaning": "هل يمكنك إحضار الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11500
+        },
+        {
+          "sentence": "Kannst du die Lampe bringen?",
+          "meaning": "هل يمكنك إحضار المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11501
+        },
+        {
+          "sentence": "Kannst du das Spielzeug bringen?",
+          "meaning": "هل يمكنك إحضار اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11502
+        },
+        {
+          "sentence": "Kannst du den Ball bringen?",
+          "meaning": "هل يمكنك إحضار الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11503
+        },
+        {
+          "sentence": "Kannst du die Zeitung bringen?",
+          "meaning": "هل يمكنك إحضار الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11504
+        },
+        {
+          "sentence": "Kannst du den Brief bringen?",
+          "meaning": "هل يمكنك إحضار الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11505
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_02",
+      "title": "الشراء والأشياء الشخصية",
+      "emoji": "🛍️",
+      "sentences": [
+        {
+          "sentence": "Bring mir bitte das Buch.",
+          "meaning": "أحضر لي الكتاب من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11506
+        },
+        {
+          "sentence": "Bring mir bitte die Tasche.",
+          "meaning": "أحضر لي الحقيبة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11507
+        },
+        {
+          "sentence": "Bring mir bitte das Handy.",
+          "meaning": "أحضر لي الهاتف من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11508
+        },
+        {
+          "sentence": "Bring mir bitte die Fahrkarte.",
+          "meaning": "أحضر لي التذكرة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11509
+        },
+        {
+          "sentence": "Bring mir bitte den Schlüssel.",
+          "meaning": "أحضر لي المفتاح من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11510
+        },
+        {
+          "sentence": "Bring mir bitte die Tasse.",
+          "meaning": "أحضر لي الكوب من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11511
+        },
+        {
+          "sentence": "Bring mir bitte die Flasche.",
+          "meaning": "أحضر لي الزجاجة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11512
+        },
+        {
+          "sentence": "Bring mir bitte den Stuhl.",
+          "meaning": "أحضر لي الكرسي من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11513
+        },
+        {
+          "sentence": "Bring mir bitte den Tisch.",
+          "meaning": "أحضر لي الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11514
+        },
+        {
+          "sentence": "Bring mir bitte den Computer.",
+          "meaning": "أحضر لي الحاسوب من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11515
+        },
+        {
+          "sentence": "Bring mir bitte das Heft.",
+          "meaning": "أحضر لي الكراسة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11516
+        },
+        {
+          "sentence": "Bring mir bitte den Bleistift.",
+          "meaning": "أحضر لي قلم الرصاص من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11517
+        },
+        {
+          "sentence": "Bring mir bitte die Karte.",
+          "meaning": "أحضر لي الخريطة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11518
+        },
+        {
+          "sentence": "Bring mir bitte die Kamera.",
+          "meaning": "أحضر لي الكاميرا من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11519
+        },
+        {
+          "sentence": "Bring mir bitte den Regenschirm.",
+          "meaning": "أحضر لي المظلة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11520
+        },
+        {
+          "sentence": "Bring mir bitte die Jacke.",
+          "meaning": "أحضر لي السترة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11521
+        },
+        {
+          "sentence": "Bring mir bitte das Fahrrad.",
+          "meaning": "أحضر لي الدراجة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11522
+        },
+        {
+          "sentence": "Bring mir bitte das Auto.",
+          "meaning": "أحضر لي السيارة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11523
+        },
+        {
+          "sentence": "Bring mir bitte den Koffer.",
+          "meaning": "أحضر لي حقيبة السفر من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11524
+        },
+        {
+          "sentence": "Bring mir bitte den Reisepass.",
+          "meaning": "أحضر لي جواز السفر من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11525
+        },
+        {
+          "sentence": "Bring mir bitte das Wörterbuch.",
+          "meaning": "أحضر لي القاموس من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11526
+        },
+        {
+          "sentence": "Bring mir bitte die Armbanduhr.",
+          "meaning": "أحضر لي الساعة اليدوية من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11527
+        },
+        {
+          "sentence": "Bring mir bitte die Lampe.",
+          "meaning": "أحضر لي المصباح من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11528
+        },
+        {
+          "sentence": "Bring mir bitte das Spielzeug.",
+          "meaning": "أحضر لي اللعبة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11529
+        },
+        {
+          "sentence": "Bring mir bitte den Ball.",
+          "meaning": "أحضر لي الكرة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11530
+        },
+        {
+          "sentence": "Bring mir bitte die Zeitung.",
+          "meaning": "أحضر لي الجريدة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11531
+        },
+        {
+          "sentence": "Bring mir bitte den Brief.",
+          "meaning": "أحضر لي الرسالة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11532
+        },
+        {
+          "sentence": "Ich habe das Buch gestern gekauft.",
+          "meaning": "اشتريت الكتاب أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11533
+        },
+        {
+          "sentence": "Ich habe die Tasche gestern gekauft.",
+          "meaning": "اشتريت الحقيبة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11534
+        },
+        {
+          "sentence": "Ich habe das Handy gestern gekauft.",
+          "meaning": "اشتريت الهاتف أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11535
+        },
+        {
+          "sentence": "Ich habe die Fahrkarte gestern gekauft.",
+          "meaning": "اشتريت التذكرة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11536
+        },
+        {
+          "sentence": "Ich habe den Schlüssel gestern gekauft.",
+          "meaning": "اشتريت المفتاح أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11537
+        },
+        {
+          "sentence": "Ich habe die Tasse gestern gekauft.",
+          "meaning": "اشتريت الكوب أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11538
+        },
+        {
+          "sentence": "Ich habe die Flasche gestern gekauft.",
+          "meaning": "اشتريت الزجاجة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11539
+        },
+        {
+          "sentence": "Ich habe den Stuhl gestern gekauft.",
+          "meaning": "اشتريت الكرسي أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11540
+        },
+        {
+          "sentence": "Ich habe den Tisch gestern gekauft.",
+          "meaning": "اشتريت الطاولة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11541
+        },
+        {
+          "sentence": "Ich habe den Computer gestern gekauft.",
+          "meaning": "اشتريت الحاسوب أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11542
+        },
+        {
+          "sentence": "Ich habe das Heft gestern gekauft.",
+          "meaning": "اشتريت الكراسة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11543
+        },
+        {
+          "sentence": "Ich habe den Bleistift gestern gekauft.",
+          "meaning": "اشتريت قلم الرصاص أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11544
+        },
+        {
+          "sentence": "Ich habe die Karte gestern gekauft.",
+          "meaning": "اشتريت الخريطة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11545
+        },
+        {
+          "sentence": "Ich habe die Kamera gestern gekauft.",
+          "meaning": "اشتريت الكاميرا أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11546
+        },
+        {
+          "sentence": "Ich habe den Regenschirm gestern gekauft.",
+          "meaning": "اشتريت المظلة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11547
+        },
+        {
+          "sentence": "Ich habe die Jacke gestern gekauft.",
+          "meaning": "اشتريت السترة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11548
+        },
+        {
+          "sentence": "Ich habe das Fahrrad gestern gekauft.",
+          "meaning": "اشتريت الدراجة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11549
+        },
+        {
+          "sentence": "Ich habe das Auto gestern gekauft.",
+          "meaning": "اشتريت السيارة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11550
+        },
+        {
+          "sentence": "Ich habe den Koffer gestern gekauft.",
+          "meaning": "اشتريت حقيبة السفر أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11551
+        },
+        {
+          "sentence": "Ich habe den Reisepass gestern gekauft.",
+          "meaning": "اشتريت جواز السفر أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11552
+        },
+        {
+          "sentence": "Ich habe das Wörterbuch gestern gekauft.",
+          "meaning": "اشتريت القاموس أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11553
+        },
+        {
+          "sentence": "Ich habe die Armbanduhr gestern gekauft.",
+          "meaning": "اشتريت الساعة اليدوية أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11554
+        },
+        {
+          "sentence": "Ich habe die Lampe gestern gekauft.",
+          "meaning": "اشتريت المصباح أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11555
+        },
+        {
+          "sentence": "Ich habe das Spielzeug gestern gekauft.",
+          "meaning": "اشتريت اللعبة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11556
+        },
+        {
+          "sentence": "Ich habe den Ball gestern gekauft.",
+          "meaning": "اشتريت الكرة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11557
+        },
+        {
+          "sentence": "Ich habe die Zeitung gestern gekauft.",
+          "meaning": "اشتريت الجريدة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11558
+        },
+        {
+          "sentence": "Ich habe den Brief gestern gekauft.",
+          "meaning": "اشتريت الرسالة أمس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11559
+        },
+        {
+          "sentence": "Morgen benutze ich das Buch.",
+          "meaning": "سأستخدم الكتاب غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11560
+        },
+        {
+          "sentence": "Morgen benutze ich die Tasche.",
+          "meaning": "سأستخدم الحقيبة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11561
+        },
+        {
+          "sentence": "Morgen benutze ich das Handy.",
+          "meaning": "سأستخدم الهاتف غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11562
+        },
+        {
+          "sentence": "Morgen benutze ich die Fahrkarte.",
+          "meaning": "سأستخدم التذكرة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11563
+        },
+        {
+          "sentence": "Morgen benutze ich den Schlüssel.",
+          "meaning": "سأستخدم المفتاح غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11564
+        },
+        {
+          "sentence": "Morgen benutze ich die Tasse.",
+          "meaning": "سأستخدم الكوب غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11565
+        },
+        {
+          "sentence": "Morgen benutze ich die Flasche.",
+          "meaning": "سأستخدم الزجاجة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11566
+        },
+        {
+          "sentence": "Morgen benutze ich den Stuhl.",
+          "meaning": "سأستخدم الكرسي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11567
+        },
+        {
+          "sentence": "Morgen benutze ich den Tisch.",
+          "meaning": "سأستخدم الطاولة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11568
+        },
+        {
+          "sentence": "Morgen benutze ich den Computer.",
+          "meaning": "سأستخدم الحاسوب غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11569
+        },
+        {
+          "sentence": "Morgen benutze ich das Heft.",
+          "meaning": "سأستخدم الكراسة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11570
+        },
+        {
+          "sentence": "Morgen benutze ich den Bleistift.",
+          "meaning": "سأستخدم قلم الرصاص غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11571
+        },
+        {
+          "sentence": "Morgen benutze ich die Karte.",
+          "meaning": "سأستخدم الخريطة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11572
+        },
+        {
+          "sentence": "Morgen benutze ich die Kamera.",
+          "meaning": "سأستخدم الكاميرا غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11573
+        },
+        {
+          "sentence": "Morgen benutze ich den Regenschirm.",
+          "meaning": "سأستخدم المظلة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11574
+        },
+        {
+          "sentence": "Morgen benutze ich die Jacke.",
+          "meaning": "سأستخدم السترة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11575
+        },
+        {
+          "sentence": "Morgen benutze ich das Fahrrad.",
+          "meaning": "سأستخدم الدراجة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11576
+        },
+        {
+          "sentence": "Morgen benutze ich das Auto.",
+          "meaning": "سأستخدم السيارة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11577
+        },
+        {
+          "sentence": "Morgen benutze ich den Koffer.",
+          "meaning": "سأستخدم حقيبة السفر غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11578
+        },
+        {
+          "sentence": "Morgen benutze ich den Reisepass.",
+          "meaning": "سأستخدم جواز السفر غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11579
+        },
+        {
+          "sentence": "Morgen benutze ich das Wörterbuch.",
+          "meaning": "سأستخدم القاموس غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11580
+        },
+        {
+          "sentence": "Morgen benutze ich die Armbanduhr.",
+          "meaning": "سأستخدم الساعة اليدوية غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11581
+        },
+        {
+          "sentence": "Morgen benutze ich die Lampe.",
+          "meaning": "سأستخدم المصباح غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11582
+        },
+        {
+          "sentence": "Morgen benutze ich das Spielzeug.",
+          "meaning": "سأستخدم اللعبة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11583
+        },
+        {
+          "sentence": "Morgen benutze ich den Ball.",
+          "meaning": "سأستخدم الكرة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11584
+        },
+        {
+          "sentence": "Morgen benutze ich die Zeitung.",
+          "meaning": "سأستخدم الجريدة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11585
+        },
+        {
+          "sentence": "Morgen benutze ich den Brief.",
+          "meaning": "سأستخدم الرسالة غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11586
+        },
+        {
+          "sentence": "Sie mag das Buch.",
+          "meaning": "هي تحب الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11587
+        },
+        {
+          "sentence": "Sie mag die Tasche.",
+          "meaning": "هي تحب الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11588
+        },
+        {
+          "sentence": "Sie mag das Handy.",
+          "meaning": "هي تحب الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11589
+        },
+        {
+          "sentence": "Sie mag die Fahrkarte.",
+          "meaning": "هي تحب التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11590
+        },
+        {
+          "sentence": "Sie mag den Schlüssel.",
+          "meaning": "هي تحب المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11591
+        },
+        {
+          "sentence": "Sie mag die Tasse.",
+          "meaning": "هي تحب الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11592
+        },
+        {
+          "sentence": "Sie mag die Flasche.",
+          "meaning": "هي تحب الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11593
+        },
+        {
+          "sentence": "Sie mag den Stuhl.",
+          "meaning": "هي تحب الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11594
+        },
+        {
+          "sentence": "Sie mag den Tisch.",
+          "meaning": "هي تحب الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11595
+        },
+        {
+          "sentence": "Sie mag den Computer.",
+          "meaning": "هي تحب الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11596
+        },
+        {
+          "sentence": "Sie mag das Heft.",
+          "meaning": "هي تحب الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11597
+        },
+        {
+          "sentence": "Sie mag den Bleistift.",
+          "meaning": "هي تحب قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11598
+        },
+        {
+          "sentence": "Sie mag die Karte.",
+          "meaning": "هي تحب الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11599
+        },
+        {
+          "sentence": "Sie mag die Kamera.",
+          "meaning": "هي تحب الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11600
+        },
+        {
+          "sentence": "Sie mag den Regenschirm.",
+          "meaning": "هي تحب المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11601
+        },
+        {
+          "sentence": "Sie mag die Jacke.",
+          "meaning": "هي تحب السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11602
+        },
+        {
+          "sentence": "Sie mag das Fahrrad.",
+          "meaning": "هي تحب الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11603
+        },
+        {
+          "sentence": "Sie mag das Auto.",
+          "meaning": "هي تحب السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11604
+        },
+        {
+          "sentence": "Sie mag den Koffer.",
+          "meaning": "هي تحب حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11605
+        },
+        {
+          "sentence": "Sie mag den Reisepass.",
+          "meaning": "هي تحب جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11606
+        },
+        {
+          "sentence": "Sie mag das Wörterbuch.",
+          "meaning": "هي تحب القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11607
+        },
+        {
+          "sentence": "Sie mag die Armbanduhr.",
+          "meaning": "هي تحب الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11608
+        },
+        {
+          "sentence": "Sie mag die Lampe.",
+          "meaning": "هي تحب المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11609
+        },
+        {
+          "sentence": "Sie mag das Spielzeug.",
+          "meaning": "هي تحب اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11610
+        },
+        {
+          "sentence": "Sie mag den Ball.",
+          "meaning": "هي تحب الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11611
+        },
+        {
+          "sentence": "Sie mag die Zeitung.",
+          "meaning": "هي تحب الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11612
+        },
+        {
+          "sentence": "Sie mag den Brief.",
+          "meaning": "هي تحب الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11613
+        },
+        {
+          "sentence": "Er sucht das Buch.",
+          "meaning": "هو يبحث عن الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11614
+        },
+        {
+          "sentence": "Er sucht die Tasche.",
+          "meaning": "هو يبحث عن الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11615
+        },
+        {
+          "sentence": "Er sucht das Handy.",
+          "meaning": "هو يبحث عن الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11616
+        },
+        {
+          "sentence": "Er sucht die Fahrkarte.",
+          "meaning": "هو يبحث عن التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11617
+        },
+        {
+          "sentence": "Er sucht den Schlüssel.",
+          "meaning": "هو يبحث عن المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11618
+        },
+        {
+          "sentence": "Er sucht die Tasse.",
+          "meaning": "هو يبحث عن الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11619
+        },
+        {
+          "sentence": "Er sucht die Flasche.",
+          "meaning": "هو يبحث عن الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11620
+        },
+        {
+          "sentence": "Er sucht den Stuhl.",
+          "meaning": "هو يبحث عن الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11621
+        },
+        {
+          "sentence": "Er sucht den Tisch.",
+          "meaning": "هو يبحث عن الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11622
+        },
+        {
+          "sentence": "Er sucht den Computer.",
+          "meaning": "هو يبحث عن الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11623
+        },
+        {
+          "sentence": "Er sucht das Heft.",
+          "meaning": "هو يبحث عن الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11624
+        },
+        {
+          "sentence": "Er sucht den Bleistift.",
+          "meaning": "هو يبحث عن قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11625
+        },
+        {
+          "sentence": "Er sucht die Karte.",
+          "meaning": "هو يبحث عن الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11626
+        },
+        {
+          "sentence": "Er sucht die Kamera.",
+          "meaning": "هو يبحث عن الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11627
+        },
+        {
+          "sentence": "Er sucht den Regenschirm.",
+          "meaning": "هو يبحث عن المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11628
+        },
+        {
+          "sentence": "Er sucht die Jacke.",
+          "meaning": "هو يبحث عن السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11629
+        },
+        {
+          "sentence": "Er sucht das Fahrrad.",
+          "meaning": "هو يبحث عن الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11630
+        },
+        {
+          "sentence": "Er sucht das Auto.",
+          "meaning": "هو يبحث عن السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11631
+        },
+        {
+          "sentence": "Er sucht den Koffer.",
+          "meaning": "هو يبحث عن حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11632
+        },
+        {
+          "sentence": "Er sucht den Reisepass.",
+          "meaning": "هو يبحث عن جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11633
+        },
+        {
+          "sentence": "Er sucht das Wörterbuch.",
+          "meaning": "هو يبحث عن القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11634
+        },
+        {
+          "sentence": "Er sucht die Armbanduhr.",
+          "meaning": "هو يبحث عن الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11635
+        },
+        {
+          "sentence": "Er sucht die Lampe.",
+          "meaning": "هو يبحث عن المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11636
+        },
+        {
+          "sentence": "Er sucht das Spielzeug.",
+          "meaning": "هو يبحث عن اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11637
+        },
+        {
+          "sentence": "Er sucht den Ball.",
+          "meaning": "هو يبحث عن الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11638
+        },
+        {
+          "sentence": "Er sucht die Zeitung.",
+          "meaning": "هو يبحث عن الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11639
+        },
+        {
+          "sentence": "Er sucht den Brief.",
+          "meaning": "هو يبحث عن الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11640
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_03",
+      "title": "التواصل وطرح الأسئلة",
+      "emoji": "💬",
+      "sentences": [
+        {
+          "sentence": "Wir brauchen das Buch heute.",
+          "meaning": "نحتاج إلى الكتاب اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11641
+        },
+        {
+          "sentence": "Wir brauchen die Tasche heute.",
+          "meaning": "نحتاج إلى الحقيبة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11642
+        },
+        {
+          "sentence": "Wir brauchen das Handy heute.",
+          "meaning": "نحتاج إلى الهاتف اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11643
+        },
+        {
+          "sentence": "Wir brauchen die Fahrkarte heute.",
+          "meaning": "نحتاج إلى التذكرة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11644
+        },
+        {
+          "sentence": "Wir brauchen den Schlüssel heute.",
+          "meaning": "نحتاج إلى المفتاح اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11645
+        },
+        {
+          "sentence": "Wir brauchen die Tasse heute.",
+          "meaning": "نحتاج إلى الكوب اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11646
+        },
+        {
+          "sentence": "Wir brauchen die Flasche heute.",
+          "meaning": "نحتاج إلى الزجاجة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11647
+        },
+        {
+          "sentence": "Wir brauchen den Stuhl heute.",
+          "meaning": "نحتاج إلى الكرسي اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11648
+        },
+        {
+          "sentence": "Wir brauchen den Tisch heute.",
+          "meaning": "نحتاج إلى الطاولة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11649
+        },
+        {
+          "sentence": "Wir brauchen den Computer heute.",
+          "meaning": "نحتاج إلى الحاسوب اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11650
+        },
+        {
+          "sentence": "Wir brauchen das Heft heute.",
+          "meaning": "نحتاج إلى الكراسة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11651
+        },
+        {
+          "sentence": "Wir brauchen den Bleistift heute.",
+          "meaning": "نحتاج إلى قلم الرصاص اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11652
+        },
+        {
+          "sentence": "Wir brauchen die Karte heute.",
+          "meaning": "نحتاج إلى الخريطة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11653
+        },
+        {
+          "sentence": "Wir brauchen die Kamera heute.",
+          "meaning": "نحتاج إلى الكاميرا اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11654
+        },
+        {
+          "sentence": "Wir brauchen den Regenschirm heute.",
+          "meaning": "نحتاج إلى المظلة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11655
+        },
+        {
+          "sentence": "Wir brauchen die Jacke heute.",
+          "meaning": "نحتاج إلى السترة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11656
+        },
+        {
+          "sentence": "Wir brauchen das Fahrrad heute.",
+          "meaning": "نحتاج إلى الدراجة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11657
+        },
+        {
+          "sentence": "Wir brauchen das Auto heute.",
+          "meaning": "نحتاج إلى السيارة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11658
+        },
+        {
+          "sentence": "Wir brauchen den Koffer heute.",
+          "meaning": "نحتاج إلى حقيبة السفر اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11659
+        },
+        {
+          "sentence": "Wir brauchen den Reisepass heute.",
+          "meaning": "نحتاج إلى جواز السفر اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11660
+        },
+        {
+          "sentence": "Wir brauchen das Wörterbuch heute.",
+          "meaning": "نحتاج إلى القاموس اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11661
+        },
+        {
+          "sentence": "Wir brauchen die Armbanduhr heute.",
+          "meaning": "نحتاج إلى الساعة اليدوية اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11662
+        },
+        {
+          "sentence": "Wir brauchen die Lampe heute.",
+          "meaning": "نحتاج إلى المصباح اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11663
+        },
+        {
+          "sentence": "Wir brauchen das Spielzeug heute.",
+          "meaning": "نحتاج إلى اللعبة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11664
+        },
+        {
+          "sentence": "Wir brauchen den Ball heute.",
+          "meaning": "نحتاج إلى الكرة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11665
+        },
+        {
+          "sentence": "Wir brauchen die Zeitung heute.",
+          "meaning": "نحتاج إلى الجريدة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11666
+        },
+        {
+          "sentence": "Wir brauchen den Brief heute.",
+          "meaning": "نحتاج إلى الرسالة اليوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11667
+        },
+        {
+          "sentence": "Hast du das Buch?",
+          "meaning": "هل لديك الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11668
+        },
+        {
+          "sentence": "Hast du die Tasche?",
+          "meaning": "هل لديك الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11669
+        },
+        {
+          "sentence": "Hast du das Handy?",
+          "meaning": "هل لديك الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11670
+        },
+        {
+          "sentence": "Hast du die Fahrkarte?",
+          "meaning": "هل لديك التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11671
+        },
+        {
+          "sentence": "Hast du den Schlüssel?",
+          "meaning": "هل لديك المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11672
+        },
+        {
+          "sentence": "Hast du die Tasse?",
+          "meaning": "هل لديك الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11673
+        },
+        {
+          "sentence": "Hast du die Flasche?",
+          "meaning": "هل لديك الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11674
+        },
+        {
+          "sentence": "Hast du den Stuhl?",
+          "meaning": "هل لديك الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11675
+        },
+        {
+          "sentence": "Hast du den Tisch?",
+          "meaning": "هل لديك الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11676
+        },
+        {
+          "sentence": "Hast du den Computer?",
+          "meaning": "هل لديك الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11677
+        },
+        {
+          "sentence": "Hast du das Heft?",
+          "meaning": "هل لديك الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11678
+        },
+        {
+          "sentence": "Hast du den Bleistift?",
+          "meaning": "هل لديك قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11679
+        },
+        {
+          "sentence": "Hast du die Karte?",
+          "meaning": "هل لديك الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11680
+        },
+        {
+          "sentence": "Hast du die Kamera?",
+          "meaning": "هل لديك الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11681
+        },
+        {
+          "sentence": "Hast du den Regenschirm?",
+          "meaning": "هل لديك المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11682
+        },
+        {
+          "sentence": "Hast du die Jacke?",
+          "meaning": "هل لديك السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11683
+        },
+        {
+          "sentence": "Hast du das Fahrrad?",
+          "meaning": "هل لديك الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11684
+        },
+        {
+          "sentence": "Hast du das Auto?",
+          "meaning": "هل لديك السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11685
+        },
+        {
+          "sentence": "Hast du den Koffer?",
+          "meaning": "هل لديك حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11686
+        },
+        {
+          "sentence": "Hast du den Reisepass?",
+          "meaning": "هل لديك جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11687
+        },
+        {
+          "sentence": "Hast du das Wörterbuch?",
+          "meaning": "هل لديك القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11688
+        },
+        {
+          "sentence": "Hast du die Armbanduhr?",
+          "meaning": "هل لديك الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11689
+        },
+        {
+          "sentence": "Hast du die Lampe?",
+          "meaning": "هل لديك المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11690
+        },
+        {
+          "sentence": "Hast du das Spielzeug?",
+          "meaning": "هل لديك اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11691
+        },
+        {
+          "sentence": "Hast du den Ball?",
+          "meaning": "هل لديك الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11692
+        },
+        {
+          "sentence": "Hast du die Zeitung?",
+          "meaning": "هل لديك الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11693
+        },
+        {
+          "sentence": "Hast du den Brief?",
+          "meaning": "هل لديك الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11694
+        },
+        {
+          "sentence": "Ich kann das Buch nicht finden.",
+          "meaning": "لا أستطيع العثور على الكتاب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11695
+        },
+        {
+          "sentence": "Ich kann die Tasche nicht finden.",
+          "meaning": "لا أستطيع العثور على الحقيبة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11696
+        },
+        {
+          "sentence": "Ich kann das Handy nicht finden.",
+          "meaning": "لا أستطيع العثور على الهاتف.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11697
+        },
+        {
+          "sentence": "Ich kann die Fahrkarte nicht finden.",
+          "meaning": "لا أستطيع العثور على التذكرة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11698
+        },
+        {
+          "sentence": "Ich kann den Schlüssel nicht finden.",
+          "meaning": "لا أستطيع العثور على المفتاح.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11699
+        },
+        {
+          "sentence": "Ich kann die Tasse nicht finden.",
+          "meaning": "لا أستطيع العثور على الكوب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11700
+        },
+        {
+          "sentence": "Ich kann die Flasche nicht finden.",
+          "meaning": "لا أستطيع العثور على الزجاجة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11701
+        },
+        {
+          "sentence": "Ich kann den Stuhl nicht finden.",
+          "meaning": "لا أستطيع العثور على الكرسي.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11702
+        },
+        {
+          "sentence": "Ich kann den Tisch nicht finden.",
+          "meaning": "لا أستطيع العثور على الطاولة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11703
+        },
+        {
+          "sentence": "Ich kann den Computer nicht finden.",
+          "meaning": "لا أستطيع العثور على الحاسوب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11704
+        },
+        {
+          "sentence": "Ich kann das Heft nicht finden.",
+          "meaning": "لا أستطيع العثور على الكراسة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11705
+        },
+        {
+          "sentence": "Ich kann den Bleistift nicht finden.",
+          "meaning": "لا أستطيع العثور على قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11706
+        },
+        {
+          "sentence": "Ich kann die Karte nicht finden.",
+          "meaning": "لا أستطيع العثور على الخريطة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11707
+        },
+        {
+          "sentence": "Ich kann die Kamera nicht finden.",
+          "meaning": "لا أستطيع العثور على الكاميرا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11708
+        },
+        {
+          "sentence": "Ich kann den Regenschirm nicht finden.",
+          "meaning": "لا أستطيع العثور على المظلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11709
+        },
+        {
+          "sentence": "Ich kann die Jacke nicht finden.",
+          "meaning": "لا أستطيع العثور على السترة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11710
+        },
+        {
+          "sentence": "Ich kann das Fahrrad nicht finden.",
+          "meaning": "لا أستطيع العثور على الدراجة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11711
+        },
+        {
+          "sentence": "Ich kann das Auto nicht finden.",
+          "meaning": "لا أستطيع العثور على السيارة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11712
+        },
+        {
+          "sentence": "Ich kann den Koffer nicht finden.",
+          "meaning": "لا أستطيع العثور على حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11713
+        },
+        {
+          "sentence": "Ich kann den Reisepass nicht finden.",
+          "meaning": "لا أستطيع العثور على جواز السفر.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11714
+        },
+        {
+          "sentence": "Ich kann das Wörterbuch nicht finden.",
+          "meaning": "لا أستطيع العثور على القاموس.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11715
+        },
+        {
+          "sentence": "Ich kann die Armbanduhr nicht finden.",
+          "meaning": "لا أستطيع العثور على الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11716
+        },
+        {
+          "sentence": "Ich kann die Lampe nicht finden.",
+          "meaning": "لا أستطيع العثور على المصباح.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11717
+        },
+        {
+          "sentence": "Ich kann das Spielzeug nicht finden.",
+          "meaning": "لا أستطيع العثور على اللعبة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11718
+        },
+        {
+          "sentence": "Ich kann den Ball nicht finden.",
+          "meaning": "لا أستطيع العثور على الكرة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11719
+        },
+        {
+          "sentence": "Ich kann die Zeitung nicht finden.",
+          "meaning": "لا أستطيع العثور على الجريدة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11720
+        },
+        {
+          "sentence": "Ich kann den Brief nicht finden.",
+          "meaning": "لا أستطيع العثور على الرسالة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11721
+        },
+        {
+          "sentence": "Leg das Buch bitte auf den Tisch.",
+          "meaning": "ضع الكتاب على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11722
+        },
+        {
+          "sentence": "Leg die Tasche bitte auf den Tisch.",
+          "meaning": "ضع الحقيبة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11723
+        },
+        {
+          "sentence": "Leg das Handy bitte auf den Tisch.",
+          "meaning": "ضع الهاتف على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11724
+        },
+        {
+          "sentence": "Leg die Fahrkarte bitte auf den Tisch.",
+          "meaning": "ضع التذكرة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11725
+        },
+        {
+          "sentence": "Leg den Schlüssel bitte auf den Tisch.",
+          "meaning": "ضع المفتاح على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11726
+        },
+        {
+          "sentence": "Leg die Tasse bitte auf den Tisch.",
+          "meaning": "ضع الكوب على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11727
+        },
+        {
+          "sentence": "Leg die Flasche bitte auf den Tisch.",
+          "meaning": "ضع الزجاجة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11728
+        },
+        {
+          "sentence": "Leg den Stuhl bitte auf den Tisch.",
+          "meaning": "ضع الكرسي على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11729
+        },
+        {
+          "sentence": "Leg den Tisch bitte auf den Tisch.",
+          "meaning": "ضع الطاولة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11730
+        },
+        {
+          "sentence": "Leg den Computer bitte auf den Tisch.",
+          "meaning": "ضع الحاسوب على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11731
+        },
+        {
+          "sentence": "Leg das Heft bitte auf den Tisch.",
+          "meaning": "ضع الكراسة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11732
+        },
+        {
+          "sentence": "Leg den Bleistift bitte auf den Tisch.",
+          "meaning": "ضع قلم الرصاص على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11733
+        },
+        {
+          "sentence": "Leg die Karte bitte auf den Tisch.",
+          "meaning": "ضع الخريطة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11734
+        },
+        {
+          "sentence": "Leg die Kamera bitte auf den Tisch.",
+          "meaning": "ضع الكاميرا على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11735
+        },
+        {
+          "sentence": "Leg den Regenschirm bitte auf den Tisch.",
+          "meaning": "ضع المظلة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11736
+        },
+        {
+          "sentence": "Leg die Jacke bitte auf den Tisch.",
+          "meaning": "ضع السترة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11737
+        },
+        {
+          "sentence": "Leg das Fahrrad bitte auf den Tisch.",
+          "meaning": "ضع الدراجة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11738
+        },
+        {
+          "sentence": "Leg das Auto bitte auf den Tisch.",
+          "meaning": "ضع السيارة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11739
+        },
+        {
+          "sentence": "Leg den Koffer bitte auf den Tisch.",
+          "meaning": "ضع حقيبة السفر على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11740
+        },
+        {
+          "sentence": "Leg den Reisepass bitte auf den Tisch.",
+          "meaning": "ضع جواز السفر على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11741
+        },
+        {
+          "sentence": "Leg das Wörterbuch bitte auf den Tisch.",
+          "meaning": "ضع القاموس على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11742
+        },
+        {
+          "sentence": "Leg die Armbanduhr bitte auf den Tisch.",
+          "meaning": "ضع الساعة اليدوية على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11743
+        },
+        {
+          "sentence": "Leg die Lampe bitte auf den Tisch.",
+          "meaning": "ضع المصباح على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11744
+        },
+        {
+          "sentence": "Leg das Spielzeug bitte auf den Tisch.",
+          "meaning": "ضع اللعبة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11745
+        },
+        {
+          "sentence": "Leg den Ball bitte auf den Tisch.",
+          "meaning": "ضع الكرة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11746
+        },
+        {
+          "sentence": "Leg die Zeitung bitte auf den Tisch.",
+          "meaning": "ضع الجريدة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11747
+        },
+        {
+          "sentence": "Leg den Brief bitte auf den Tisch.",
+          "meaning": "ضع الرسالة على الطاولة من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11748
+        },
+        {
+          "sentence": "Nimm das Buch mit.",
+          "meaning": "خذ الكتاب معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11749
+        },
+        {
+          "sentence": "Nimm die Tasche mit.",
+          "meaning": "خذ الحقيبة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11750
+        },
+        {
+          "sentence": "Nimm das Handy mit.",
+          "meaning": "خذ الهاتف معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11751
+        },
+        {
+          "sentence": "Nimm die Fahrkarte mit.",
+          "meaning": "خذ التذكرة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11752
+        },
+        {
+          "sentence": "Nimm den Schlüssel mit.",
+          "meaning": "خذ المفتاح معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11753
+        },
+        {
+          "sentence": "Nimm die Tasse mit.",
+          "meaning": "خذ الكوب معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11754
+        },
+        {
+          "sentence": "Nimm die Flasche mit.",
+          "meaning": "خذ الزجاجة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11755
+        },
+        {
+          "sentence": "Nimm den Stuhl mit.",
+          "meaning": "خذ الكرسي معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11756
+        },
+        {
+          "sentence": "Nimm den Tisch mit.",
+          "meaning": "خذ الطاولة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11757
+        },
+        {
+          "sentence": "Nimm den Computer mit.",
+          "meaning": "خذ الحاسوب معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11758
+        },
+        {
+          "sentence": "Nimm das Heft mit.",
+          "meaning": "خذ الكراسة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11759
+        },
+        {
+          "sentence": "Nimm den Bleistift mit.",
+          "meaning": "خذ قلم الرصاص معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11760
+        },
+        {
+          "sentence": "Nimm die Karte mit.",
+          "meaning": "خذ الخريطة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11761
+        },
+        {
+          "sentence": "Nimm die Kamera mit.",
+          "meaning": "خذ الكاميرا معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11762
+        },
+        {
+          "sentence": "Nimm den Regenschirm mit.",
+          "meaning": "خذ المظلة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11763
+        },
+        {
+          "sentence": "Nimm die Jacke mit.",
+          "meaning": "خذ السترة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11764
+        },
+        {
+          "sentence": "Nimm das Fahrrad mit.",
+          "meaning": "خذ الدراجة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11765
+        },
+        {
+          "sentence": "Nimm das Auto mit.",
+          "meaning": "خذ السيارة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11766
+        },
+        {
+          "sentence": "Nimm den Koffer mit.",
+          "meaning": "خذ حقيبة السفر معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11767
+        },
+        {
+          "sentence": "Nimm den Reisepass mit.",
+          "meaning": "خذ جواز السفر معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11768
+        },
+        {
+          "sentence": "Nimm das Wörterbuch mit.",
+          "meaning": "خذ القاموس معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11769
+        },
+        {
+          "sentence": "Nimm die Armbanduhr mit.",
+          "meaning": "خذ الساعة اليدوية معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11770
+        },
+        {
+          "sentence": "Nimm die Lampe mit.",
+          "meaning": "خذ المصباح معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11771
+        },
+        {
+          "sentence": "Nimm das Spielzeug mit.",
+          "meaning": "خذ اللعبة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11772
+        },
+        {
+          "sentence": "Nimm den Ball mit.",
+          "meaning": "خذ الكرة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11773
+        },
+        {
+          "sentence": "Nimm die Zeitung mit.",
+          "meaning": "خذ الجريدة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11774
+        },
+        {
+          "sentence": "Nimm den Brief mit.",
+          "meaning": "خذ الرسالة معك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11775
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_04",
+      "title": "المنزل والدراسة",
+      "emoji": "🏠",
+      "sentences": [
+        {
+          "sentence": "Ich habe das Buch neben der Tür gefunden.",
+          "meaning": "وجدت الكتاب بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11776
+        },
+        {
+          "sentence": "Ich habe die Tasche neben der Tür gefunden.",
+          "meaning": "وجدت الحقيبة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11777
+        },
+        {
+          "sentence": "Ich habe das Handy neben der Tür gefunden.",
+          "meaning": "وجدت الهاتف بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11778
+        },
+        {
+          "sentence": "Ich habe die Fahrkarte neben der Tür gefunden.",
+          "meaning": "وجدت التذكرة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11779
+        },
+        {
+          "sentence": "Ich habe den Schlüssel neben der Tür gefunden.",
+          "meaning": "وجدت المفتاح بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11780
+        },
+        {
+          "sentence": "Ich habe die Tasse neben der Tür gefunden.",
+          "meaning": "وجدت الكوب بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11781
+        },
+        {
+          "sentence": "Ich habe die Flasche neben der Tür gefunden.",
+          "meaning": "وجدت الزجاجة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11782
+        },
+        {
+          "sentence": "Ich habe den Stuhl neben der Tür gefunden.",
+          "meaning": "وجدت الكرسي بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11783
+        },
+        {
+          "sentence": "Ich habe den Tisch neben der Tür gefunden.",
+          "meaning": "وجدت الطاولة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11784
+        },
+        {
+          "sentence": "Ich habe den Computer neben der Tür gefunden.",
+          "meaning": "وجدت الحاسوب بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11785
+        },
+        {
+          "sentence": "Ich habe das Heft neben der Tür gefunden.",
+          "meaning": "وجدت الكراسة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11786
+        },
+        {
+          "sentence": "Ich habe den Bleistift neben der Tür gefunden.",
+          "meaning": "وجدت قلم الرصاص بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11787
+        },
+        {
+          "sentence": "Ich habe die Karte neben der Tür gefunden.",
+          "meaning": "وجدت الخريطة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11788
+        },
+        {
+          "sentence": "Ich habe die Kamera neben der Tür gefunden.",
+          "meaning": "وجدت الكاميرا بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11789
+        },
+        {
+          "sentence": "Ich habe den Regenschirm neben der Tür gefunden.",
+          "meaning": "وجدت المظلة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11790
+        },
+        {
+          "sentence": "Ich habe die Jacke neben der Tür gefunden.",
+          "meaning": "وجدت السترة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11791
+        },
+        {
+          "sentence": "Ich habe das Fahrrad neben der Tür gefunden.",
+          "meaning": "وجدت الدراجة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11792
+        },
+        {
+          "sentence": "Ich habe das Auto neben der Tür gefunden.",
+          "meaning": "وجدت السيارة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11793
+        },
+        {
+          "sentence": "Ich habe den Koffer neben der Tür gefunden.",
+          "meaning": "وجدت حقيبة السفر بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11794
+        },
+        {
+          "sentence": "Ich habe den Reisepass neben der Tür gefunden.",
+          "meaning": "وجدت جواز السفر بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11795
+        },
+        {
+          "sentence": "Ich habe das Wörterbuch neben der Tür gefunden.",
+          "meaning": "وجدت القاموس بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11796
+        },
+        {
+          "sentence": "Ich habe die Armbanduhr neben der Tür gefunden.",
+          "meaning": "وجدت الساعة اليدوية بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11797
+        },
+        {
+          "sentence": "Ich habe die Lampe neben der Tür gefunden.",
+          "meaning": "وجدت المصباح بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11798
+        },
+        {
+          "sentence": "Ich habe das Spielzeug neben der Tür gefunden.",
+          "meaning": "وجدت اللعبة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11799
+        },
+        {
+          "sentence": "Ich habe den Ball neben der Tür gefunden.",
+          "meaning": "وجدت الكرة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11800
+        },
+        {
+          "sentence": "Ich habe die Zeitung neben der Tür gefunden.",
+          "meaning": "وجدت الجريدة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11801
+        },
+        {
+          "sentence": "Ich habe den Brief neben der Tür gefunden.",
+          "meaning": "وجدت الرسالة بالقرب من الباب.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11802
+        },
+        {
+          "sentence": "Ich benutze das Buch jeden Tag.",
+          "meaning": "أستخدم الكتاب كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11803
+        },
+        {
+          "sentence": "Ich benutze die Tasche jeden Tag.",
+          "meaning": "أستخدم الحقيبة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11804
+        },
+        {
+          "sentence": "Ich benutze das Handy jeden Tag.",
+          "meaning": "أستخدم الهاتف كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11805
+        },
+        {
+          "sentence": "Ich benutze die Fahrkarte jeden Tag.",
+          "meaning": "أستخدم التذكرة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11806
+        },
+        {
+          "sentence": "Ich benutze den Schlüssel jeden Tag.",
+          "meaning": "أستخدم المفتاح كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11807
+        },
+        {
+          "sentence": "Ich benutze die Tasse jeden Tag.",
+          "meaning": "أستخدم الكوب كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11808
+        },
+        {
+          "sentence": "Ich benutze die Flasche jeden Tag.",
+          "meaning": "أستخدم الزجاجة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11809
+        },
+        {
+          "sentence": "Ich benutze den Stuhl jeden Tag.",
+          "meaning": "أستخدم الكرسي كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11810
+        },
+        {
+          "sentence": "Ich benutze den Tisch jeden Tag.",
+          "meaning": "أستخدم الطاولة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11811
+        },
+        {
+          "sentence": "Ich benutze den Computer jeden Tag.",
+          "meaning": "أستخدم الحاسوب كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11812
+        },
+        {
+          "sentence": "Ich benutze das Heft jeden Tag.",
+          "meaning": "أستخدم الكراسة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11813
+        },
+        {
+          "sentence": "Ich benutze den Bleistift jeden Tag.",
+          "meaning": "أستخدم قلم الرصاص كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11814
+        },
+        {
+          "sentence": "Ich benutze die Karte jeden Tag.",
+          "meaning": "أستخدم الخريطة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11815
+        },
+        {
+          "sentence": "Ich benutze die Kamera jeden Tag.",
+          "meaning": "أستخدم الكاميرا كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11816
+        },
+        {
+          "sentence": "Ich benutze den Regenschirm jeden Tag.",
+          "meaning": "أستخدم المظلة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11817
+        },
+        {
+          "sentence": "Ich benutze die Jacke jeden Tag.",
+          "meaning": "أستخدم السترة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11818
+        },
+        {
+          "sentence": "Ich benutze das Fahrrad jeden Tag.",
+          "meaning": "أستخدم الدراجة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11819
+        },
+        {
+          "sentence": "Ich benutze das Auto jeden Tag.",
+          "meaning": "أستخدم السيارة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11820
+        },
+        {
+          "sentence": "Ich benutze den Koffer jeden Tag.",
+          "meaning": "أستخدم حقيبة السفر كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11821
+        },
+        {
+          "sentence": "Ich benutze den Reisepass jeden Tag.",
+          "meaning": "أستخدم جواز السفر كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11822
+        },
+        {
+          "sentence": "Ich benutze das Wörterbuch jeden Tag.",
+          "meaning": "أستخدم القاموس كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11823
+        },
+        {
+          "sentence": "Ich benutze die Armbanduhr jeden Tag.",
+          "meaning": "أستخدم الساعة اليدوية كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11824
+        },
+        {
+          "sentence": "Ich benutze die Lampe jeden Tag.",
+          "meaning": "أستخدم المصباح كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11825
+        },
+        {
+          "sentence": "Ich benutze das Spielzeug jeden Tag.",
+          "meaning": "أستخدم اللعبة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11826
+        },
+        {
+          "sentence": "Ich benutze den Ball jeden Tag.",
+          "meaning": "أستخدم الكرة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11827
+        },
+        {
+          "sentence": "Ich benutze die Zeitung jeden Tag.",
+          "meaning": "أستخدم الجريدة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11828
+        },
+        {
+          "sentence": "Ich benutze den Brief jeden Tag.",
+          "meaning": "أستخدم الرسالة كل يوم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11829
+        },
+        {
+          "sentence": "Ich habe das Buch zu Hause gelassen.",
+          "meaning": "تركت الكتاب في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11830
+        },
+        {
+          "sentence": "Ich habe die Tasche zu Hause gelassen.",
+          "meaning": "تركت الحقيبة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11831
+        },
+        {
+          "sentence": "Ich habe das Handy zu Hause gelassen.",
+          "meaning": "تركت الهاتف في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11832
+        },
+        {
+          "sentence": "Ich habe die Fahrkarte zu Hause gelassen.",
+          "meaning": "تركت التذكرة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11833
+        },
+        {
+          "sentence": "Ich habe den Schlüssel zu Hause gelassen.",
+          "meaning": "تركت المفتاح في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11834
+        },
+        {
+          "sentence": "Ich habe die Tasse zu Hause gelassen.",
+          "meaning": "تركت الكوب في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11835
+        },
+        {
+          "sentence": "Ich habe die Flasche zu Hause gelassen.",
+          "meaning": "تركت الزجاجة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11836
+        },
+        {
+          "sentence": "Ich habe den Stuhl zu Hause gelassen.",
+          "meaning": "تركت الكرسي في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11837
+        },
+        {
+          "sentence": "Ich habe den Tisch zu Hause gelassen.",
+          "meaning": "تركت الطاولة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11838
+        },
+        {
+          "sentence": "Ich habe den Computer zu Hause gelassen.",
+          "meaning": "تركت الحاسوب في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11839
+        },
+        {
+          "sentence": "Ich habe das Heft zu Hause gelassen.",
+          "meaning": "تركت الكراسة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11840
+        },
+        {
+          "sentence": "Ich habe den Bleistift zu Hause gelassen.",
+          "meaning": "تركت قلم الرصاص في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11841
+        },
+        {
+          "sentence": "Ich habe die Karte zu Hause gelassen.",
+          "meaning": "تركت الخريطة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11842
+        },
+        {
+          "sentence": "Ich habe die Kamera zu Hause gelassen.",
+          "meaning": "تركت الكاميرا في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11843
+        },
+        {
+          "sentence": "Ich habe den Regenschirm zu Hause gelassen.",
+          "meaning": "تركت المظلة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11844
+        },
+        {
+          "sentence": "Ich habe die Jacke zu Hause gelassen.",
+          "meaning": "تركت السترة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11845
+        },
+        {
+          "sentence": "Ich habe das Fahrrad zu Hause gelassen.",
+          "meaning": "تركت الدراجة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11846
+        },
+        {
+          "sentence": "Ich habe das Auto zu Hause gelassen.",
+          "meaning": "تركت السيارة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11847
+        },
+        {
+          "sentence": "Ich habe den Koffer zu Hause gelassen.",
+          "meaning": "تركت حقيبة السفر في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11848
+        },
+        {
+          "sentence": "Ich habe den Reisepass zu Hause gelassen.",
+          "meaning": "تركت جواز السفر في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11849
+        },
+        {
+          "sentence": "Ich habe das Wörterbuch zu Hause gelassen.",
+          "meaning": "تركت القاموس في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11850
+        },
+        {
+          "sentence": "Ich habe die Armbanduhr zu Hause gelassen.",
+          "meaning": "تركت الساعة اليدوية في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11851
+        },
+        {
+          "sentence": "Ich habe die Lampe zu Hause gelassen.",
+          "meaning": "تركت المصباح في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11852
+        },
+        {
+          "sentence": "Ich habe das Spielzeug zu Hause gelassen.",
+          "meaning": "تركت اللعبة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11853
+        },
+        {
+          "sentence": "Ich habe den Ball zu Hause gelassen.",
+          "meaning": "تركت الكرة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11854
+        },
+        {
+          "sentence": "Ich habe die Zeitung zu Hause gelassen.",
+          "meaning": "تركت الجريدة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11855
+        },
+        {
+          "sentence": "Ich habe den Brief zu Hause gelassen.",
+          "meaning": "تركت الرسالة في المنزل.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11856
+        },
+        {
+          "sentence": "Sie benutzen das Buch gerade.",
+          "meaning": "هم يستخدمون الكتاب الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11857
+        },
+        {
+          "sentence": "Sie benutzen die Tasche gerade.",
+          "meaning": "هم يستخدمون الحقيبة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11858
+        },
+        {
+          "sentence": "Sie benutzen das Handy gerade.",
+          "meaning": "هم يستخدمون الهاتف الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11859
+        },
+        {
+          "sentence": "Sie benutzen die Fahrkarte gerade.",
+          "meaning": "هم يستخدمون التذكرة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11860
+        },
+        {
+          "sentence": "Sie benutzen den Schlüssel gerade.",
+          "meaning": "هم يستخدمون المفتاح الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11861
+        },
+        {
+          "sentence": "Sie benutzen die Tasse gerade.",
+          "meaning": "هم يستخدمون الكوب الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11862
+        },
+        {
+          "sentence": "Sie benutzen die Flasche gerade.",
+          "meaning": "هم يستخدمون الزجاجة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11863
+        },
+        {
+          "sentence": "Sie benutzen den Stuhl gerade.",
+          "meaning": "هم يستخدمون الكرسي الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11864
+        },
+        {
+          "sentence": "Sie benutzen den Tisch gerade.",
+          "meaning": "هم يستخدمون الطاولة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11865
+        },
+        {
+          "sentence": "Sie benutzen den Computer gerade.",
+          "meaning": "هم يستخدمون الحاسوب الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11866
+        },
+        {
+          "sentence": "Sie benutzen das Heft gerade.",
+          "meaning": "هم يستخدمون الكراسة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11867
+        },
+        {
+          "sentence": "Sie benutzen den Bleistift gerade.",
+          "meaning": "هم يستخدمون قلم الرصاص الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11868
+        },
+        {
+          "sentence": "Sie benutzen die Karte gerade.",
+          "meaning": "هم يستخدمون الخريطة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11869
+        },
+        {
+          "sentence": "Sie benutzen die Kamera gerade.",
+          "meaning": "هم يستخدمون الكاميرا الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11870
+        },
+        {
+          "sentence": "Sie benutzen den Regenschirm gerade.",
+          "meaning": "هم يستخدمون المظلة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11871
+        },
+        {
+          "sentence": "Sie benutzen die Jacke gerade.",
+          "meaning": "هم يستخدمون السترة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11872
+        },
+        {
+          "sentence": "Sie benutzen das Fahrrad gerade.",
+          "meaning": "هم يستخدمون الدراجة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11873
+        },
+        {
+          "sentence": "Sie benutzen das Auto gerade.",
+          "meaning": "هم يستخدمون السيارة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11874
+        },
+        {
+          "sentence": "Sie benutzen den Koffer gerade.",
+          "meaning": "هم يستخدمون حقيبة السفر الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11875
+        },
+        {
+          "sentence": "Sie benutzen den Reisepass gerade.",
+          "meaning": "هم يستخدمون جواز السفر الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11876
+        },
+        {
+          "sentence": "Sie benutzen das Wörterbuch gerade.",
+          "meaning": "هم يستخدمون القاموس الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11877
+        },
+        {
+          "sentence": "Sie benutzen die Armbanduhr gerade.",
+          "meaning": "هم يستخدمون الساعة اليدوية الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11878
+        },
+        {
+          "sentence": "Sie benutzen die Lampe gerade.",
+          "meaning": "هم يستخدمون المصباح الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11879
+        },
+        {
+          "sentence": "Sie benutzen das Spielzeug gerade.",
+          "meaning": "هم يستخدمون اللعبة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11880
+        },
+        {
+          "sentence": "Sie benutzen den Ball gerade.",
+          "meaning": "هم يستخدمون الكرة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11881
+        },
+        {
+          "sentence": "Sie benutzen die Zeitung gerade.",
+          "meaning": "هم يستخدمون الجريدة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11882
+        },
+        {
+          "sentence": "Sie benutzen den Brief gerade.",
+          "meaning": "هم يستخدمون الرسالة الآن.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11883
+        },
+        {
+          "sentence": "Kann ich das Buch ausleihen?",
+          "meaning": "هل يمكنني استعارة الكتاب؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11884
+        },
+        {
+          "sentence": "Kann ich die Tasche ausleihen?",
+          "meaning": "هل يمكنني استعارة الحقيبة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11885
+        },
+        {
+          "sentence": "Kann ich das Handy ausleihen?",
+          "meaning": "هل يمكنني استعارة الهاتف؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11886
+        },
+        {
+          "sentence": "Kann ich die Fahrkarte ausleihen?",
+          "meaning": "هل يمكنني استعارة التذكرة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11887
+        },
+        {
+          "sentence": "Kann ich den Schlüssel ausleihen?",
+          "meaning": "هل يمكنني استعارة المفتاح؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11888
+        },
+        {
+          "sentence": "Kann ich die Tasse ausleihen?",
+          "meaning": "هل يمكنني استعارة الكوب؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11889
+        },
+        {
+          "sentence": "Kann ich die Flasche ausleihen?",
+          "meaning": "هل يمكنني استعارة الزجاجة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11890
+        },
+        {
+          "sentence": "Kann ich den Stuhl ausleihen?",
+          "meaning": "هل يمكنني استعارة الكرسي؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11891
+        },
+        {
+          "sentence": "Kann ich den Tisch ausleihen?",
+          "meaning": "هل يمكنني استعارة الطاولة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11892
+        },
+        {
+          "sentence": "Kann ich den Computer ausleihen?",
+          "meaning": "هل يمكنني استعارة الحاسوب؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11893
+        },
+        {
+          "sentence": "Kann ich das Heft ausleihen?",
+          "meaning": "هل يمكنني استعارة الكراسة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11894
+        },
+        {
+          "sentence": "Kann ich den Bleistift ausleihen?",
+          "meaning": "هل يمكنني استعارة قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11895
+        },
+        {
+          "sentence": "Kann ich die Karte ausleihen?",
+          "meaning": "هل يمكنني استعارة الخريطة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11896
+        },
+        {
+          "sentence": "Kann ich die Kamera ausleihen?",
+          "meaning": "هل يمكنني استعارة الكاميرا؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11897
+        },
+        {
+          "sentence": "Kann ich den Regenschirm ausleihen?",
+          "meaning": "هل يمكنني استعارة المظلة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11898
+        },
+        {
+          "sentence": "Kann ich die Jacke ausleihen?",
+          "meaning": "هل يمكنني استعارة السترة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11899
+        },
+        {
+          "sentence": "Kann ich das Fahrrad ausleihen?",
+          "meaning": "هل يمكنني استعارة الدراجة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11900
+        },
+        {
+          "sentence": "Kann ich das Auto ausleihen?",
+          "meaning": "هل يمكنني استعارة السيارة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11901
+        },
+        {
+          "sentence": "Kann ich den Koffer ausleihen?",
+          "meaning": "هل يمكنني استعارة حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11902
+        },
+        {
+          "sentence": "Kann ich den Reisepass ausleihen?",
+          "meaning": "هل يمكنني استعارة جواز السفر؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11903
+        },
+        {
+          "sentence": "Kann ich das Wörterbuch ausleihen?",
+          "meaning": "هل يمكنني استعارة القاموس؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11904
+        },
+        {
+          "sentence": "Kann ich die Armbanduhr ausleihen?",
+          "meaning": "هل يمكنني استعارة الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11905
+        },
+        {
+          "sentence": "Kann ich die Lampe ausleihen?",
+          "meaning": "هل يمكنني استعارة المصباح؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11906
+        },
+        {
+          "sentence": "Kann ich das Spielzeug ausleihen?",
+          "meaning": "هل يمكنني استعارة اللعبة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11907
+        },
+        {
+          "sentence": "Kann ich den Ball ausleihen?",
+          "meaning": "هل يمكنني استعارة الكرة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11908
+        },
+        {
+          "sentence": "Kann ich die Zeitung ausleihen?",
+          "meaning": "هل يمكنني استعارة الجريدة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11909
+        },
+        {
+          "sentence": "Kann ich den Brief ausleihen?",
+          "meaning": "هل يمكنني استعارة الرسالة؟",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11910
+        }
+      ]
+    },
+    {
+      "id": "practice_daily_05",
+      "title": "المراجعة والتصرفات اليومية",
+      "emoji": "📘",
+      "sentences": [
+        {
+          "sentence": "Bitte reinige das Buch.",
+          "meaning": "من فضلك نظّف الكتاب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11911
+        },
+        {
+          "sentence": "Bitte reinige die Tasche.",
+          "meaning": "من فضلك نظّف الحقيبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11912
+        },
+        {
+          "sentence": "Bitte reinige das Handy.",
+          "meaning": "من فضلك نظّف الهاتف.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11913
+        },
+        {
+          "sentence": "Bitte reinige die Fahrkarte.",
+          "meaning": "من فضلك نظّف التذكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11914
+        },
+        {
+          "sentence": "Bitte reinige den Schlüssel.",
+          "meaning": "من فضلك نظّف المفتاح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11915
+        },
+        {
+          "sentence": "Bitte reinige die Tasse.",
+          "meaning": "من فضلك نظّف الكوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11916
+        },
+        {
+          "sentence": "Bitte reinige die Flasche.",
+          "meaning": "من فضلك نظّف الزجاجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11917
+        },
+        {
+          "sentence": "Bitte reinige den Stuhl.",
+          "meaning": "من فضلك نظّف الكرسي.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11918
+        },
+        {
+          "sentence": "Bitte reinige den Tisch.",
+          "meaning": "من فضلك نظّف الطاولة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11919
+        },
+        {
+          "sentence": "Bitte reinige den Computer.",
+          "meaning": "من فضلك نظّف الحاسوب.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11920
+        },
+        {
+          "sentence": "Bitte reinige das Heft.",
+          "meaning": "من فضلك نظّف الكراسة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11921
+        },
+        {
+          "sentence": "Bitte reinige den Bleistift.",
+          "meaning": "من فضلك نظّف قلم الرصاص.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11922
+        },
+        {
+          "sentence": "Bitte reinige die Karte.",
+          "meaning": "من فضلك نظّف الخريطة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11923
+        },
+        {
+          "sentence": "Bitte reinige die Kamera.",
+          "meaning": "من فضلك نظّف الكاميرا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11924
+        },
+        {
+          "sentence": "Bitte reinige den Regenschirm.",
+          "meaning": "من فضلك نظّف المظلة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11925
+        },
+        {
+          "sentence": "Bitte reinige die Jacke.",
+          "meaning": "من فضلك نظّف السترة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11926
+        },
+        {
+          "sentence": "Bitte reinige das Fahrrad.",
+          "meaning": "من فضلك نظّف الدراجة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11927
+        },
+        {
+          "sentence": "Bitte reinige das Auto.",
+          "meaning": "من فضلك نظّف السيارة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11928
+        },
+        {
+          "sentence": "Bitte reinige den Koffer.",
+          "meaning": "من فضلك نظّف حقيبة السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11929
+        },
+        {
+          "sentence": "Bitte reinige den Reisepass.",
+          "meaning": "من فضلك نظّف جواز السفر.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11930
+        },
+        {
+          "sentence": "Bitte reinige das Wörterbuch.",
+          "meaning": "من فضلك نظّف القاموس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11931
+        },
+        {
+          "sentence": "Bitte reinige die Armbanduhr.",
+          "meaning": "من فضلك نظّف الساعة اليدوية.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11932
+        },
+        {
+          "sentence": "Bitte reinige die Lampe.",
+          "meaning": "من فضلك نظّف المصباح.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11933
+        },
+        {
+          "sentence": "Bitte reinige das Spielzeug.",
+          "meaning": "من فضلك نظّف اللعبة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11934
+        },
+        {
+          "sentence": "Bitte reinige den Ball.",
+          "meaning": "من فضلك نظّف الكرة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11935
+        },
+        {
+          "sentence": "Bitte reinige die Zeitung.",
+          "meaning": "من فضلك نظّف الجريدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11936
+        },
+        {
+          "sentence": "Bitte reinige den Brief.",
+          "meaning": "من فضلك نظّف الرسالة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11937
+        },
+        {
+          "sentence": "Ich habe das Buch für die Reise ausgewählt.",
+          "meaning": "اخترت الكتاب للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11938
+        },
+        {
+          "sentence": "Ich habe die Tasche für die Reise ausgewählt.",
+          "meaning": "اخترت الحقيبة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11939
+        },
+        {
+          "sentence": "Ich habe das Handy für die Reise ausgewählt.",
+          "meaning": "اخترت الهاتف للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11940
+        },
+        {
+          "sentence": "Ich habe die Fahrkarte für die Reise ausgewählt.",
+          "meaning": "اخترت التذكرة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11941
+        },
+        {
+          "sentence": "Ich habe den Schlüssel für die Reise ausgewählt.",
+          "meaning": "اخترت المفتاح للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11942
+        },
+        {
+          "sentence": "Ich habe die Tasse für die Reise ausgewählt.",
+          "meaning": "اخترت الكوب للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11943
+        },
+        {
+          "sentence": "Ich habe die Flasche für die Reise ausgewählt.",
+          "meaning": "اخترت الزجاجة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11944
+        },
+        {
+          "sentence": "Ich habe den Stuhl für die Reise ausgewählt.",
+          "meaning": "اخترت الكرسي للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11945
+        },
+        {
+          "sentence": "Ich habe den Tisch für die Reise ausgewählt.",
+          "meaning": "اخترت الطاولة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11946
+        },
+        {
+          "sentence": "Ich habe den Computer für die Reise ausgewählt.",
+          "meaning": "اخترت الحاسوب للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11947
+        },
+        {
+          "sentence": "Ich habe das Heft für die Reise ausgewählt.",
+          "meaning": "اخترت الكراسة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11948
+        },
+        {
+          "sentence": "Ich habe den Bleistift für die Reise ausgewählt.",
+          "meaning": "اخترت قلم الرصاص للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11949
+        },
+        {
+          "sentence": "Ich habe die Karte für die Reise ausgewählt.",
+          "meaning": "اخترت الخريطة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11950
+        },
+        {
+          "sentence": "Ich habe die Kamera für die Reise ausgewählt.",
+          "meaning": "اخترت الكاميرا للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11951
+        },
+        {
+          "sentence": "Ich habe den Regenschirm für die Reise ausgewählt.",
+          "meaning": "اخترت المظلة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11952
+        },
+        {
+          "sentence": "Ich habe die Jacke für die Reise ausgewählt.",
+          "meaning": "اخترت السترة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11953
+        },
+        {
+          "sentence": "Ich habe das Fahrrad für die Reise ausgewählt.",
+          "meaning": "اخترت الدراجة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11954
+        },
+        {
+          "sentence": "Ich habe das Auto für die Reise ausgewählt.",
+          "meaning": "اخترت السيارة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11955
+        },
+        {
+          "sentence": "Ich habe den Koffer für die Reise ausgewählt.",
+          "meaning": "اخترت حقيبة السفر للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11956
+        },
+        {
+          "sentence": "Ich habe den Reisepass für die Reise ausgewählt.",
+          "meaning": "اخترت جواز السفر للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11957
+        },
+        {
+          "sentence": "Ich habe das Wörterbuch für die Reise ausgewählt.",
+          "meaning": "اخترت القاموس للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11958
+        },
+        {
+          "sentence": "Ich habe die Armbanduhr für die Reise ausgewählt.",
+          "meaning": "اخترت الساعة اليدوية للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11959
+        },
+        {
+          "sentence": "Ich habe die Lampe für die Reise ausgewählt.",
+          "meaning": "اخترت المصباح للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11960
+        },
+        {
+          "sentence": "Ich habe das Spielzeug für die Reise ausgewählt.",
+          "meaning": "اخترت اللعبة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11961
+        },
+        {
+          "sentence": "Ich habe den Ball für die Reise ausgewählt.",
+          "meaning": "اخترت الكرة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11962
+        },
+        {
+          "sentence": "Ich habe die Zeitung für die Reise ausgewählt.",
+          "meaning": "اخترت الجريدة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11963
+        },
+        {
+          "sentence": "Ich habe den Brief für die Reise ausgewählt.",
+          "meaning": "اخترت الرسالة للرحلة.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11964
+        },
+        {
+          "sentence": "das Buch ist sehr nützlich.",
+          "meaning": "الكتاب مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11965
+        },
+        {
+          "sentence": "die Tasche ist sehr nützlich.",
+          "meaning": "الحقيبة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11966
+        },
+        {
+          "sentence": "das Handy ist sehr nützlich.",
+          "meaning": "الهاتف مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11967
+        },
+        {
+          "sentence": "die Fahrkarte ist sehr nützlich.",
+          "meaning": "التذكرة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11968
+        },
+        {
+          "sentence": "der Schlüssel ist sehr nützlich.",
+          "meaning": "المفتاح مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11969
+        },
+        {
+          "sentence": "die Tasse ist sehr nützlich.",
+          "meaning": "الكوب مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11970
+        },
+        {
+          "sentence": "die Flasche ist sehr nützlich.",
+          "meaning": "الزجاجة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11971
+        },
+        {
+          "sentence": "der Stuhl ist sehr nützlich.",
+          "meaning": "الكرسي مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11972
+        },
+        {
+          "sentence": "der Tisch ist sehr nützlich.",
+          "meaning": "الطاولة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11973
+        },
+        {
+          "sentence": "der Computer ist sehr nützlich.",
+          "meaning": "الحاسوب مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11974
+        },
+        {
+          "sentence": "das Heft ist sehr nützlich.",
+          "meaning": "الكراسة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11975
+        },
+        {
+          "sentence": "der Bleistift ist sehr nützlich.",
+          "meaning": "قلم الرصاص مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11976
+        },
+        {
+          "sentence": "die Karte ist sehr nützlich.",
+          "meaning": "الخريطة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11977
+        },
+        {
+          "sentence": "die Kamera ist sehr nützlich.",
+          "meaning": "الكاميرا مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11978
+        },
+        {
+          "sentence": "der Regenschirm ist sehr nützlich.",
+          "meaning": "المظلة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11979
+        },
+        {
+          "sentence": "die Jacke ist sehr nützlich.",
+          "meaning": "السترة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11980
+        },
+        {
+          "sentence": "das Fahrrad ist sehr nützlich.",
+          "meaning": "الدراجة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11981
+        },
+        {
+          "sentence": "das Auto ist sehr nützlich.",
+          "meaning": "السيارة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11982
+        },
+        {
+          "sentence": "der Koffer ist sehr nützlich.",
+          "meaning": "حقيبة السفر مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11983
+        },
+        {
+          "sentence": "der Reisepass ist sehr nützlich.",
+          "meaning": "جواز السفر مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11984
+        },
+        {
+          "sentence": "das Wörterbuch ist sehr nützlich.",
+          "meaning": "القاموس مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11985
+        },
+        {
+          "sentence": "die Armbanduhr ist sehr nützlich.",
+          "meaning": "الساعة اليدوية مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11986
+        },
+        {
+          "sentence": "die Lampe ist sehr nützlich.",
+          "meaning": "المصباح مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11987
+        },
+        {
+          "sentence": "das Spielzeug ist sehr nützlich.",
+          "meaning": "اللعبة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11988
+        },
+        {
+          "sentence": "der Ball ist sehr nützlich.",
+          "meaning": "الكرة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11989
+        },
+        {
+          "sentence": "die Zeitung ist sehr nützlich.",
+          "meaning": "الجريدة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11990
+        },
+        {
+          "sentence": "der Brief ist sehr nützlich.",
+          "meaning": "الرسالة مفيد جدًا.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 11991
+        },
+        {
+          "sentence": "Ich bringe das Buch morgen mit.",
+          "meaning": "سأحضر الكتاب معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11992
+        },
+        {
+          "sentence": "Ich bringe die Tasche morgen mit.",
+          "meaning": "سأحضر الحقيبة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11993
+        },
+        {
+          "sentence": "Ich bringe das Handy morgen mit.",
+          "meaning": "سأحضر الهاتف معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11994
+        },
+        {
+          "sentence": "Ich bringe die Fahrkarte morgen mit.",
+          "meaning": "سأحضر التذكرة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11995
+        },
+        {
+          "sentence": "Ich bringe den Schlüssel morgen mit.",
+          "meaning": "سأحضر المفتاح معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11996
+        },
+        {
+          "sentence": "Ich bringe die Tasse morgen mit.",
+          "meaning": "سأحضر الكوب معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11997
+        },
+        {
+          "sentence": "Ich bringe die Flasche morgen mit.",
+          "meaning": "سأحضر الزجاجة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11998
+        },
+        {
+          "sentence": "Ich bringe den Stuhl morgen mit.",
+          "meaning": "سأحضر الكرسي معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 11999
+        },
+        {
+          "sentence": "Ich bringe den Tisch morgen mit.",
+          "meaning": "سأحضر الطاولة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12000
+        },
+        {
+          "sentence": "Ich bringe den Computer morgen mit.",
+          "meaning": "سأحضر الحاسوب معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12001
+        },
+        {
+          "sentence": "Ich bringe das Heft morgen mit.",
+          "meaning": "سأحضر الكراسة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12002
+        },
+        {
+          "sentence": "Ich bringe den Bleistift morgen mit.",
+          "meaning": "سأحضر قلم الرصاص معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12003
+        },
+        {
+          "sentence": "Ich bringe die Karte morgen mit.",
+          "meaning": "سأحضر الخريطة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12004
+        },
+        {
+          "sentence": "Ich bringe die Kamera morgen mit.",
+          "meaning": "سأحضر الكاميرا معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12005
+        },
+        {
+          "sentence": "Ich bringe den Regenschirm morgen mit.",
+          "meaning": "سأحضر المظلة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12006
+        },
+        {
+          "sentence": "Ich bringe die Jacke morgen mit.",
+          "meaning": "سأحضر السترة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12007
+        },
+        {
+          "sentence": "Ich bringe das Fahrrad morgen mit.",
+          "meaning": "سأحضر الدراجة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12008
+        },
+        {
+          "sentence": "Ich bringe das Auto morgen mit.",
+          "meaning": "سأحضر السيارة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12009
+        },
+        {
+          "sentence": "Ich bringe den Koffer morgen mit.",
+          "meaning": "سأحضر حقيبة السفر معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12010
+        },
+        {
+          "sentence": "Ich bringe den Reisepass morgen mit.",
+          "meaning": "سأحضر جواز السفر معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12011
+        },
+        {
+          "sentence": "Ich bringe das Wörterbuch morgen mit.",
+          "meaning": "سأحضر القاموس معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12012
+        },
+        {
+          "sentence": "Ich bringe die Armbanduhr morgen mit.",
+          "meaning": "سأحضر الساعة اليدوية معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12013
+        },
+        {
+          "sentence": "Ich bringe die Lampe morgen mit.",
+          "meaning": "سأحضر المصباح معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12014
+        },
+        {
+          "sentence": "Ich bringe das Spielzeug morgen mit.",
+          "meaning": "سأحضر اللعبة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12015
+        },
+        {
+          "sentence": "Ich bringe den Ball morgen mit.",
+          "meaning": "سأحضر الكرة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12016
+        },
+        {
+          "sentence": "Ich bringe die Zeitung morgen mit.",
+          "meaning": "سأحضر الجريدة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12017
+        },
+        {
+          "sentence": "Ich bringe den Brief morgen mit.",
+          "meaning": "سأحضر الرسالة معي غدًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12018
+        },
+        {
+          "sentence": "Wo kann ich das Buch kaufen?",
+          "meaning": "أين يمكنني شراء الكتاب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12019
+        },
+        {
+          "sentence": "Wo kann ich die Tasche kaufen?",
+          "meaning": "أين يمكنني شراء الحقيبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12020
+        },
+        {
+          "sentence": "Wo kann ich das Handy kaufen?",
+          "meaning": "أين يمكنني شراء الهاتف؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12021
+        },
+        {
+          "sentence": "Wo kann ich die Fahrkarte kaufen?",
+          "meaning": "أين يمكنني شراء التذكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12022
+        },
+        {
+          "sentence": "Wo kann ich den Schlüssel kaufen?",
+          "meaning": "أين يمكنني شراء المفتاح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12023
+        },
+        {
+          "sentence": "Wo kann ich die Tasse kaufen?",
+          "meaning": "أين يمكنني شراء الكوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12024
+        },
+        {
+          "sentence": "Wo kann ich die Flasche kaufen?",
+          "meaning": "أين يمكنني شراء الزجاجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12025
+        },
+        {
+          "sentence": "Wo kann ich den Stuhl kaufen?",
+          "meaning": "أين يمكنني شراء الكرسي؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12026
+        },
+        {
+          "sentence": "Wo kann ich den Tisch kaufen?",
+          "meaning": "أين يمكنني شراء الطاولة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12027
+        },
+        {
+          "sentence": "Wo kann ich den Computer kaufen?",
+          "meaning": "أين يمكنني شراء الحاسوب؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12028
+        },
+        {
+          "sentence": "Wo kann ich das Heft kaufen?",
+          "meaning": "أين يمكنني شراء الكراسة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12029
+        },
+        {
+          "sentence": "Wo kann ich den Bleistift kaufen?",
+          "meaning": "أين يمكنني شراء قلم الرصاص؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12030
+        },
+        {
+          "sentence": "Wo kann ich die Karte kaufen?",
+          "meaning": "أين يمكنني شراء الخريطة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12031
+        },
+        {
+          "sentence": "Wo kann ich die Kamera kaufen?",
+          "meaning": "أين يمكنني شراء الكاميرا؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12032
+        },
+        {
+          "sentence": "Wo kann ich den Regenschirm kaufen?",
+          "meaning": "أين يمكنني شراء المظلة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12033
+        },
+        {
+          "sentence": "Wo kann ich die Jacke kaufen?",
+          "meaning": "أين يمكنني شراء السترة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12034
+        },
+        {
+          "sentence": "Wo kann ich das Fahrrad kaufen?",
+          "meaning": "أين يمكنني شراء الدراجة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12035
+        },
+        {
+          "sentence": "Wo kann ich das Auto kaufen?",
+          "meaning": "أين يمكنني شراء السيارة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12036
+        },
+        {
+          "sentence": "Wo kann ich den Koffer kaufen?",
+          "meaning": "أين يمكنني شراء حقيبة السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12037
+        },
+        {
+          "sentence": "Wo kann ich den Reisepass kaufen?",
+          "meaning": "أين يمكنني شراء جواز السفر؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12038
+        },
+        {
+          "sentence": "Wo kann ich das Wörterbuch kaufen?",
+          "meaning": "أين يمكنني شراء القاموس؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12039
+        },
+        {
+          "sentence": "Wo kann ich die Armbanduhr kaufen?",
+          "meaning": "أين يمكنني شراء الساعة اليدوية؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12040
+        },
+        {
+          "sentence": "Wo kann ich die Lampe kaufen?",
+          "meaning": "أين يمكنني شراء المصباح؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12041
+        },
+        {
+          "sentence": "Wo kann ich das Spielzeug kaufen?",
+          "meaning": "أين يمكنني شراء اللعبة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12042
+        },
+        {
+          "sentence": "Wo kann ich den Ball kaufen?",
+          "meaning": "أين يمكنني شراء الكرة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12043
+        },
+        {
+          "sentence": "Wo kann ich die Zeitung kaufen?",
+          "meaning": "أين يمكنني شراء الجريدة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12044
+        },
+        {
+          "sentence": "Wo kann ich den Brief kaufen?",
+          "meaning": "أين يمكنني شراء الرسالة؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12045
+        }
+      ]
+    },
+    {
+      "id": "practice_extra",
+      "title": "عبارات مهمة إضافية",
+      "emoji": "⭐",
+      "sentences": [
+        {
+          "sentence": "Ich lerne eine neue Sprache.",
+          "meaning": "أنا أتعلم لغة جديدة.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12046
+        },
+        {
+          "sentence": "Übung bringt Fortschritt.",
+          "meaning": "الممارسة تقود إلى التقدم.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12047
+        },
+        {
+          "sentence": "Bitte sprechen Sie langsam.",
+          "meaning": "تحدث ببطء من فضلك.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12048
+        },
+        {
+          "sentence": "Können Sie das wiederholen?",
+          "meaning": "هل يمكنك تكرار ذلك؟",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12049
+        },
+        {
+          "sentence": "Ich verstehe die Frage.",
+          "meaning": "أنا أفهم السؤال.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12050
+        },
+        {
+          "sentence": "Ich brauche mehr Zeit.",
+          "meaning": "أحتاج إلى مزيد من الوقت.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12051
+        },
+        {
+          "sentence": "Beginnen wir mit der Lektion.",
+          "meaning": "لنبدأ الدرس.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12052
+        },
+        {
+          "sentence": "Ich habe einen kleinen Fehler gemacht.",
+          "meaning": "ارتكبت خطأً بسيطًا.",
+          "pronunciation": "",
+          "level": "A2",
+          "id": 12053
+        },
+        {
+          "sentence": "Ich werde es noch einmal versuchen.",
+          "meaning": "سأحاول مرة أخرى.",
+          "pronunciation": "",
+          "level": "A1",
+          "id": 12054
+        }
+      ]
+    }
+  ]
+}

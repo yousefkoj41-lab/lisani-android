@@ -1,0 +1,111 @@
+{
+  "language": "de",
+  "stories": [
+    {
+      "id": "cafe-berlin",
+      "title": "Im Café",
+      "summary": "Lena bestellt ein Getränk in Berlin.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Lena geht in ein kleines Café in Berlin.",
+          "translation": "تذهب لينا إلى مقهى صغير في برلين.",
+          "question": "إلى أين تذهب لينا؟",
+          "options": [
+            "In ein Café",
+            "In ein Kino",
+            "In eine Schule"
+          ],
+          "answer": 0,
+          "explanation": "Ein Café تعني مقهى.",
+          "translation_en": "Lena goes into a small café in Berlin.",
+          "question_en": "Where does Lena go?",
+          "explanation_en": "Ein Café means a café."
+        },
+        {
+          "text": "Sie sagt: „Einen Tee, bitte.“",
+          "translation": "تقول: شاي من فضلك.",
+          "question": "ماذا تطلب لينا؟",
+          "options": [
+            "Einen Tee",
+            "Ein Buch",
+            "Ein Taxi"
+          ],
+          "answer": 0,
+          "explanation": "Einen Tee تعني شايًا.",
+          "translation_en": "She says: “A tea, please.”",
+          "question_en": "What does Lena order?",
+          "explanation_en": "Einen Tee means a tea."
+        },
+        {
+          "text": "Der Tee ist warm und lecker.",
+          "translation": "الشاي دافئ ولذيذ.",
+          "question": "كيف كان الشاي؟",
+          "options": [
+            "Warm und lecker",
+            "Kalt und teuer",
+            "Alt und leer"
+          ],
+          "answer": 0,
+          "explanation": "Warm und lecker تعني دافئ ولذيذ.",
+          "translation_en": "The tea is warm and tasty.",
+          "question_en": "How is the tea?",
+          "explanation_en": "Warm und lecker means warm and tasty."
+        }
+      ]
+    },
+    {
+      "id": "bahnhof-de",
+      "title": "Am Bahnhof",
+      "summary": "Tom kauft eine Fahrkarte nach München.",
+      "level": "A1",
+      "scenes": [
+        {
+          "text": "Tom ist am Bahnhof.",
+          "translation": "توم في محطة القطار.",
+          "question": "أين توم؟",
+          "options": [
+            "Am Bahnhof",
+            "Im Park",
+            "Im Restaurant"
+          ],
+          "answer": 0,
+          "explanation": "Bahnhof تعني محطة القطار.",
+          "translation_en": "Tom is at the train station.",
+          "question_en": "Where is Tom?",
+          "explanation_en": "Bahnhof means train station."
+        },
+        {
+          "text": "Er fragt: „Wann fährt der Zug ab?“",
+          "translation": "يسأل: متى يغادر القطار؟",
+          "question": "عن ماذا يسأل؟",
+          "options": [
+            "Wann der Zug fährt",
+            "Wo das Hotel ist",
+            "Wie das Essen schmeckt"
+          ],
+          "answer": 0,
+          "explanation": "Wann fährt der Zug ab تعني متى يغادر القطار.",
+          "translation_en": "He asks when the train leaves.",
+          "question_en": "What does he ask?",
+          "explanation_en": "Wann fährt der Zug ab means when does the train leave."
+        },
+        {
+          "text": "Er kauft eine Fahrkarte nach München.",
+          "translation": "يشتري تذكرة إلى ميونخ.",
+          "question": "إلى أين يذهب؟",
+          "options": [
+            "Nach München",
+            "Nach Berlin",
+            "Nach Hamburg"
+          ],
+          "answer": 0,
+          "explanation": "Nach München تعني إلى ميونخ.",
+          "translation_en": "He buys a ticket to Munich.",
+          "question_en": "Where is he going?",
+          "explanation_en": "Nach München means to Munich."
+        }
+      ]
+    }
+  ]
+}

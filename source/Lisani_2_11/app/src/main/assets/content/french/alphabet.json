@@ -1,0 +1,306 @@
+[
+  {
+    "letter": "A",
+    "uppercase": "A",
+    "lowercase": "a",
+    "name": "آ",
+    "example": "Arbre",
+    "meaning": "شجرة"
+  },
+  {
+    "letter": "B",
+    "uppercase": "B",
+    "lowercase": "b",
+    "name": "بيه",
+    "example": "Ballon",
+    "meaning": "كرة"
+  },
+  {
+    "letter": "C",
+    "uppercase": "C",
+    "lowercase": "c",
+    "name": "سيه",
+    "example": "Chat",
+    "meaning": "قطة"
+  },
+  {
+    "letter": "D",
+    "uppercase": "D",
+    "lowercase": "d",
+    "name": "ديه",
+    "example": "Danse",
+    "meaning": "رقص"
+  },
+  {
+    "letter": "E",
+    "uppercase": "E",
+    "lowercase": "e",
+    "name": "أُه",
+    "example": "École",
+    "meaning": "مدرسة"
+  },
+  {
+    "letter": "F",
+    "uppercase": "F",
+    "lowercase": "f",
+    "name": "إف",
+    "example": "Fleur",
+    "meaning": "زهرة"
+  },
+  {
+    "letter": "G",
+    "uppercase": "G",
+    "lowercase": "g",
+    "name": "جيه",
+    "example": "Gâteau",
+    "meaning": "كعكة"
+  },
+  {
+    "letter": "H",
+    "uppercase": "H",
+    "lowercase": "h",
+    "name": "آش",
+    "example": "Hôtel",
+    "meaning": "فندق"
+  },
+  {
+    "letter": "I",
+    "uppercase": "I",
+    "lowercase": "i",
+    "name": "إي",
+    "example": "Image",
+    "meaning": "صورة"
+  },
+  {
+    "letter": "J",
+    "uppercase": "J",
+    "lowercase": "j",
+    "name": "جي",
+    "example": "Jardin",
+    "meaning": "حديقة"
+  },
+  {
+    "letter": "K",
+    "uppercase": "K",
+    "lowercase": "k",
+    "name": "كا",
+    "example": "Kilo",
+    "meaning": "كيلوجرام"
+  },
+  {
+    "letter": "L",
+    "uppercase": "L",
+    "lowercase": "l",
+    "name": "إل",
+    "example": "Livre",
+    "meaning": "كتاب"
+  },
+  {
+    "letter": "M",
+    "uppercase": "M",
+    "lowercase": "m",
+    "name": "إم",
+    "example": "Maison",
+    "meaning": "منزل"
+  },
+  {
+    "letter": "N",
+    "uppercase": "N",
+    "lowercase": "n",
+    "name": "إن",
+    "example": "Nez",
+    "meaning": "أنف"
+  },
+  {
+    "letter": "O",
+    "uppercase": "O",
+    "lowercase": "o",
+    "name": "أو",
+    "example": "Orange",
+    "meaning": "برتقال"
+  },
+  {
+    "letter": "P",
+    "uppercase": "P",
+    "lowercase": "p",
+    "name": "پيه",
+    "example": "Pomme",
+    "meaning": "تفاحة"
+  },
+  {
+    "letter": "Q",
+    "uppercase": "Q",
+    "lowercase": "q",
+    "name": "كيو",
+    "example": "Quatre",
+    "meaning": "أربعة"
+  },
+  {
+    "letter": "R",
+    "uppercase": "R",
+    "lowercase": "r",
+    "name": "إغ",
+    "example": "Rouge",
+    "meaning": "أحمر"
+  },
+  {
+    "letter": "S",
+    "uppercase": "S",
+    "lowercase": "s",
+    "name": "إس",
+    "example": "Soleil",
+    "meaning": "شمس"
+  },
+  {
+    "letter": "T",
+    "uppercase": "T",
+    "lowercase": "t",
+    "name": "تيه",
+    "example": "Table",
+    "meaning": "طاولة"
+  },
+  {
+    "letter": "U",
+    "uppercase": "U",
+    "lowercase": "u",
+    "name": "يُ مع تدوير الشفتين",
+    "example": "Usine",
+    "meaning": "مصنع"
+  },
+  {
+    "letter": "V",
+    "uppercase": "V",
+    "lowercase": "v",
+    "name": "ڤيه",
+    "example": "Voiture",
+    "meaning": "سيارة"
+  },
+  {
+    "letter": "W",
+    "uppercase": "W",
+    "lowercase": "w",
+    "name": "دوبل ڤيه",
+    "example": "Wagon",
+    "meaning": "عربة قطار"
+  },
+  {
+    "letter": "X",
+    "uppercase": "X",
+    "lowercase": "x",
+    "name": "إيكس",
+    "example": "Xylophone",
+    "meaning": "إكسيليفون"
+  },
+  {
+    "letter": "Y",
+    "uppercase": "Y",
+    "lowercase": "y",
+    "name": "إي جريك",
+    "example": "Yaourt",
+    "meaning": "زبادي"
+  },
+  {
+    "letter": "Z",
+    "uppercase": "Z",
+    "lowercase": "z",
+    "name": "زيد",
+    "example": "Zéro",
+    "meaning": "صفر"
+  },
+  {
+    "letter": "É",
+    "uppercase": "É",
+    "lowercase": "é",
+    "name": "É",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "È",
+    "uppercase": "È",
+    "lowercase": "è",
+    "name": "È",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Ê",
+    "uppercase": "Ê",
+    "lowercase": "ê",
+    "name": "Ê",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Ë",
+    "uppercase": "Ë",
+    "lowercase": "ë",
+    "name": "Ë",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "À",
+    "uppercase": "À",
+    "lowercase": "à",
+    "name": "À",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Â",
+    "uppercase": "Â",
+    "lowercase": "â",
+    "name": "Â",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Ç",
+    "uppercase": "Ç",
+    "lowercase": "ç",
+    "name": "Ç",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Ù",
+    "uppercase": "Ù",
+    "lowercase": "ù",
+    "name": "Ù",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Û",
+    "uppercase": "Û",
+    "lowercase": "û",
+    "name": "Û",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Î",
+    "uppercase": "Î",
+    "lowercase": "î",
+    "name": "Î",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Ï",
+    "uppercase": "Ï",
+    "lowercase": "ï",
+    "name": "Ï",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  },
+  {
+    "letter": "Ô",
+    "uppercase": "Ô",
+    "lowercase": "ô",
+    "name": "Ô",
+    "example": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة",
+    "meaning": "حرف فرنسي يحمل علامة صوتية؛ يتغير نطقه حسب الكلمة"
+  }
+]

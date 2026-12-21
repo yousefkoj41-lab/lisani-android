@@ -1,0 +1,222 @@
+{
+  "language": "de",
+  "title": "الأرقام والأعداد",
+  "number_system": "base-10",
+  "zero": {
+    "number": 0,
+    "word": "null",
+    "meaning": "صفر",
+    "pronunciation": "null"
+  },
+  "units": [
+    {
+      "number": 1,
+      "word": "eins",
+      "meaning": "واحد",
+      "pronunciation": "eins"
+    },
+    {
+      "number": 2,
+      "word": "zwei",
+      "meaning": "اثنان",
+      "pronunciation": "zwei"
+    },
+    {
+      "number": 3,
+      "word": "drei",
+      "meaning": "ثلاثة",
+      "pronunciation": "drei"
+    },
+    {
+      "number": 4,
+      "word": "vier",
+      "meaning": "أربعة",
+      "pronunciation": "vier"
+    },
+    {
+      "number": 5,
+      "word": "fünf",
+      "meaning": "خمسة",
+      "pronunciation": "fünf"
+    },
+    {
+      "number": 6,
+      "word": "sechs",
+      "meaning": "ستة",
+      "pronunciation": "sechs"
+    },
+    {
+      "number": 7,
+      "word": "sieben",
+      "meaning": "سبعة",
+      "pronunciation": "sieben"
+    },
+    {
+      "number": 8,
+      "word": "acht",
+      "meaning": "ثمانية",
+      "pronunciation": "acht"
+    },
+    {
+      "number": 9,
+      "word": "neun",
+      "meaning": "تسعة",
+      "pronunciation": "neun"
+    }
+  ],
+  "teens": [
+    {
+      "number": 10,
+      "word": "zehn",
+      "meaning": "عشرة",
+      "pronunciation": "zehn"
+    },
+    {
+      "number": 11,
+      "word": "elf",
+      "meaning": "أحد عشر",
+      "pronunciation": "elf"
+    },
+    {
+      "number": 12,
+      "word": "zwölf",
+      "meaning": "اثنا عشر",
+      "pronunciation": "zwölf"
+    },
+    {
+      "number": 13,
+      "word": "dreizehn",
+      "meaning": "ثلاثة عشر",
+      "pronunciation": "dreizehn"
+    },
+    {
+      "number": 14,
+      "word": "vierzehn",
+      "meaning": "أربعة عشر",
+      "pronunciation": "vierzehn"
+    },
+    {
+      "number": 15,
+      "word": "fünfzehn",
+      "meaning": "خمسة عشر",
+      "pronunciation": "fünfzehn"
+    },
+    {
+      "number": 16,
+      "word": "sechzehn",
+      "meaning": "ستة عشر",
+      "pronunciation": "sechzehn"
+    },
+    {
+      "number": 17,
+      "word": "siebzehn",
+      "meaning": "سبعة عشر",
+      "pronunciation": "siebzehn"
+    },
+    {
+      "number": 18,
+      "word": "achtzehn",
+      "meaning": "ثمانية عشر",
+      "pronunciation": "achtzehn"
+    },
+    {
+      "number": 19,
+      "word": "neunzehn",
+      "meaning": "تسعة عشر",
+      "pronunciation": "neunzehn"
+    }
+  ],
+  "tens": [
+    {
+      "number": 20,
+      "word": "zwanzig",
+      "meaning": "عشرون",
+      "pronunciation": "zwanzig"
+    },
+    {
+      "number": 30,
+      "word": "dreißig",
+      "meaning": "ثلاثون",
+      "pronunciation": "dreißig"
+    },
+    {
+      "number": 40,
+      "word": "vierzig",
+      "meaning": "أربعون",
+      "pronunciation": "vierzig"
+    },
+    {
+      "number": 50,
+      "word": "fünfzig",
+      "meaning": "خمسون",
+      "pronunciation": "fünfzig"
+    },
+    {
+      "number": 60,
+      "word": "sechzig",
+      "meaning": "ستون",
+      "pronunciation": "sechzig"
+    },
+    {
+      "number": 70,
+      "word": "siebzig",
+      "meaning": "سبعون",
+      "pronunciation": "siebzig"
+    },
+    {
+      "number": 80,
+      "word": "achtzig",
+      "meaning": "ثمانون",
+      "pronunciation": "achtzig"
+    },
+    {
+      "number": 90,
+      "word": "neunzig",
+      "meaning": "تسعون",
+      "pronunciation": "neunzig"
+    }
+  ],
+  "hundred": {
+    "number": 100,
+    "word": "einhundert",
+    "meaning": "مائة",
+    "pronunciation": "einhundert"
+  },
+  "thousand": {
+    "number": 1000,
+    "word": "eintausend",
+    "meaning": "ألف",
+    "pronunciation": "eintausend"
+  },
+  "composition_rules": [
+    "تتغير طريقة تركيب الأعداد حسب قواعد اللغة.",
+    "راجع أمثلة اللغة قبل تركيب أعداد جديدة."
+  ],
+  "examples": [
+    {
+      "term": "0 — null",
+      "meaning": "صفر",
+      "pronunciation": "null"
+    },
+    {
+      "term": "1 — eins",
+      "meaning": "واحد",
+      "pronunciation": "eins"
+    },
+    {
+      "term": "2 — zwei",
+      "meaning": "اثنان",
+      "pronunciation": "zwei"
+    },
+    {
+      "term": "3 — drei",
+      "meaning": "ثلاثة",
+      "pronunciation": "drei"
+    },
+    {
+      "term": "4 — vier",
+      "meaning": "أربعة",
+      "pronunciation": "vier"
+    }
+  ]
+}
