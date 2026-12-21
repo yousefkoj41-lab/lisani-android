@@ -3,7 +3,8 @@ name: Import Lisani 2.11 Source
 on:
   push:
     paths:
-      - "Lisani_2_11_Arabic_Welcome_Teal_Redesign_Android_Studio.zip"
+      - ".github/workflows/import-lisani-2-11-source.yml"
+      - "Lisani_app (2).zip"
   workflow_dispatch:
 
 permissions:
@@ -20,16 +21,16 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test -s "Lisani_2_11_Arabic_Welcome_Teal_Redesign_Android_Studio.zip"
-          unzip -t "Lisani_2_11_Arabic_Welcome_Teal_Redesign_Android_Studio.zip"
-          unzip -l "Lisani_2_11_Arabic_Welcome_Teal_Redesign_Android_Studio.zip" | grep -q "app/src/main/java/com/englishjourney/app/MainActivity.java"
+          test -s "Lisani_app (2).zip"
+          unzip -t "Lisani_app (2).zip"
+          unzip -l "Lisani_app (2).zip" | grep -q "app/src/main/java/com/englishjourney/app/MainActivity.java"
 
       - name: Extract complete Android Studio project into repository
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p _lisani_import source/Lisani_2_11
-          unzip -q "Lisani_2_11_Arabic_Welcome_Teal_Redesign_Android_Studio.zip" -d _lisani_import
+          unzip -q "Lisani_app (2).zip" -d _lisani_import
           test -d "_lisani_import/Lisani_2_11_Project"
           cp -a "_lisani_import/Lisani_2_11_Project/." "source/Lisani_2_11/"
           rm -rf _lisani_import
